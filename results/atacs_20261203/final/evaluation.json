@@ -1,0 +1,3054 @@
+{
+ "run02/rf": {
+  "run": "run02",
+  "arm": "rf",
+  "n": 5,
+  "primary": {
+   "far_normal": 0.10096170954174513,
+   "alarms_per_hour": 2.2716384646892656,
+   "worst_well_far": 0.1348888888888889,
+   "known_lift": 0.794699916862426,
+   "unseen_lift": 0.0858370346657201,
+   "known_detected": 0.956934083978419,
+   "unseen_detected": 0.8266666666666668,
+   "known_chance": 0.7963058542332064,
+   "unseen_chance": 0.8201304362364812,
+   "delay_median_min": 0.0,
+   "labeled_windows_frac": 0.39146284138855425,
+   "episodes_per_hour": 1.6039546300556928,
+   "frozen_normal_frac": 0.0,
+   "identity_holds": 1.0,
+   "bound_holds": 1.0,
+   "bound_holds_prereg": 1.0,
+   "lam_in_range": 1.0
+  },
+  "paper": {
+   "far_normal": 0.3990888447851835,
+   "alarms_per_hour": 8.979499007666629,
+   "worst_well_far": 0.8424444444444446,
+   "known_lift": 0.350402735017648,
+   "unseen_lift": -0.07976436362940534,
+   "known_detected": 0.9131011025099696,
+   "unseen_detected": 0.77,
+   "known_chance": 0.6162872328497795,
+   "unseen_chance": 0.8835039206118719,
+   "delay_median_min": 0.0,
+   "labeled_windows_frac": 0.5882889846477707,
+   "episodes_per_hour": 1.0157763108733233
+  },
+  "bound": 5,
+  "ident": 5,
+  "unseen_boot_primary": [
+   0.8695652173913043,
+   0.6428571428571429,
+   1.0
+  ],
+  "unseen_boot_paper": [
+   0.8260869565217391,
+   0.6470588235294118,
+   0.9565217391304348
+  ],
+  "n_unseen": 23,
+  "n_unseen_wells": 11,
+  "others": {
+   "paper_window": {
+    "alarms_per_hour": 8.979499007666629,
+    "worst_well_far": 0.8424444444444446,
+    "known_lift": 0.350402735017648,
+    "unseen_lift": -0.07976436362940534,
+    "unseen_detected": 0.77
+   },
+   "paper_asset": {
+    "alarms_per_hour": 16.46945141084922,
+    "worst_well_far": 0.8594304207119741,
+    "known_lift": 0.14414698727910638,
+    "unseen_lift": -0.029061543125759946,
+    "unseen_detected": 0.82
+   },
+   "paper_aci": {
+    "alarms_per_hour": 7.220135977967803,
+    "worst_well_far": 0.9178537758537759,
+    "known_lift": 0.5213497084000714,
+    "unseen_lift": -0.1323808484385221,
+    "unseen_detected": 0.77
+   },
+   "static": {
+    "alarms_per_hour": 4.30162095332196,
+    "worst_well_far": 0.7307407407407407,
+    "known_lift": 0.4389739975555698,
+    "unseen_lift": -0.10349459529572444,
+    "unseen_detected": 0.67
+   },
+   "primary": {
+    "alarms_per_hour": 2.2716384646892656,
+    "worst_well_far": 0.1348888888888889,
+    "known_lift": 0.794699916862426,
+    "unseen_lift": 0.0858370346657201,
+    "unseen_detected": 0.8266666666666668
+   },
+   "no_deadtime": {
+    "alarms_per_hour": 2.32279880592779,
+    "worst_well_far": 0.14681481481481481,
+    "known_lift": 0.8410894949622177,
+    "unseen_lift": -0.01778558610638618,
+    "unseen_detected": 0.30666666666666664
+   },
+   "no_antiwindup": {
+    "alarms_per_hour": 2.688038825395694,
+    "worst_well_far": 0.2624444444444445,
+    "known_lift": 0.7465023872996611,
+    "unseen_lift": 0.11227221529134743,
+    "unseen_detected": 0.8266666666666668
+   },
+   "episode_end_labels": {
+    "alarms_per_hour": 2.4533074578573597,
+    "worst_well_far": 0.19755555555555557,
+    "known_lift": 0.5837792647219058,
+    "unseen_lift": 0.0651573079110309,
+    "unseen_detected": 0.7933333333333333
+   },
+   "episode_start_labels": {
+    "alarms_per_hour": 3.310715128039034,
+    "worst_well_far": 0.5900740740740741,
+    "known_lift": 0.49257528578569393,
+    "unseen_lift": 0.0808507855074399,
+    "unseen_detected": 0.8266666666666668
+   },
+   "grid_a0.05_g0.01_h0": {
+    "alarms_per_hour": 1.0766223713815561,
+    "worst_well_far": 0.07237037037037038,
+    "known_lift": 0.8024344687809671,
+    "unseen_lift": 0.15766454872292027,
+    "unseen_detected": 0.52
+   },
+   "grid_a0.05_g0.01_h10": {
+    "alarms_per_hour": 1.1115126618412627,
+    "worst_well_far": 0.08370370370370371,
+    "known_lift": 0.6902864664888178,
+    "unseen_lift": 0.017410511106293672,
+    "unseen_detected": 0.5866666666666667
+   },
+   "grid_a0.05_g0.01_h60": {
+    "alarms_per_hour": 1.1398423190724736,
+    "worst_well_far": 0.10133333333333332,
+    "known_lift": 0.4003112813761889,
+    "unseen_lift": -0.022279209511649915,
+    "unseen_detected": 0.48666666666666664
+   },
+   "grid_a0.05_g0.05_h0": {
+    "alarms_per_hour": 1.1009122340955877,
+    "worst_well_far": 0.061111111111111116,
+    "known_lift": 0.8863340351421076,
+    "unseen_lift": 0.27039248644783187,
+    "unseen_detected": 0.5866666666666667
+   },
+   "grid_a0.05_g0.05_h10": {
+    "alarms_per_hour": 1.1563173986890911,
+    "worst_well_far": 0.08022222222222222,
+    "known_lift": 0.7477346637964024,
+    "unseen_lift": 0.04740771317731122,
+    "unseen_detected": 0.6533333333333333
+   },
+   "grid_a0.05_g0.05_h60": {
+    "alarms_per_hour": 1.1804689794328938,
+    "worst_well_far": 0.09911111111111111,
+    "known_lift": 0.40563848390622903,
+    "unseen_lift": -0.004162742525528842,
+    "unseen_detected": 0.63
+   },
+   "grid_a0.1_g0.01_h0": {
+    "alarms_per_hour": 2.1922619047057195,
+    "worst_well_far": 0.136,
+    "known_lift": 0.8307081217430874,
+    "unseen_lift": 0.1478085021195529,
+    "unseen_detected": 0.62
+   },
+   "grid_a0.1_g0.01_h10": {
+    "alarms_per_hour": 2.2218072427506397,
+    "worst_well_far": 0.1494814814814815,
+    "known_lift": 0.771572505150963,
+    "unseen_lift": 0.003924241885957835,
+    "unseen_detected": 0.67
+   },
+   "grid_a0.1_g0.01_h60": {
+    "alarms_per_hour": 2.2447191797052413,
+    "worst_well_far": 0.1734074074074074,
+    "known_lift": 0.5340208651940218,
+    "unseen_lift": -0.04995468225393754,
+    "unseen_detected": 0.63
+   },
+   "grid_a0.1_g0.05_h0": {
+    "alarms_per_hour": 2.220522834624636,
+    "worst_well_far": 0.1129888529306005,
+    "known_lift": 0.8776533309239248,
+    "unseen_lift": 0.3641690325887378,
+    "unseen_detected": 0.7433333333333334
+   },
+   "grid_a0.1_g0.05_h10": {
+    "alarms_per_hour": 2.2716384646892656,
+    "worst_well_far": 0.1348888888888889,
+    "known_lift": 0.794699916862426,
+    "unseen_lift": 0.0858370346657201,
+    "unseen_detected": 0.8266666666666668
+   },
+   "grid_a0.1_g0.05_h60": {
+    "alarms_per_hour": 2.2817363959924526,
+    "worst_well_far": 0.1671851851851852,
+    "known_lift": 0.5256795034847833,
+    "unseen_lift": -0.004542898326602722,
+    "unseen_detected": 0.8266666666666668
+   }
+  },
+  "bound_others": {
+   "primary": 5,
+   "no_deadtime": 5,
+   "no_antiwindup": 0,
+   "grid_a0.05_g0.01_h0": 5,
+   "grid_a0.05_g0.01_h10": 5,
+   "grid_a0.05_g0.01_h60": 5,
+   "grid_a0.05_g0.05_h0": 5,
+   "grid_a0.05_g0.05_h10": 5,
+   "grid_a0.05_g0.05_h60": 5,
+   "grid_a0.1_g0.01_h0": 5,
+   "grid_a0.1_g0.01_h10": 5,
+   "grid_a0.1_g0.01_h60": 5,
+   "grid_a0.1_g0.05_h0": 5,
+   "grid_a0.1_g0.05_h10": 5,
+   "grid_a0.1_g0.05_h60": 5
+  }
+ },
+ "run02/transformer": {
+  "run": "run02",
+  "arm": "transformer",
+  "n": 5,
+  "primary": {
+   "far_normal": 0.10038781128705399,
+   "alarms_per_hour": 2.258725753958714,
+   "worst_well_far": 0.13814814814814816,
+   "known_lift": 0.7928666751529878,
+   "unseen_lift": 0.15370113890988907,
+   "known_detected": 0.9603823598404879,
+   "unseen_detected": 0.9166666666666667,
+   "known_chance": 0.8236449086927997,
+   "unseen_chance": 0.8200621358140197,
+   "delay_median_min": 0.0,
+   "labeled_windows_frac": 0.3921978218015742,
+   "episodes_per_hour": 1.6348010564300446,
+   "frozen_normal_frac": 0.0,
+   "identity_holds": 1.0,
+   "bound_holds": 1.0,
+   "bound_holds_prereg": 1.0,
+   "lam_in_range": 1.0
+  },
+  "paper": {
+   "far_normal": 0.3714289247497119,
+   "alarms_per_hour": 8.357150806868518,
+   "worst_well_far": 0.8333725820513959,
+   "known_lift": 0.5096554510902672,
+   "unseen_lift": -0.012515545497951286,
+   "known_detected": 0.9892517006802721,
+   "unseen_detected": 0.9266666666666667,
+   "known_chance": 0.6279052573867393,
+   "unseen_chance": 0.8940658897141871,
+   "delay_median_min": 0.0,
+   "labeled_windows_frac": 0.5659325842151419,
+   "episodes_per_hour": 2.051503774561911
+  },
+  "bound": 5,
+  "ident": 5,
+  "unseen_boot_primary": [
+   0.9130434782608695,
+   0.8260869565217391,
+   1.0
+  ],
+  "unseen_boot_paper": [
+   0.9130434782608695,
+   0.8260869565217391,
+   1.0
+  ],
+  "n_unseen": 23,
+  "n_unseen_wells": 11,
+  "others": {
+   "paper_window": {
+    "alarms_per_hour": 8.357150806868518,
+    "worst_well_far": 0.8333725820513959,
+    "known_lift": 0.5096554510902672,
+    "unseen_lift": -0.012515545497951286,
+    "unseen_detected": 0.9266666666666667
+   },
+   "paper_asset": {
+    "alarms_per_hour": 22.5,
+    "worst_well_far": 1.0,
+    "known_lift": -0.0015553522415370593,
+    "unseen_lift": -0.0008510638297872351,
+    "unseen_detected": 1.0
+   },
+   "paper_aci": {
+    "alarms_per_hour": 9.188232205398792,
+    "worst_well_far": 0.9193640111716983,
+    "known_lift": 0.521455654309223,
+    "unseen_lift": -0.10029149835773805,
+    "unseen_detected": 0.9266666666666667
+   },
+   "static": {
+    "alarms_per_hour": 4.028998653483676,
+    "worst_well_far": 0.6997087378640776,
+    "known_lift": 0.48105770614993676,
+    "unseen_lift": -0.07290660974042404,
+    "unseen_detected": 0.77
+   },
+   "primary": {
+    "alarms_per_hour": 2.258725753958714,
+    "worst_well_far": 0.13814814814814816,
+    "known_lift": 0.7928666751529878,
+    "unseen_lift": 0.15370113890988907,
+    "unseen_detected": 0.9166666666666667
+   },
+   "no_deadtime": {
+    "alarms_per_hour": 2.270153979056395,
+    "worst_well_far": 0.1431111111111111,
+    "known_lift": 0.8656957089986281,
+    "unseen_lift": 0.09885786294298851,
+    "unseen_detected": 0.7366666666666666
+   },
+   "no_antiwindup": {
+    "alarms_per_hour": 2.6752660546191365,
+    "worst_well_far": 0.26311111111111113,
+    "known_lift": 0.7467679564996186,
+    "unseen_lift": 0.18879042729812218,
+    "unseen_detected": 0.95
+   },
+   "episode_end_labels": {
+    "alarms_per_hour": 2.4324434866876024,
+    "worst_well_far": 0.19318518518518518,
+    "known_lift": 0.5944091332345106,
+    "unseen_lift": 0.09949551545931545,
+    "unseen_detected": 0.95
+   },
+   "episode_start_labels": {
+    "alarms_per_hour": 3.3795053807541775,
+    "worst_well_far": 0.6647407407407407,
+    "known_lift": 0.499714448906443,
+    "unseen_lift": 0.09553284053249397,
+    "unseen_detected": 0.9166666666666667
+   },
+   "grid_a0.05_g0.01_h0": {
+    "alarms_per_hour": 1.0501831368671397,
+    "worst_well_far": 0.07799999999999999,
+    "known_lift": 0.770798103336445,
+    "unseen_lift": 0.2740669860655024,
+    "unseen_detected": 0.6133333333333333
+   },
+   "grid_a0.05_g0.01_h10": {
+    "alarms_per_hour": 1.072783386493364,
+    "worst_well_far": 0.08711111111111111,
+    "known_lift": 0.674452695143999,
+    "unseen_lift": 0.03970259657314762,
+    "unseen_detected": 0.6466666666666667
+   },
+   "grid_a0.05_g0.01_h60": {
+    "alarms_per_hour": 1.0920166471440695,
+    "worst_well_far": 0.10111111111111111,
+    "known_lift": 0.4085716068905844,
+    "unseen_lift": -0.02541454056203899,
+    "unseen_detected": 0.6466666666666667
+   },
+   "grid_a0.05_g0.05_h0": {
+    "alarms_per_hour": 1.1009367099566054,
+    "worst_well_far": 0.06385185185185185,
+    "known_lift": 0.8855118707651736,
+    "unseen_lift": 0.36671456341904063,
+    "unseen_detected": 0.6533333333333333
+   },
+   "grid_a0.05_g0.05_h10": {
+    "alarms_per_hour": 1.145399311142755,
+    "worst_well_far": 0.08133333333333333,
+    "known_lift": 0.745847700340533,
+    "unseen_lift": 0.08076995714432615,
+    "unseen_detected": 0.6633333333333333
+   },
+   "grid_a0.05_g0.05_h60": {
+    "alarms_per_hour": 1.170428672642387,
+    "worst_well_far": 0.09866666666666667,
+    "known_lift": 0.4053424207427413,
+    "unseen_lift": -0.0035865145640120305,
+    "unseen_detected": 0.6466666666666667
+   },
+   "grid_a0.1_g0.01_h0": {
+    "alarms_per_hour": 2.155851458178792,
+    "worst_well_far": 0.1499259259259259,
+    "known_lift": 0.8136866366261183,
+    "unseen_lift": 0.2715063012744291,
+    "unseen_detected": 0.77
+   },
+   "grid_a0.1_g0.01_h10": {
+    "alarms_per_hour": 2.176467209676897,
+    "worst_well_far": 0.15874074074074074,
+    "known_lift": 0.7525942530348761,
+    "unseen_lift": 0.07904433268749471,
+    "unseen_detected": 0.77
+   },
+   "grid_a0.1_g0.01_h60": {
+    "alarms_per_hour": 2.1885065294177357,
+    "worst_well_far": 0.17674074074074075,
+    "known_lift": 0.530455646277915,
+    "unseen_lift": -0.05137009205136396,
+    "unseen_detected": 0.72
+   },
+   "grid_a0.1_g0.05_h0": {
+    "alarms_per_hour": 2.211420029188767,
+    "worst_well_far": 0.11762962962962961,
+    "known_lift": 0.8762832041471892,
+    "unseen_lift": 0.4208706473210876,
+    "unseen_detected": 0.8766666666666667
+   },
+   "grid_a0.1_g0.05_h10": {
+    "alarms_per_hour": 2.258725753958714,
+    "worst_well_far": 0.13814814814814816,
+    "known_lift": 0.7928666751529878,
+    "unseen_lift": 0.15370113890988907,
+    "unseen_detected": 0.9166666666666667
+   },
+   "grid_a0.1_g0.05_h60": {
+    "alarms_per_hour": 2.268694723847231,
+    "worst_well_far": 0.16933333333333334,
+    "known_lift": 0.5246841840125318,
+    "unseen_lift": 0.0069824384332249825,
+    "unseen_detected": 1.0
+   }
+  },
+  "bound_others": {
+   "primary": 5,
+   "no_deadtime": 5,
+   "no_antiwindup": 0,
+   "grid_a0.05_g0.01_h0": 5,
+   "grid_a0.05_g0.01_h10": 5,
+   "grid_a0.05_g0.01_h60": 5,
+   "grid_a0.05_g0.05_h0": 5,
+   "grid_a0.05_g0.05_h10": 5,
+   "grid_a0.05_g0.05_h60": 5,
+   "grid_a0.1_g0.01_h0": 5,
+   "grid_a0.1_g0.01_h10": 5,
+   "grid_a0.1_g0.01_h60": 5,
+   "grid_a0.1_g0.05_h0": 5,
+   "grid_a0.1_g0.05_h10": 5,
+   "grid_a0.1_g0.05_h60": 5
+  }
+ },
+ "run03/cnn": {
+  "run": "run03",
+  "arm": "cnn",
+  "n": 5,
+  "primary": {
+   "far_normal": 0.1002261970844776,
+   "alarms_per_hour": 2.255089434400746,
+   "worst_well_far": 0.1328148148148148,
+   "known_lift": 0.7988842061934112,
+   "unseen_lift": 0.16770588681588502,
+   "known_detected": 0.9650973492845415,
+   "unseen_detected": 0.9666666666666668,
+   "known_chance": 0.8991696840399921,
+   "unseen_chance": 0.8186942572455213,
+   "delay_median_min": 0.0,
+   "labeled_windows_frac": 0.39511914653622704,
+   "episodes_per_hour": 1.6253491255795567,
+   "frozen_normal_frac": 0.0,
+   "identity_holds": 1.0,
+   "bound_holds": 1.0,
+   "bound_holds_prereg": 1.0,
+   "lam_in_range": 1.0
+  },
+  "paper": {
+   "far_normal": 0.3094523722449462,
+   "alarms_per_hour": 6.96267837551129,
+   "worst_well_far": 0.8045428716387619,
+   "known_lift": 0.5096436739256046,
+   "unseen_lift": 0.02177463232432413,
+   "known_detected": 0.9677973258268825,
+   "unseen_detected": 0.8433333333333334,
+   "known_chance": 0.6254784838118608,
+   "unseen_chance": 0.8781894869358379,
+   "delay_median_min": 0.0,
+   "labeled_windows_frac": 0.5179011268107757,
+   "episodes_per_hour": 1.6864717377408898
+  },
+  "bound": 5,
+  "ident": 5,
+  "unseen_boot_primary": [
+   0.9565217391304348,
+   0.875,
+   1.0
+  ],
+  "unseen_boot_paper": [
+   0.8260869565217391,
+   0.78125,
+   0.9285714285714286
+  ],
+  "n_unseen": 23,
+  "n_unseen_wells": 11,
+  "others": {
+   "paper_window": {
+    "alarms_per_hour": 6.96267837551129,
+    "worst_well_far": 0.8045428716387619,
+    "known_lift": 0.5096436739256046,
+    "unseen_lift": 0.02177463232432413,
+    "unseen_detected": 0.8433333333333334
+   },
+   "paper_asset": {
+    "alarms_per_hour": 19.899531143272178,
+    "worst_well_far": 0.9526666666666668,
+    "known_lift": 0.040644513070137306,
+    "unseen_lift": 0.009380585681633408,
+    "unseen_detected": 1.0
+   },
+   "paper_aci": {
+    "alarms_per_hour": 6.865611218519137,
+    "worst_well_far": 0.9207734368747802,
+    "known_lift": 0.6194144740707238,
+    "unseen_lift": -0.10463843300352393,
+    "unseen_detected": 0.8433333333333334
+   },
+   "static": {
+    "alarms_per_hour": 5.354848823778391,
+    "worst_well_far": 0.7228888888888889,
+    "known_lift": 0.4423187199154355,
+    "unseen_lift": 0.0020335135797399317,
+    "unseen_detected": 0.8033333333333335
+   },
+   "primary": {
+    "alarms_per_hour": 2.255089434400746,
+    "worst_well_far": 0.1328148148148148,
+    "known_lift": 0.7988842061934112,
+    "unseen_lift": 0.16770588681588502,
+    "unseen_detected": 0.9666666666666668
+   },
+   "no_deadtime": {
+    "alarms_per_hour": 2.2788213502090104,
+    "worst_well_far": 0.14245471357121842,
+    "known_lift": 0.8684407382755467,
+    "unseen_lift": 0.17335153271999051,
+    "unseen_detected": 0.4966666666666667
+   },
+   "no_antiwindup": {
+    "alarms_per_hour": 2.6878473555939597,
+    "worst_well_far": 0.26237037037037036,
+    "known_lift": 0.7442691355032369,
+    "unseen_lift": 0.20178634610426577,
+    "unseen_detected": 0.9333333333333332
+   },
+   "episode_end_labels": {
+    "alarms_per_hour": 2.459084228084283,
+    "worst_well_far": 0.19762962962962963,
+    "known_lift": 0.5811205842450772,
+    "unseen_lift": 0.11347661770366853,
+    "unseen_detected": 0.9666666666666668
+   },
+   "episode_start_labels": {
+    "alarms_per_hour": 3.5814036488148417,
+    "worst_well_far": 0.7894814814814815,
+    "known_lift": 0.5017697360560953,
+    "unseen_lift": 0.04367306478997586,
+    "unseen_detected": 0.9666666666666668
+   },
+   "grid_a0.05_g0.01_h0": {
+    "alarms_per_hour": 1.0470787414155691,
+    "worst_well_far": 0.07822222222222222,
+    "known_lift": 0.7950908003973935,
+    "unseen_lift": 0.2599252933128871,
+    "unseen_detected": 0.6133333333333333
+   },
+   "grid_a0.05_g0.01_h10": {
+    "alarms_per_hour": 1.077042237697873,
+    "worst_well_far": 0.08629629629629629,
+    "known_lift": 0.6885105981997235,
+    "unseen_lift": 0.050211493832332546,
+    "unseen_detected": 0.6133333333333333
+   },
+   "grid_a0.05_g0.01_h60": {
+    "alarms_per_hour": 1.105547180159556,
+    "worst_well_far": 0.10177777777777779,
+    "known_lift": 0.39889171956126956,
+    "unseen_lift": -0.02180159841041434,
+    "unseen_detected": 0.58
+   },
+   "grid_a0.05_g0.05_h0": {
+    "alarms_per_hour": 1.0964711372527192,
+    "worst_well_far": 0.06255555555555556,
+    "known_lift": 0.899730601742219,
+    "unseen_lift": 0.39067765226430284,
+    "unseen_detected": 0.6533333333333333
+   },
+   "grid_a0.05_g0.05_h10": {
+    "alarms_per_hour": 1.1416154299172387,
+    "worst_well_far": 0.07837037037037038,
+    "known_lift": 0.753190651009515,
+    "unseen_lift": 0.09221617868991752,
+    "unseen_detected": 0.6633333333333333
+   },
+   "grid_a0.05_g0.05_h60": {
+    "alarms_per_hour": 1.1769687375903213,
+    "worst_well_far": 0.09792592592592594,
+    "known_lift": 0.40426943800151804,
+    "unseen_lift": -0.0034519113241087253,
+    "unseen_detected": 0.6133333333333333
+   },
+   "grid_a0.1_g0.01_h0": {
+    "alarms_per_hour": 2.1515849383231975,
+    "worst_well_far": 0.14753901474289824,
+    "known_lift": 0.829944615653537,
+    "unseen_lift": 0.28817105363254447,
+    "unseen_detected": 0.6466666666666667
+   },
+   "grid_a0.1_g0.01_h10": {
+    "alarms_per_hour": 2.17962616041873,
+    "worst_well_far": 0.1555925925925926,
+    "known_lift": 0.7679170662672943,
+    "unseen_lift": 0.10699519249051608,
+    "unseen_detected": 0.6866666666666668
+   },
+   "grid_a0.1_g0.01_h60": {
+    "alarms_per_hour": 2.2094648807949935,
+    "worst_well_far": 0.17533333333333334,
+    "known_lift": 0.5237323130477755,
+    "unseen_lift": -0.03461539119037612,
+    "unseen_detected": 0.77
+   },
+   "grid_a0.1_g0.05_h0": {
+    "alarms_per_hour": 2.208271809769186,
+    "worst_well_far": 0.1160942760942761,
+    "known_lift": 0.8824600146966344,
+    "unseen_lift": 0.45846738426118494,
+    "unseen_detected": 0.9666666666666668
+   },
+   "grid_a0.1_g0.05_h10": {
+    "alarms_per_hour": 2.255089434400746,
+    "worst_well_far": 0.1328148148148148,
+    "known_lift": 0.7988842061934112,
+    "unseen_lift": 0.16770588681588502,
+    "unseen_detected": 0.9666666666666668
+   },
+   "grid_a0.1_g0.05_h60": {
+    "alarms_per_hour": 2.2709505229677576,
+    "worst_well_far": 0.16533333333333333,
+    "known_lift": 0.5256390526480951,
+    "unseen_lift": 0.007049748512877793,
+    "unseen_detected": 0.9666666666666668
+   }
+  },
+  "bound_others": {
+   "primary": 5,
+   "no_deadtime": 5,
+   "no_antiwindup": 0,
+   "grid_a0.05_g0.01_h0": 5,
+   "grid_a0.05_g0.01_h10": 5,
+   "grid_a0.05_g0.01_h60": 5,
+   "grid_a0.05_g0.05_h0": 5,
+   "grid_a0.05_g0.05_h10": 5,
+   "grid_a0.05_g0.05_h60": 5,
+   "grid_a0.1_g0.01_h0": 5,
+   "grid_a0.1_g0.01_h10": 5,
+   "grid_a0.1_g0.01_h60": 5,
+   "grid_a0.1_g0.05_h0": 5,
+   "grid_a0.1_g0.05_h10": 5,
+   "grid_a0.1_g0.05_h60": 5
+  }
+ },
+ "run03/lgbm": {
+  "run": "run03",
+  "arm": "lgbm",
+  "n": 5,
+  "primary": {
+   "far_normal": 0.10213347509017923,
+   "alarms_per_hour": 2.2980031895290325,
+   "worst_well_far": 0.13844444444444445,
+   "known_lift": 0.7816355274476497,
+   "unseen_lift": 0.10815164930559203,
+   "known_detected": 0.9749401829697397,
+   "unseen_detected": 0.8666666666666668,
+   "known_chance": 0.8348710346745388,
+   "unseen_chance": 0.8225102278100447,
+   "delay_median_min": 0.0,
+   "labeled_windows_frac": 0.3912831570460066,
+   "episodes_per_hour": 1.7099911702042747,
+   "frozen_normal_frac": 0.0,
+   "identity_holds": 1.0,
+   "bound_holds": 1.0,
+   "bound_holds_prereg": 1.0,
+   "lam_in_range": 1.0
+  },
+  "paper": {
+   "far_normal": 0.5559080690233189,
+   "alarms_per_hour": 12.507931553024674,
+   "worst_well_far": 0.927384015594542,
+   "known_lift": 0.39293653079369273,
+   "unseen_lift": -0.047513252327105626,
+   "known_detected": 0.9551724137931036,
+   "unseen_detected": 0.9,
+   "known_chance": 0.6974501712781416,
+   "unseen_chance": 0.8999968466236348,
+   "delay_median_min": 0.0,
+   "labeled_windows_frac": 0.6952133679697088,
+   "episodes_per_hour": 1.1673808669053602
+  },
+  "bound": 5,
+  "ident": 5,
+  "unseen_boot_primary": [
+   0.9130434782608695,
+   0.7058823529411765,
+   1.0
+  ],
+  "unseen_boot_paper": [
+   0.9565217391304348,
+   0.8235294117647058,
+   1.0
+  ],
+  "n_unseen": 23,
+  "n_unseen_wells": 11,
+  "others": {
+   "paper_window": {
+    "alarms_per_hour": 12.507931553024674,
+    "worst_well_far": 0.927384015594542,
+    "known_lift": 0.39293653079369273,
+    "unseen_lift": -0.047513252327105626,
+    "unseen_detected": 0.9
+   },
+   "paper_asset": {
+    "alarms_per_hour": 20.684165812639563,
+    "worst_well_far": 0.9918538011695907,
+    "known_lift": 0.30358316527554113,
+    "unseen_lift": 0.0098936264317678,
+    "unseen_detected": 1.0
+   },
+   "paper_aci": {
+    "alarms_per_hour": 9.723111209915983,
+    "worst_well_far": 0.9147368927368926,
+    "known_lift": 0.5469339383063985,
+    "unseen_lift": -0.03552074574379628,
+    "unseen_detected": 0.9
+   },
+   "static": {
+    "alarms_per_hour": 8.097964557636434,
+    "worst_well_far": 0.8364444444444444,
+    "known_lift": 0.43690156467919505,
+    "unseen_lift": -0.06610835111095416,
+    "unseen_detected": 0.8166666666666668
+   },
+   "primary": {
+    "alarms_per_hour": 2.2980031895290325,
+    "worst_well_far": 0.13844444444444445,
+    "known_lift": 0.7816355274476497,
+    "unseen_lift": 0.10815164930559203,
+    "unseen_detected": 0.8666666666666668
+   },
+   "no_deadtime": {
+    "alarms_per_hour": 2.3301499023929466,
+    "worst_well_far": 0.14014814814814816,
+    "known_lift": 0.837027339774734,
+    "unseen_lift": 0.08658045554653641,
+    "unseen_detected": 0.33999999999999997
+   },
+   "no_antiwindup": {
+    "alarms_per_hour": 2.7123067469428683,
+    "worst_well_far": 0.2636296296296296,
+    "known_lift": 0.7411427131309299,
+    "unseen_lift": 0.12905989362885675,
+    "unseen_detected": 0.8666666666666668
+   },
+   "episode_end_labels": {
+    "alarms_per_hour": 2.4350875968767065,
+    "worst_well_far": 0.18251851851851852,
+    "known_lift": 0.5980006066145345,
+    "unseen_lift": 0.08407214591061658,
+    "unseen_detected": 0.8666666666666668
+   },
+   "episode_start_labels": {
+    "alarms_per_hour": 3.1596324695849334,
+    "worst_well_far": 0.48348148148148146,
+    "known_lift": 0.5244645967072696,
+    "unseen_lift": 0.09628197438468386,
+    "unseen_detected": 0.8666666666666668
+   },
+   "grid_a0.05_g0.01_h0": {
+    "alarms_per_hour": 1.1131849448100835,
+    "worst_well_far": 0.07718518518518518,
+    "known_lift": 0.7699394695565165,
+    "unseen_lift": 0.15637754770186588,
+    "unseen_detected": 0.63
+   },
+   "grid_a0.05_g0.01_h10": {
+    "alarms_per_hour": 1.149182001321369,
+    "worst_well_far": 0.08577777777777777,
+    "known_lift": 0.6742491129137843,
+    "unseen_lift": 0.02735308899230336,
+    "unseen_detected": 0.7033333333333334
+   },
+   "grid_a0.05_g0.01_h60": {
+    "alarms_per_hour": 1.1631064585252289,
+    "worst_well_far": 0.09940740740740742,
+    "known_lift": 0.4034032558163461,
+    "unseen_lift": -0.019453400196702657,
+    "unseen_detected": 0.5633333333333332
+   },
+   "grid_a0.05_g0.05_h0": {
+    "alarms_per_hour": 1.1187746106617447,
+    "worst_well_far": 0.06204713804713804,
+    "known_lift": 0.871665486152474,
+    "unseen_lift": 0.32675232046282326,
+    "unseen_detected": 0.71
+   },
+   "grid_a0.05_g0.05_h10": {
+    "alarms_per_hour": 1.1759714361004021,
+    "worst_well_far": 0.08207407407407408,
+    "known_lift": 0.7412948108178415,
+    "unseen_lift": 0.04410883498236509,
+    "unseen_detected": 0.7433333333333334
+   },
+   "grid_a0.05_g0.05_h60": {
+    "alarms_per_hour": 1.194158598960031,
+    "worst_well_far": 0.09977777777777777,
+    "known_lift": 0.40697487861951187,
+    "unseen_lift": 0.0002487510787985668,
+    "unseen_detected": 0.7033333333333334
+   },
+   "grid_a0.1_g0.01_h0": {
+    "alarms_per_hour": 2.2718432857860646,
+    "worst_well_far": 0.14051851851851854,
+    "known_lift": 0.8005023927861851,
+    "unseen_lift": 0.18099120877374567,
+    "unseen_detected": 0.7433333333333334
+   },
+   "grid_a0.1_g0.01_h10": {
+    "alarms_per_hour": 2.2928901323909088,
+    "worst_well_far": 0.15274074074074073,
+    "known_lift": 0.7473682757044011,
+    "unseen_lift": 0.029213148674451316,
+    "unseen_detected": 0.7433333333333334
+   },
+   "grid_a0.1_g0.01_h60": {
+    "alarms_per_hour": 2.29812952146427,
+    "worst_well_far": 0.17259259259259258,
+    "known_lift": 0.5279274064254342,
+    "unseen_lift": -0.04820143457990573,
+    "unseen_detected": 0.7433333333333334
+   },
+   "grid_a0.1_g0.05_h0": {
+    "alarms_per_hour": 2.2509626986063065,
+    "worst_well_far": 0.11877489177489178,
+    "known_lift": 0.8612841620787457,
+    "unseen_lift": 0.3977722626073289,
+    "unseen_detected": 0.8333333333333334
+   },
+   "grid_a0.1_g0.05_h10": {
+    "alarms_per_hour": 2.2980031895290325,
+    "worst_well_far": 0.13844444444444445,
+    "known_lift": 0.7816355274476497,
+    "unseen_lift": 0.10815164930559203,
+    "unseen_detected": 0.8666666666666668
+   },
+   "grid_a0.1_g0.05_h60": {
+    "alarms_per_hour": 2.308755184993766,
+    "worst_well_far": 0.17207407407407405,
+    "known_lift": 0.5188669623627508,
+    "unseen_lift": -0.004648941387847603,
+    "unseen_detected": 0.8666666666666668
+   }
+  },
+  "bound_others": {
+   "primary": 5,
+   "no_deadtime": 5,
+   "no_antiwindup": 0,
+   "grid_a0.05_g0.01_h0": 5,
+   "grid_a0.05_g0.01_h10": 5,
+   "grid_a0.05_g0.01_h60": 5,
+   "grid_a0.05_g0.05_h0": 5,
+   "grid_a0.05_g0.05_h10": 5,
+   "grid_a0.05_g0.05_h60": 5,
+   "grid_a0.1_g0.01_h0": 5,
+   "grid_a0.1_g0.01_h10": 5,
+   "grid_a0.1_g0.01_h60": 5,
+   "grid_a0.1_g0.05_h0": 5,
+   "grid_a0.1_g0.05_h10": 5,
+   "grid_a0.1_g0.05_h60": 5
+  }
+ },
+ "run03/rf": {
+  "run": "run03",
+  "arm": "rf",
+  "n": 5,
+  "primary": {
+   "far_normal": 0.10096170954174513,
+   "alarms_per_hour": 2.2716384646892656,
+   "worst_well_far": 0.1348888888888889,
+   "known_lift": 0.794699916862426,
+   "unseen_lift": 0.0858370346657201,
+   "known_detected": 0.956934083978419,
+   "unseen_detected": 0.8266666666666668,
+   "known_chance": 0.7963058542332064,
+   "unseen_chance": 0.8201304362364812,
+   "delay_median_min": 0.0,
+   "labeled_windows_frac": 0.39146284138855425,
+   "episodes_per_hour": 1.6039546300556928,
+   "frozen_normal_frac": 0.0,
+   "identity_holds": 1.0,
+   "bound_holds": 1.0,
+   "bound_holds_prereg": 1.0,
+   "lam_in_range": 1.0
+  },
+  "paper": {
+   "far_normal": 0.3990888447851835,
+   "alarms_per_hour": 8.979499007666629,
+   "worst_well_far": 0.8424444444444446,
+   "known_lift": 0.350402735017648,
+   "unseen_lift": -0.07976436362940534,
+   "known_detected": 0.9131011025099696,
+   "unseen_detected": 0.77,
+   "known_chance": 0.6162872328497795,
+   "unseen_chance": 0.8835039206118719,
+   "delay_median_min": 0.0,
+   "labeled_windows_frac": 0.5882889846477707,
+   "episodes_per_hour": 1.0157763108733233
+  },
+  "bound": 5,
+  "ident": 5,
+  "unseen_boot_primary": [
+   0.8695652173913043,
+   0.6428571428571429,
+   1.0
+  ],
+  "unseen_boot_paper": [
+   0.8260869565217391,
+   0.6470588235294118,
+   0.9565217391304348
+  ],
+  "n_unseen": 23,
+  "n_unseen_wells": 11,
+  "others": {
+   "paper_window": {
+    "alarms_per_hour": 8.979499007666629,
+    "worst_well_far": 0.8424444444444446,
+    "known_lift": 0.350402735017648,
+    "unseen_lift": -0.07976436362940534,
+    "unseen_detected": 0.77
+   },
+   "paper_asset": {
+    "alarms_per_hour": 16.46945141084922,
+    "worst_well_far": 0.8594304207119741,
+    "known_lift": 0.14414698727910638,
+    "unseen_lift": -0.029061543125759946,
+    "unseen_detected": 0.82
+   },
+   "paper_aci": {
+    "alarms_per_hour": 7.220135977967803,
+    "worst_well_far": 0.9178537758537759,
+    "known_lift": 0.5213497084000714,
+    "unseen_lift": -0.1323808484385221,
+    "unseen_detected": 0.77
+   },
+   "static": {
+    "alarms_per_hour": 4.30162095332196,
+    "worst_well_far": 0.7307407407407407,
+    "known_lift": 0.4389739975555698,
+    "unseen_lift": -0.10349459529572444,
+    "unseen_detected": 0.67
+   },
+   "primary": {
+    "alarms_per_hour": 2.2716384646892656,
+    "worst_well_far": 0.1348888888888889,
+    "known_lift": 0.794699916862426,
+    "unseen_lift": 0.0858370346657201,
+    "unseen_detected": 0.8266666666666668
+   },
+   "no_deadtime": {
+    "alarms_per_hour": 2.32279880592779,
+    "worst_well_far": 0.14681481481481481,
+    "known_lift": 0.8410894949622177,
+    "unseen_lift": -0.01778558610638618,
+    "unseen_detected": 0.30666666666666664
+   },
+   "no_antiwindup": {
+    "alarms_per_hour": 2.688038825395694,
+    "worst_well_far": 0.2624444444444445,
+    "known_lift": 0.7465023872996611,
+    "unseen_lift": 0.11227221529134743,
+    "unseen_detected": 0.8266666666666668
+   },
+   "episode_end_labels": {
+    "alarms_per_hour": 2.4533074578573597,
+    "worst_well_far": 0.19755555555555557,
+    "known_lift": 0.5837792647219058,
+    "unseen_lift": 0.0651573079110309,
+    "unseen_detected": 0.7933333333333333
+   },
+   "episode_start_labels": {
+    "alarms_per_hour": 3.310715128039034,
+    "worst_well_far": 0.5900740740740741,
+    "known_lift": 0.49257528578569393,
+    "unseen_lift": 0.0808507855074399,
+    "unseen_detected": 0.8266666666666668
+   },
+   "grid_a0.05_g0.01_h0": {
+    "alarms_per_hour": 1.0766223713815561,
+    "worst_well_far": 0.07237037037037038,
+    "known_lift": 0.8024344687809671,
+    "unseen_lift": 0.15766454872292027,
+    "unseen_detected": 0.52
+   },
+   "grid_a0.05_g0.01_h10": {
+    "alarms_per_hour": 1.1115126618412627,
+    "worst_well_far": 0.08370370370370371,
+    "known_lift": 0.6902864664888178,
+    "unseen_lift": 0.017410511106293672,
+    "unseen_detected": 0.5866666666666667
+   },
+   "grid_a0.05_g0.01_h60": {
+    "alarms_per_hour": 1.1398423190724736,
+    "worst_well_far": 0.10133333333333332,
+    "known_lift": 0.4003112813761889,
+    "unseen_lift": -0.022279209511649915,
+    "unseen_detected": 0.48666666666666664
+   },
+   "grid_a0.05_g0.05_h0": {
+    "alarms_per_hour": 1.1009122340955877,
+    "worst_well_far": 0.061111111111111116,
+    "known_lift": 0.8863340351421076,
+    "unseen_lift": 0.27039248644783187,
+    "unseen_detected": 0.5866666666666667
+   },
+   "grid_a0.05_g0.05_h10": {
+    "alarms_per_hour": 1.1563173986890911,
+    "worst_well_far": 0.08022222222222222,
+    "known_lift": 0.7477346637964024,
+    "unseen_lift": 0.04740771317731122,
+    "unseen_detected": 0.6533333333333333
+   },
+   "grid_a0.05_g0.05_h60": {
+    "alarms_per_hour": 1.1804689794328938,
+    "worst_well_far": 0.09911111111111111,
+    "known_lift": 0.40563848390622903,
+    "unseen_lift": -0.004162742525528842,
+    "unseen_detected": 0.63
+   },
+   "grid_a0.1_g0.01_h0": {
+    "alarms_per_hour": 2.1922619047057195,
+    "worst_well_far": 0.136,
+    "known_lift": 0.8307081217430874,
+    "unseen_lift": 0.1478085021195529,
+    "unseen_detected": 0.62
+   },
+   "grid_a0.1_g0.01_h10": {
+    "alarms_per_hour": 2.2218072427506397,
+    "worst_well_far": 0.1494814814814815,
+    "known_lift": 0.771572505150963,
+    "unseen_lift": 0.003924241885957835,
+    "unseen_detected": 0.67
+   },
+   "grid_a0.1_g0.01_h60": {
+    "alarms_per_hour": 2.2447191797052413,
+    "worst_well_far": 0.1734074074074074,
+    "known_lift": 0.5340208651940218,
+    "unseen_lift": -0.04995468225393754,
+    "unseen_detected": 0.63
+   },
+   "grid_a0.1_g0.05_h0": {
+    "alarms_per_hour": 2.220522834624636,
+    "worst_well_far": 0.1129888529306005,
+    "known_lift": 0.8776533309239248,
+    "unseen_lift": 0.3641690325887378,
+    "unseen_detected": 0.7433333333333334
+   },
+   "grid_a0.1_g0.05_h10": {
+    "alarms_per_hour": 2.2716384646892656,
+    "worst_well_far": 0.1348888888888889,
+    "known_lift": 0.794699916862426,
+    "unseen_lift": 0.0858370346657201,
+    "unseen_detected": 0.8266666666666668
+   },
+   "grid_a0.1_g0.05_h60": {
+    "alarms_per_hour": 2.2817363959924526,
+    "worst_well_far": 0.1671851851851852,
+    "known_lift": 0.5256795034847833,
+    "unseen_lift": -0.004542898326602722,
+    "unseen_detected": 0.8266666666666668
+   }
+  },
+  "bound_others": {
+   "primary": 5,
+   "no_deadtime": 5,
+   "no_antiwindup": 0,
+   "grid_a0.05_g0.01_h0": 5,
+   "grid_a0.05_g0.01_h10": 5,
+   "grid_a0.05_g0.01_h60": 5,
+   "grid_a0.05_g0.05_h0": 5,
+   "grid_a0.05_g0.05_h10": 5,
+   "grid_a0.05_g0.05_h60": 5,
+   "grid_a0.1_g0.01_h0": 5,
+   "grid_a0.1_g0.01_h10": 5,
+   "grid_a0.1_g0.01_h60": 5,
+   "grid_a0.1_g0.05_h0": 5,
+   "grid_a0.1_g0.05_h10": 5,
+   "grid_a0.1_g0.05_h60": 5
+  }
+ },
+ "run03/transformer": {
+  "run": "run03",
+  "arm": "transformer",
+  "n": 5,
+  "primary": {
+   "far_normal": 0.10038781128705399,
+   "alarms_per_hour": 2.258725753958714,
+   "worst_well_far": 0.13814814814814816,
+   "known_lift": 0.7928666751529878,
+   "unseen_lift": 0.15370113890988907,
+   "known_detected": 0.9603823598404879,
+   "unseen_detected": 0.9166666666666667,
+   "known_chance": 0.8236449086927997,
+   "unseen_chance": 0.8200621358140197,
+   "delay_median_min": 0.0,
+   "labeled_windows_frac": 0.3921978218015742,
+   "episodes_per_hour": 1.6348010564300446,
+   "frozen_normal_frac": 0.0,
+   "identity_holds": 1.0,
+   "bound_holds": 1.0,
+   "bound_holds_prereg": 1.0,
+   "lam_in_range": 1.0
+  },
+  "paper": {
+   "far_normal": 0.3714289247497119,
+   "alarms_per_hour": 8.357150806868518,
+   "worst_well_far": 0.8333725820513959,
+   "known_lift": 0.5096554510902672,
+   "unseen_lift": -0.012515545497951286,
+   "known_detected": 0.9892517006802721,
+   "unseen_detected": 0.9266666666666667,
+   "known_chance": 0.6279052573867393,
+   "unseen_chance": 0.8940658897141871,
+   "delay_median_min": 0.0,
+   "labeled_windows_frac": 0.5659325842151419,
+   "episodes_per_hour": 2.051503774561911
+  },
+  "bound": 5,
+  "ident": 5,
+  "unseen_boot_primary": [
+   0.9130434782608695,
+   0.8260869565217391,
+   1.0
+  ],
+  "unseen_boot_paper": [
+   0.9130434782608695,
+   0.8260869565217391,
+   1.0
+  ],
+  "n_unseen": 23,
+  "n_unseen_wells": 11,
+  "others": {
+   "paper_window": {
+    "alarms_per_hour": 8.357150806868518,
+    "worst_well_far": 0.8333725820513959,
+    "known_lift": 0.5096554510902672,
+    "unseen_lift": -0.012515545497951286,
+    "unseen_detected": 0.9266666666666667
+   },
+   "paper_asset": {
+    "alarms_per_hour": 22.5,
+    "worst_well_far": 1.0,
+    "known_lift": -0.0015553522415370593,
+    "unseen_lift": -0.0008510638297872351,
+    "unseen_detected": 1.0
+   },
+   "paper_aci": {
+    "alarms_per_hour": 9.188232205398792,
+    "worst_well_far": 0.9193640111716983,
+    "known_lift": 0.521455654309223,
+    "unseen_lift": -0.10029149835773805,
+    "unseen_detected": 0.9266666666666667
+   },
+   "static": {
+    "alarms_per_hour": 4.028998653483676,
+    "worst_well_far": 0.6997087378640776,
+    "known_lift": 0.48105770614993676,
+    "unseen_lift": -0.07290660974042404,
+    "unseen_detected": 0.77
+   },
+   "primary": {
+    "alarms_per_hour": 2.258725753958714,
+    "worst_well_far": 0.13814814814814816,
+    "known_lift": 0.7928666751529878,
+    "unseen_lift": 0.15370113890988907,
+    "unseen_detected": 0.9166666666666667
+   },
+   "no_deadtime": {
+    "alarms_per_hour": 2.270153979056395,
+    "worst_well_far": 0.1431111111111111,
+    "known_lift": 0.8656957089986281,
+    "unseen_lift": 0.09885786294298851,
+    "unseen_detected": 0.7366666666666666
+   },
+   "no_antiwindup": {
+    "alarms_per_hour": 2.6752660546191365,
+    "worst_well_far": 0.26311111111111113,
+    "known_lift": 0.7467679564996186,
+    "unseen_lift": 0.18879042729812218,
+    "unseen_detected": 0.95
+   },
+   "episode_end_labels": {
+    "alarms_per_hour": 2.4324434866876024,
+    "worst_well_far": 0.19318518518518518,
+    "known_lift": 0.5944091332345106,
+    "unseen_lift": 0.09949551545931545,
+    "unseen_detected": 0.95
+   },
+   "episode_start_labels": {
+    "alarms_per_hour": 3.3795053807541775,
+    "worst_well_far": 0.6647407407407407,
+    "known_lift": 0.499714448906443,
+    "unseen_lift": 0.09553284053249397,
+    "unseen_detected": 0.9166666666666667
+   },
+   "grid_a0.05_g0.01_h0": {
+    "alarms_per_hour": 1.0501831368671397,
+    "worst_well_far": 0.07799999999999999,
+    "known_lift": 0.770798103336445,
+    "unseen_lift": 0.2740669860655024,
+    "unseen_detected": 0.6133333333333333
+   },
+   "grid_a0.05_g0.01_h10": {
+    "alarms_per_hour": 1.072783386493364,
+    "worst_well_far": 0.08711111111111111,
+    "known_lift": 0.674452695143999,
+    "unseen_lift": 0.03970259657314762,
+    "unseen_detected": 0.6466666666666667
+   },
+   "grid_a0.05_g0.01_h60": {
+    "alarms_per_hour": 1.0920166471440695,
+    "worst_well_far": 0.10111111111111111,
+    "known_lift": 0.4085716068905844,
+    "unseen_lift": -0.02541454056203899,
+    "unseen_detected": 0.6466666666666667
+   },
+   "grid_a0.05_g0.05_h0": {
+    "alarms_per_hour": 1.1009367099566054,
+    "worst_well_far": 0.06385185185185185,
+    "known_lift": 0.8855118707651736,
+    "unseen_lift": 0.36671456341904063,
+    "unseen_detected": 0.6533333333333333
+   },
+   "grid_a0.05_g0.05_h10": {
+    "alarms_per_hour": 1.145399311142755,
+    "worst_well_far": 0.08133333333333333,
+    "known_lift": 0.745847700340533,
+    "unseen_lift": 0.08076995714432615,
+    "unseen_detected": 0.6633333333333333
+   },
+   "grid_a0.05_g0.05_h60": {
+    "alarms_per_hour": 1.170428672642387,
+    "worst_well_far": 0.09866666666666667,
+    "known_lift": 0.4053424207427413,
+    "unseen_lift": -0.0035865145640120305,
+    "unseen_detected": 0.6466666666666667
+   },
+   "grid_a0.1_g0.01_h0": {
+    "alarms_per_hour": 2.155851458178792,
+    "worst_well_far": 0.1499259259259259,
+    "known_lift": 0.8136866366261183,
+    "unseen_lift": 0.2715063012744291,
+    "unseen_detected": 0.77
+   },
+   "grid_a0.1_g0.01_h10": {
+    "alarms_per_hour": 2.176467209676897,
+    "worst_well_far": 0.15874074074074074,
+    "known_lift": 0.7525942530348761,
+    "unseen_lift": 0.07904433268749471,
+    "unseen_detected": 0.77
+   },
+   "grid_a0.1_g0.01_h60": {
+    "alarms_per_hour": 2.1885065294177357,
+    "worst_well_far": 0.17674074074074075,
+    "known_lift": 0.530455646277915,
+    "unseen_lift": -0.05137009205136396,
+    "unseen_detected": 0.72
+   },
+   "grid_a0.1_g0.05_h0": {
+    "alarms_per_hour": 2.211420029188767,
+    "worst_well_far": 0.11762962962962961,
+    "known_lift": 0.8762832041471892,
+    "unseen_lift": 0.4208706473210876,
+    "unseen_detected": 0.8766666666666667
+   },
+   "grid_a0.1_g0.05_h10": {
+    "alarms_per_hour": 2.258725753958714,
+    "worst_well_far": 0.13814814814814816,
+    "known_lift": 0.7928666751529878,
+    "unseen_lift": 0.15370113890988907,
+    "unseen_detected": 0.9166666666666667
+   },
+   "grid_a0.1_g0.05_h60": {
+    "alarms_per_hour": 2.268694723847231,
+    "worst_well_far": 0.16933333333333334,
+    "known_lift": 0.5246841840125318,
+    "unseen_lift": 0.0069824384332249825,
+    "unseen_detected": 1.0
+   }
+  },
+  "bound_others": {
+   "primary": 5,
+   "no_deadtime": 5,
+   "no_antiwindup": 0,
+   "grid_a0.05_g0.01_h0": 5,
+   "grid_a0.05_g0.01_h10": 5,
+   "grid_a0.05_g0.01_h60": 5,
+   "grid_a0.05_g0.05_h0": 5,
+   "grid_a0.05_g0.05_h10": 5,
+   "grid_a0.05_g0.05_h60": 5,
+   "grid_a0.1_g0.01_h0": 5,
+   "grid_a0.1_g0.01_h10": 5,
+   "grid_a0.1_g0.01_h60": 5,
+   "grid_a0.1_g0.05_h0": 5,
+   "grid_a0.1_g0.05_h10": 5,
+   "grid_a0.1_g0.05_h60": 5
+  }
+ },
+ "rot3/rf": {
+  "run": "rot3",
+  "arm": "rf",
+  "n": 5,
+  "primary": {
+   "far_normal": 0.10165710670370712,
+   "alarms_per_hour": 2.28728490083341,
+   "worst_well_far": 0.10469630386646227,
+   "known_lift": 0.6882610387723815,
+   "unseen_lift": 0.9241293302979237,
+   "known_detected": 0.9749933788865934,
+   "unseen_detected": 1.0,
+   "known_chance": 0.9058236077274205,
+   "unseen_chance": 0.9976517459205532,
+   "delay_median_min": 0.0,
+   "labeled_windows_frac": 0.3489039665117968,
+   "episodes_per_hour": 1.5133845932769632,
+   "frozen_normal_frac": 0.0,
+   "identity_holds": 1.0,
+   "bound_holds": 1.0,
+   "bound_holds_prereg": 1.0,
+   "lam_in_range": 1.0
+  },
+  "paper": {
+   "far_normal": 0.4139466763449753,
+   "alarms_per_hour": 9.313800217761944,
+   "worst_well_far": 0.7159181286549707,
+   "known_lift": 0.25297277557899844,
+   "unseen_lift": 0.4258564221198543,
+   "known_detected": 0.9778082979576703,
+   "unseen_detected": 1.0,
+   "known_chance": 0.9816437245703918,
+   "unseen_chance": 0.9999999999999988,
+   "delay_median_min": 1.3333333333333333,
+   "labeled_windows_frac": 0.5223228617895801,
+   "episodes_per_hour": 2.693000957476921
+  },
+  "bound": 5,
+  "ident": 5,
+  "unseen_boot_primary": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "unseen_boot_paper": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "n_unseen": 97,
+  "n_unseen_wells": 7,
+  "others": {
+   "paper_window": {
+    "alarms_per_hour": 9.313800217761944,
+    "worst_well_far": 0.7159181286549707,
+    "known_lift": 0.25297277557899844,
+    "unseen_lift": 0.4258564221198543,
+    "unseen_detected": 1.0
+   },
+   "paper_asset": {
+    "alarms_per_hour": 18.648686729007437,
+    "worst_well_far": 0.9579473684210527,
+    "known_lift": -0.061359837043813335,
+    "unseen_lift": -0.03358628808760094,
+    "unseen_detected": 1.0
+   },
+   "paper_aci": {
+    "alarms_per_hour": 5.674600404749777,
+    "worst_well_far": 0.605414445203919,
+    "known_lift": 0.6027173925527485,
+    "unseen_lift": 0.5495903839903917,
+    "unseen_detected": 1.0
+   },
+   "static": {
+    "alarms_per_hour": 1.9200698929410376,
+    "worst_well_far": 0.14223495902647665,
+    "known_lift": 0.3314597372580259,
+    "unseen_lift": 0.7470206382514647,
+    "unseen_detected": 1.0
+   },
+   "primary": {
+    "alarms_per_hour": 2.28728490083341,
+    "worst_well_far": 0.10469630386646227,
+    "known_lift": 0.6882610387723815,
+    "unseen_lift": 0.9241293302979237,
+    "unseen_detected": 1.0
+   },
+   "no_deadtime": {
+    "alarms_per_hour": 2.3026003483052695,
+    "worst_well_far": 0.10532016124453529,
+    "known_lift": 0.7667294046159998,
+    "unseen_lift": 0.9195882958598013,
+    "unseen_detected": 1.0
+   },
+   "no_antiwindup": {
+    "alarms_per_hour": 2.651604080973036,
+    "worst_well_far": 0.12396728823267358,
+    "known_lift": 0.7859371507805284,
+    "unseen_lift": 0.9149079132430232,
+    "unseen_detected": 1.0
+   },
+   "episode_end_labels": {
+    "alarms_per_hour": 2.3786822668933225,
+    "worst_well_far": 0.10925770737523419,
+    "known_lift": 0.5854486516879215,
+    "unseen_lift": 0.7618758090763812,
+    "unseen_detected": 1.0
+   },
+   "episode_start_labels": {
+    "alarms_per_hour": 2.3028708050476707,
+    "worst_well_far": 0.1053278828138307,
+    "known_lift": 0.7317188753800953,
+    "unseen_lift": 0.924284510662925,
+    "unseen_detected": 1.0
+   },
+   "grid_a0.05_g0.01_h0": {
+    "alarms_per_hour": 1.1007263825567666,
+    "worst_well_far": 0.053812865497076014,
+    "known_lift": 0.6052177445358032,
+    "unseen_lift": 0.9466059046395292,
+    "unseen_detected": 1.0
+   },
+   "grid_a0.05_g0.01_h10": {
+    "alarms_per_hour": 1.1194807929410129,
+    "worst_well_far": 0.054582183614375744,
+    "known_lift": 0.5170079154479256,
+    "unseen_lift": 0.933789590857036,
+    "unseen_detected": 1.0
+   },
+   "grid_a0.05_g0.01_h60": {
+    "alarms_per_hour": 1.1521627427029775,
+    "worst_well_far": 0.05607017543859649,
+    "known_lift": 0.3070162850241278,
+    "unseen_lift": 0.7482314194973207,
+    "unseen_detected": 1.0
+   },
+   "grid_a0.05_g0.05_h0": {
+    "alarms_per_hour": 1.1317383717669691,
+    "worst_well_far": 0.05303832396525293,
+    "known_lift": 0.7608830991494417,
+    "unseen_lift": 0.9652193309035806,
+    "unseen_detected": 1.0
+   },
+   "grid_a0.05_g0.05_h10": {
+    "alarms_per_hour": 1.162751336248585,
+    "worst_well_far": 0.0541454607392267,
+    "known_lift": 0.5978386461653882,
+    "unseen_lift": 0.9598043300901005,
+    "unseen_detected": 1.0
+   },
+   "grid_a0.05_g0.05_h60": {
+    "alarms_per_hour": 1.2065169164391751,
+    "worst_well_far": 0.0568821570249687,
+    "known_lift": 0.29944509974287,
+    "unseen_lift": 0.7369100967744616,
+    "unseen_detected": 1.0
+   },
+   "grid_a0.1_g0.01_h0": {
+    "alarms_per_hour": 2.2235987140851963,
+    "worst_well_far": 0.10830284448986545,
+    "known_lift": 0.6873496350887272,
+    "unseen_lift": 0.9407931440438004,
+    "unseen_detected": 1.0
+   },
+   "grid_a0.1_g0.01_h10": {
+    "alarms_per_hour": 2.2372219127499378,
+    "worst_well_far": 0.10665559529892694,
+    "known_lift": 0.6350548772708203,
+    "unseen_lift": 0.9387078509355815,
+    "unseen_detected": 1.0
+   },
+   "grid_a0.1_g0.01_h60": {
+    "alarms_per_hour": 2.2666995530952296,
+    "worst_well_far": 0.10655750487329434,
+    "known_lift": 0.4545299570553036,
+    "unseen_lift": 0.8787065347205646,
+    "unseen_detected": 1.0
+   },
+   "grid_a0.1_g0.05_h0": {
+    "alarms_per_hour": 2.25437974257065,
+    "worst_well_far": 0.10323828989950605,
+    "known_lift": 0.7936807227072512,
+    "unseen_lift": 0.922186173369071,
+    "unseen_detected": 1.0
+   },
+   "grid_a0.1_g0.05_h10": {
+    "alarms_per_hour": 2.28728490083341,
+    "worst_well_far": 0.10469630386646227,
+    "known_lift": 0.6882610387723815,
+    "unseen_lift": 0.9241293302979237,
+    "unseen_detected": 1.0
+   },
+   "grid_a0.1_g0.05_h60": {
+    "alarms_per_hour": 2.3328129489564517,
+    "worst_well_far": 0.10914619883040937,
+    "known_lift": 0.4360848617144697,
+    "unseen_lift": 0.8719867028635694,
+    "unseen_detected": 1.0
+   }
+  },
+  "bound_others": {
+   "primary": 5,
+   "no_deadtime": 5,
+   "no_antiwindup": 2,
+   "grid_a0.05_g0.01_h0": 5,
+   "grid_a0.05_g0.01_h10": 5,
+   "grid_a0.05_g0.01_h60": 5,
+   "grid_a0.05_g0.05_h0": 5,
+   "grid_a0.05_g0.05_h10": 5,
+   "grid_a0.05_g0.05_h60": 5,
+   "grid_a0.1_g0.01_h0": 5,
+   "grid_a0.1_g0.01_h10": 5,
+   "grid_a0.1_g0.01_h60": 5,
+   "grid_a0.1_g0.05_h0": 5,
+   "grid_a0.1_g0.05_h10": 5,
+   "grid_a0.1_g0.05_h60": 5
+  }
+ },
+ "rot3/transformer": {
+  "run": "rot3",
+  "arm": "transformer",
+  "n": 5,
+  "primary": {
+   "far_normal": 0.10052170859217832,
+   "alarms_per_hour": 2.261738443324012,
+   "worst_well_far": 0.10471197411003237,
+   "known_lift": 0.7352300426328575,
+   "unseen_lift": 0.9417761638804475,
+   "known_detected": 0.9814449917898195,
+   "unseen_detected": 1.0,
+   "known_chance": 0.7981874244045846,
+   "unseen_chance": 0.8568850721237151,
+   "delay_median_min": 0.0,
+   "labeled_windows_frac": 0.35337933897945334,
+   "episodes_per_hour": 1.5494038804128223,
+   "frozen_normal_frac": 0.0,
+   "identity_holds": 1.0,
+   "bound_holds": 1.0,
+   "bound_holds_prereg": 1.0,
+   "lam_in_range": 1.0
+  },
+  "paper": {
+   "far_normal": 0.4186531555680581,
+   "alarms_per_hour": 9.41969600028131,
+   "worst_well_far": 0.573335615271721,
+   "known_lift": 0.4720621029692299,
+   "unseen_lift": 0.7035000603677564,
+   "known_detected": 0.9966666666666667,
+   "unseen_detected": 1.0,
+   "known_chance": 0.8430898468929238,
+   "unseen_chance": 0.6125,
+   "delay_median_min": 0.0,
+   "labeled_windows_frac": 0.5744331023316379,
+   "episodes_per_hour": 2.707292040628719
+  },
+  "bound": 5,
+  "ident": 5,
+  "unseen_boot_primary": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "unseen_boot_paper": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "n_unseen": 97,
+  "n_unseen_wells": 7,
+  "others": {
+   "paper_window": {
+    "alarms_per_hour": 9.41969600028131,
+    "worst_well_far": 0.573335615271721,
+    "known_lift": 0.4720621029692299,
+    "unseen_lift": 0.7035000603677564,
+    "unseen_detected": 1.0
+   },
+   "paper_asset": {
+    "alarms_per_hour": 22.131018960266086,
+    "worst_well_far": 1.0,
+    "known_lift": -0.01766877780434774,
+    "unseen_lift": -0.011227969232632778,
+    "unseen_detected": 1.0
+   },
+   "paper_aci": {
+    "alarms_per_hour": 6.36670527120808,
+    "worst_well_far": 0.6712132510604032,
+    "known_lift": 0.6595954147316468,
+    "unseen_lift": 0.8245566892818138,
+    "unseen_detected": 1.0
+   },
+   "static": {
+    "alarms_per_hour": 2.041449251300688,
+    "worst_well_far": 0.19938879231742226,
+    "known_lift": 0.5039793545544868,
+    "unseen_lift": 0.8673834472799475,
+    "unseen_detected": 0.99375
+   },
+   "primary": {
+    "alarms_per_hour": 2.261738443324012,
+    "worst_well_far": 0.10471197411003237,
+    "known_lift": 0.7352300426328575,
+    "unseen_lift": 0.9417761638804475,
+    "unseen_detected": 1.0
+   },
+   "no_deadtime": {
+    "alarms_per_hour": 2.255211640308652,
+    "worst_well_far": 0.10586109212425003,
+    "known_lift": 0.8196685239810135,
+    "unseen_lift": 0.9441503980511309,
+    "unseen_detected": 1.0
+   },
+   "no_antiwindup": {
+    "alarms_per_hour": 2.6348708728725247,
+    "worst_well_far": 0.12436109691704991,
+    "known_lift": 0.8142077017472887,
+    "unseen_lift": 0.9356364645791693,
+    "unseen_detected": 1.0
+   },
+   "episode_end_labels": {
+    "alarms_per_hour": 2.3672084311624366,
+    "worst_well_far": 0.11011548288196218,
+    "known_lift": 0.6060912149193641,
+    "unseen_lift": 0.7881585494795904,
+    "unseen_detected": 1.0
+   },
+   "episode_start_labels": {
+    "alarms_per_hour": 2.299837886066787,
+    "worst_well_far": 0.10667688639073411,
+    "known_lift": 0.7843110799069783,
+    "unseen_lift": 0.9444865645125471,
+    "unseen_detected": 1.0
+   },
+   "grid_a0.05_g0.01_h0": {
+    "alarms_per_hour": 1.055226874294299,
+    "worst_well_far": 0.053077972709551655,
+    "known_lift": 0.6719188272699664,
+    "unseen_lift": 0.9528197585052232,
+    "unseen_detected": 1.0
+   },
+   "grid_a0.05_g0.01_h10": {
+    "alarms_per_hour": 1.07301495126158,
+    "worst_well_far": 0.05246003898635478,
+    "known_lift": 0.5840671019519311,
+    "unseen_lift": 0.9434082079564308,
+    "unseen_detected": 1.0
+   },
+   "grid_a0.05_g0.01_h60": {
+    "alarms_per_hour": 1.1110533421224917,
+    "worst_well_far": 0.05445614035087719,
+    "known_lift": 0.34859855457915523,
+    "unseen_lift": 0.7740259541767165,
+    "unseen_detected": 1.0
+   },
+   "grid_a0.05_g0.05_h0": {
+    "alarms_per_hour": 1.1115537623189558,
+    "worst_well_far": 0.051689320388349516,
+    "known_lift": 0.8228042679066343,
+    "unseen_lift": 0.9671429441176669,
+    "unseen_detected": 1.0
+   },
+   "grid_a0.05_g0.05_h10": {
+    "alarms_per_hour": 1.1481346893178226,
+    "worst_well_far": 0.05365423266905127,
+    "known_lift": 0.6441924698044551,
+    "unseen_lift": 0.960974497888712,
+    "unseen_detected": 1.0
+   },
+   "grid_a0.05_g0.05_h60": {
+    "alarms_per_hour": 1.1978207049289735,
+    "worst_well_far": 0.056480536286302216,
+    "known_lift": 0.3128255717880462,
+    "unseen_lift": 0.7470081819092284,
+    "unseen_detected": 1.0
+   },
+   "grid_a0.1_g0.01_h0": {
+    "alarms_per_hour": 2.166058408457796,
+    "worst_well_far": 0.10754658490887412,
+    "known_lift": 0.7400463049308532,
+    "unseen_lift": 0.9404304078524796,
+    "unseen_detected": 1.0
+   },
+   "grid_a0.1_g0.01_h10": {
+    "alarms_per_hour": 2.1786079528756646,
+    "worst_well_far": 0.10582916027933913,
+    "known_lift": 0.6886383571960462,
+    "unseen_lift": 0.9391183568252973,
+    "unseen_detected": 1.0
+   },
+   "grid_a0.1_g0.01_h60": {
+    "alarms_per_hour": 2.211755340243699,
+    "worst_well_far": 0.10538401559454191,
+    "known_lift": 0.4969175004761639,
+    "unseen_lift": 0.9028874820232738,
+    "unseen_detected": 1.0
+   },
+   "grid_a0.1_g0.05_h0": {
+    "alarms_per_hour": 2.2234477211485464,
+    "worst_well_far": 0.10457704057141973,
+    "known_lift": 0.84386859672932,
+    "unseen_lift": 0.9436130525777429,
+    "unseen_detected": 1.0
+   },
+   "grid_a0.1_g0.05_h10": {
+    "alarms_per_hour": 2.261738443324012,
+    "worst_well_far": 0.10471197411003237,
+    "known_lift": 0.7352300426328575,
+    "unseen_lift": 0.9417761638804475,
+    "unseen_detected": 1.0
+   },
+   "grid_a0.1_g0.05_h60": {
+    "alarms_per_hour": 2.322888149712556,
+    "worst_well_far": 0.10859649122807018,
+    "known_lift": 0.45481629323318734,
+    "unseen_lift": 0.9002490642997756,
+    "unseen_detected": 1.0
+   }
+  },
+  "bound_others": {
+   "primary": 5,
+   "no_deadtime": 5,
+   "no_antiwindup": 2,
+   "grid_a0.05_g0.01_h0": 5,
+   "grid_a0.05_g0.01_h10": 5,
+   "grid_a0.05_g0.01_h60": 5,
+   "grid_a0.05_g0.05_h0": 5,
+   "grid_a0.05_g0.05_h10": 5,
+   "grid_a0.05_g0.05_h60": 5,
+   "grid_a0.1_g0.01_h0": 5,
+   "grid_a0.1_g0.01_h10": 5,
+   "grid_a0.1_g0.01_h60": 5,
+   "grid_a0.1_g0.05_h0": 5,
+   "grid_a0.1_g0.05_h10": 5,
+   "grid_a0.1_g0.05_h60": 5
+  }
+ },
+ "rot4/rf": {
+  "run": "rot4",
+  "arm": "rf",
+  "n": 5,
+  "primary": {
+   "far_normal": 0.10228078017680184,
+   "alarms_per_hour": 2.3013175539780417,
+   "worst_well_far": 0.13010759664774263,
+   "known_lift": 0.32811467926743915,
+   "unseen_lift": 0.6703810919898288,
+   "known_detected": 0.6977272727272728,
+   "unseen_detected": 1.0,
+   "known_chance": 0.6939688275230049,
+   "unseen_chance": 0.994563234072035,
+   "delay_median_min": 1.8666666666666665,
+   "labeled_windows_frac": 0.2588906627304084,
+   "episodes_per_hour": 1.8231981220313411,
+   "frozen_normal_frac": 0.0,
+   "identity_holds": 1.0,
+   "bound_holds": 1.0,
+   "bound_holds_prereg": 1.0,
+   "lam_in_range": 1.0
+  },
+  "paper": {
+   "far_normal": 0.1150101110026837,
+   "alarms_per_hour": 2.5877274975603823,
+   "worst_well_far": 0.8622068126520681,
+   "known_lift": 0.08687624254414099,
+   "unseen_lift": 0.2906664047229818,
+   "known_detected": 0.6321969696969696,
+   "unseen_detected": 0.9826086956521738,
+   "known_chance": 0.6975635667971427,
+   "unseen_chance": 0.8301683942586189,
+   "delay_median_min": 0.0,
+   "labeled_windows_frac": 0.23940104713448057,
+   "episodes_per_hour": 0.9324050348356501
+  },
+  "bound": 5,
+  "ident": 5,
+  "unseen_boot_primary": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "unseen_boot_paper": [
+   0.9815668202764977,
+   0.9547325102880658,
+   1.0
+  ],
+  "n_unseen": 217,
+  "n_unseen_wells": 8,
+  "others": {
+   "paper_window": {
+    "alarms_per_hour": 2.5877274975603823,
+    "worst_well_far": 0.8622068126520681,
+    "known_lift": 0.08687624254414099,
+    "unseen_lift": 0.2906664047229818,
+    "unseen_detected": 0.9826086956521738
+   },
+   "paper_asset": {
+    "alarms_per_hour": 12.845405119763035,
+    "worst_well_far": 0.9812068126520682,
+    "known_lift": 0.040260414058638734,
+    "unseen_lift": 0.0770361204105628,
+    "unseen_detected": 1.0
+   },
+   "paper_aci": {
+    "alarms_per_hour": 3.9058593426069543,
+    "worst_well_far": 0.8752068126520681,
+    "known_lift": 0.15600517342185777,
+    "unseen_lift": 0.2469412806712276,
+    "unseen_detected": 0.9826086956521738
+   },
+   "static": {
+    "alarms_per_hour": 1.845380725315677,
+    "worst_well_far": 0.7818734793187347,
+    "known_lift": 0.06466447074470304,
+    "unseen_lift": 0.3064444034258764,
+    "unseen_detected": 0.9246376811594204
+   },
+   "primary": {
+    "alarms_per_hour": 2.3013175539780417,
+    "worst_well_far": 0.13010759664774263,
+    "known_lift": 0.32811467926743915,
+    "unseen_lift": 0.6703810919898288,
+    "unseen_detected": 1.0
+   },
+   "no_deadtime": {
+    "alarms_per_hour": 2.313211084607638,
+    "worst_well_far": 0.14328953771289538,
+    "known_lift": 0.36757392372012415,
+    "unseen_lift": 0.7964144838457019,
+    "unseen_detected": 0.9974683544303797
+   },
+   "no_antiwindup": {
+    "alarms_per_hour": 2.812950438274835,
+    "worst_well_far": 0.18511111111111114,
+    "known_lift": 0.3864480473115318,
+    "unseen_lift": 0.6555257279786851,
+    "unseen_detected": 1.0
+   },
+   "episode_end_labels": {
+    "alarms_per_hour": 2.4197976124294662,
+    "worst_well_far": 0.15670018924033519,
+    "known_lift": 0.2530294072487937,
+    "unseen_lift": 0.4817081861810871,
+    "unseen_detected": 1.0
+   },
+   "episode_start_labels": {
+    "alarms_per_hour": 10.641146953744752,
+    "worst_well_far": 0.6696218323586745,
+    "known_lift": 0.22826593486886398,
+    "unseen_lift": 0.3042358624214552,
+    "unseen_detected": 1.0
+   },
+   "grid_a0.05_g0.01_h0": {
+    "alarms_per_hour": 1.0635895288786985,
+    "worst_well_far": 0.08110462287104622,
+    "known_lift": 0.4090289243140487,
+    "unseen_lift": 0.752811015013163,
+    "unseen_detected": 0.9974683544303797
+   },
+   "grid_a0.05_g0.01_h10": {
+    "alarms_per_hour": 1.0935478353085402,
+    "worst_well_far": 0.08680832657474993,
+    "known_lift": 0.20544837496077223,
+    "unseen_lift": 0.5974154946599045,
+    "unseen_detected": 0.9974683544303797
+   },
+   "grid_a0.05_g0.01_h60": {
+    "alarms_per_hour": 1.1277604013194231,
+    "worst_well_far": 0.08546580156799136,
+    "known_lift": 0.10210022523959827,
+    "unseen_lift": 0.29309780152384235,
+    "unseen_detected": 0.9949367088607595
+   },
+   "grid_a0.05_g0.05_h0": {
+    "alarms_per_hour": 1.1121557371736972,
+    "worst_well_far": 0.059413354960800226,
+    "known_lift": 0.5751171942234979,
+    "unseen_lift": 0.8255306579576874,
+    "unseen_detected": 1.0
+   },
+   "grid_a0.05_g0.05_h10": {
+    "alarms_per_hour": 1.174774894833805,
+    "worst_well_far": 0.07363557718302244,
+    "known_lift": 0.2462315510925654,
+    "unseen_lift": 0.5897115874034412,
+    "unseen_detected": 1.0
+   },
+   "grid_a0.05_g0.05_h60": {
+    "alarms_per_hour": 1.2238868095696989,
+    "worst_well_far": 0.07511111111111111,
+    "known_lift": 0.11668971622721988,
+    "unseen_lift": 0.20952622851582198,
+    "unseen_detected": 0.9974683544303797
+   },
+   "grid_a0.1_g0.01_h0": {
+    "alarms_per_hour": 2.189933856742159,
+    "worst_well_far": 0.15208272506082726,
+    "known_lift": 0.43198386155536356,
+    "unseen_lift": 0.7816931154769784,
+    "unseen_detected": 1.0
+   },
+   "grid_a0.1_g0.01_h10": {
+    "alarms_per_hour": 2.2201531110778605,
+    "worst_well_far": 0.16408272506082727,
+    "known_lift": 0.2516668011494004,
+    "unseen_lift": 0.7003347064709783,
+    "unseen_detected": 1.0
+   },
+   "grid_a0.1_g0.01_h60": {
+    "alarms_per_hour": 2.270034906995827,
+    "worst_well_far": 0.15967234387672344,
+    "known_lift": 0.11248704438883857,
+    "unseen_lift": 0.367033332565389,
+    "unseen_detected": 1.0
+   },
+   "grid_a0.1_g0.05_h0": {
+    "alarms_per_hour": 2.2314664060440483,
+    "worst_well_far": 0.11157242808414533,
+    "known_lift": 0.6057197417243322,
+    "unseen_lift": 0.8203111002694975,
+    "unseen_detected": 1.0
+   },
+   "grid_a0.1_g0.05_h10": {
+    "alarms_per_hour": 2.3013175539780417,
+    "worst_well_far": 0.13010759664774263,
+    "known_lift": 0.32811467926743915,
+    "unseen_lift": 0.6703810919898288,
+    "unseen_detected": 1.0
+   },
+   "grid_a0.1_g0.05_h60": {
+    "alarms_per_hour": 2.3715517985100503,
+    "worst_well_far": 0.13422222222222221,
+    "known_lift": 0.15956724775524828,
+    "unseen_lift": 0.2826341642958814,
+    "unseen_detected": 1.0
+   }
+  },
+  "bound_others": {
+   "primary": 5,
+   "no_deadtime": 5,
+   "no_antiwindup": 4,
+   "grid_a0.05_g0.01_h0": 5,
+   "grid_a0.05_g0.01_h10": 5,
+   "grid_a0.05_g0.01_h60": 5,
+   "grid_a0.05_g0.05_h0": 5,
+   "grid_a0.05_g0.05_h10": 5,
+   "grid_a0.05_g0.05_h60": 5,
+   "grid_a0.1_g0.01_h0": 5,
+   "grid_a0.1_g0.01_h10": 5,
+   "grid_a0.1_g0.01_h60": 5,
+   "grid_a0.1_g0.05_h0": 5,
+   "grid_a0.1_g0.05_h10": 5,
+   "grid_a0.1_g0.05_h60": 5
+  }
+ },
+ "rot4/transformer": {
+  "run": "rot4",
+  "arm": "transformer",
+  "n": 5,
+  "primary": {
+   "far_normal": 0.10301436329946238,
+   "alarms_per_hour": 2.3178231742379034,
+   "worst_well_far": 0.13032981886996484,
+   "known_lift": 0.3216490748844432,
+   "unseen_lift": 0.6869708400669945,
+   "known_detected": 0.7840909090909091,
+   "unseen_detected": 1.0,
+   "known_chance": 0.7098294144789541,
+   "unseen_chance": 0.9945777982470361,
+   "delay_median_min": 1.3333333333333333,
+   "labeled_windows_frac": 0.2621333798757431,
+   "episodes_per_hour": 1.9948897631426863,
+   "frozen_normal_frac": 0.0,
+   "identity_holds": 1.0,
+   "bound_holds": 1.0,
+   "bound_holds_prereg": 1.0,
+   "lam_in_range": 1.0
+  },
+  "paper": {
+   "far_normal": 0.1992804844044124,
+   "alarms_per_hour": 4.483810899099279,
+   "worst_well_far": 0.7659756690997568,
+   "known_lift": 0.0599215708768452,
+   "unseen_lift": 0.605015573847144,
+   "known_detected": 0.6696969696969697,
+   "unseen_detected": 1.0,
+   "known_chance": 0.7408269633778262,
+   "unseen_chance": 0.9802418351327994,
+   "delay_median_min": 0.0,
+   "labeled_windows_frac": 0.34759055996418176,
+   "episodes_per_hour": 1.5647064628819733
+  },
+  "bound": 5,
+  "ident": 5,
+  "unseen_boot_primary": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "unseen_boot_paper": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "n_unseen": 217,
+  "n_unseen_wells": 8,
+  "others": {
+   "paper_window": {
+    "alarms_per_hour": 4.483810899099279,
+    "worst_well_far": 0.7659756690997568,
+    "known_lift": 0.0599215708768452,
+    "unseen_lift": 0.605015573847144,
+    "unseen_detected": 1.0
+   },
+   "paper_asset": {
+    "alarms_per_hour": 16.007324440153546,
+    "worst_well_far": 0.901287104622871,
+    "known_lift": 0.04601170679109657,
+    "unseen_lift": 0.18876475880035387,
+    "unseen_detected": 1.0
+   },
+   "paper_aci": {
+    "alarms_per_hour": 5.346154420940285,
+    "worst_well_far": 0.9242068126520682,
+    "known_lift": 0.17366969063002563,
+    "unseen_lift": 0.5959501555286755,
+    "unseen_detected": 1.0
+   },
+   "static": {
+    "alarms_per_hour": 3.4528863830116343,
+    "worst_well_far": 0.7552749391727495,
+    "known_lift": 0.07934330954548688,
+    "unseen_lift": 0.6632188736070688,
+    "unseen_detected": 1.0
+   },
+   "primary": {
+    "alarms_per_hour": 2.3178231742379034,
+    "worst_well_far": 0.13032981886996484,
+    "known_lift": 0.3216490748844432,
+    "unseen_lift": 0.6869708400669945,
+    "unseen_detected": 1.0
+   },
+   "no_deadtime": {
+    "alarms_per_hour": 2.3217647772039838,
+    "worst_well_far": 0.15995620437956204,
+    "known_lift": 0.3405599462479606,
+    "unseen_lift": 0.8487555404106253,
+    "unseen_detected": 1.0
+   },
+   "no_antiwindup": {
+    "alarms_per_hour": 2.837540968552692,
+    "worst_well_far": 0.18444444444444447,
+    "known_lift": 0.37053953931462935,
+    "unseen_lift": 0.6556463789260205,
+    "unseen_detected": 1.0
+   },
+   "episode_end_labels": {
+    "alarms_per_hour": 2.461934882291154,
+    "worst_well_far": 0.1497777777777778,
+    "known_lift": 0.23852376219857616,
+    "unseen_lift": 0.4447472619978242,
+    "unseen_detected": 1.0
+   },
+   "episode_start_labels": {
+    "alarms_per_hour": 2.6759478019379137,
+    "worst_well_far": 0.2990705596107056,
+    "known_lift": 0.32199265937015814,
+    "unseen_lift": 0.6054317733272014,
+    "unseen_detected": 1.0
+   },
+   "grid_a0.05_g0.01_h0": {
+    "alarms_per_hour": 1.1203817548830513,
+    "worst_well_far": 0.08243795620437956,
+    "known_lift": 0.3551153196212945,
+    "unseen_lift": 0.8170563072826484,
+    "unseen_detected": 1.0
+   },
+   "grid_a0.05_g0.01_h10": {
+    "alarms_per_hour": 1.157045943274511,
+    "worst_well_far": 0.08431143552311435,
+    "known_lift": 0.19481371556623095,
+    "unseen_lift": 0.6284123859149674,
+    "unseen_detected": 1.0
+   },
+   "grid_a0.05_g0.01_h60": {
+    "alarms_per_hour": 1.2067637044801451,
+    "worst_well_far": 0.0833176534198432,
+    "known_lift": 0.0936612067971813,
+    "unseen_lift": 0.24505796983176556,
+    "unseen_detected": 0.9949367088607595
+   },
+   "grid_a0.05_g0.05_h0": {
+    "alarms_per_hour": 1.122873513257775,
+    "worst_well_far": 0.0625985401459854,
+    "known_lift": 0.5191786534382317,
+    "unseen_lift": 0.8755345844116645,
+    "unseen_detected": 1.0
+   },
+   "grid_a0.05_g0.05_h10": {
+    "alarms_per_hour": 1.188157236221032,
+    "worst_well_far": 0.0728948364422817,
+    "known_lift": 0.23892356607888252,
+    "unseen_lift": 0.6046743412155979,
+    "unseen_detected": 1.0
+   },
+   "grid_a0.05_g0.05_h60": {
+    "alarms_per_hour": 1.251571339556302,
+    "worst_well_far": 0.07474074074074075,
+    "known_lift": 0.10830276114486692,
+    "unseen_lift": 0.18196419366875122,
+    "unseen_detected": 0.9974683544303797
+   },
+   "grid_a0.1_g0.01_h0": {
+    "alarms_per_hour": 2.2785459444680076,
+    "worst_well_far": 0.15920924574209244,
+    "known_lift": 0.371437894424222,
+    "unseen_lift": 0.8035255082014892,
+    "unseen_detected": 1.0
+   },
+   "grid_a0.1_g0.01_h10": {
+    "alarms_per_hour": 2.3146761239259037,
+    "worst_well_far": 0.16741605839416057,
+    "known_lift": 0.22425459077788545,
+    "unseen_lift": 0.7167188116016717,
+    "unseen_detected": 1.0
+   },
+   "grid_a0.1_g0.01_h60": {
+    "alarms_per_hour": 2.3744020355264497,
+    "worst_well_far": 0.15789456609894564,
+    "known_lift": 0.10496716699616264,
+    "unseen_lift": 0.3482292816314442,
+    "unseen_detected": 1.0
+   },
+   "grid_a0.1_g0.05_h0": {
+    "alarms_per_hour": 2.2490433125363665,
+    "worst_well_far": 0.11732066230606378,
+    "known_lift": 0.5540214062036933,
+    "unseen_lift": 0.8477332107615141,
+    "unseen_detected": 1.0
+   },
+   "grid_a0.1_g0.05_h10": {
+    "alarms_per_hour": 2.3178231742379034,
+    "worst_well_far": 0.13032981886996484,
+    "known_lift": 0.3216490748844432,
+    "unseen_lift": 0.6869708400669945,
+    "unseen_detected": 1.0
+   },
+   "grid_a0.1_g0.05_h60": {
+    "alarms_per_hour": 2.4034581172917466,
+    "worst_well_far": 0.13622222222222222,
+    "known_lift": 0.1528612688755505,
+    "unseen_lift": 0.271480255892192,
+    "unseen_detected": 1.0
+   }
+  },
+  "bound_others": {
+   "primary": 5,
+   "no_deadtime": 5,
+   "no_antiwindup": 4,
+   "grid_a0.05_g0.01_h0": 5,
+   "grid_a0.05_g0.01_h10": 5,
+   "grid_a0.05_g0.01_h60": 5,
+   "grid_a0.05_g0.05_h0": 5,
+   "grid_a0.05_g0.05_h10": 5,
+   "grid_a0.05_g0.05_h60": 5,
+   "grid_a0.1_g0.01_h0": 5,
+   "grid_a0.1_g0.01_h10": 5,
+   "grid_a0.1_g0.01_h60": 5,
+   "grid_a0.1_g0.05_h0": 5,
+   "grid_a0.1_g0.05_h10": 5,
+   "grid_a0.1_g0.05_h60": 5
+  }
+ },
+ "rot6/rf": {
+  "run": "rot6",
+  "arm": "rf",
+  "n": 5,
+  "primary": {
+   "far_normal": 0.10196716822479387,
+   "alarms_per_hour": 2.2942612850578623,
+   "worst_well_far": 0.1161284718549079,
+   "known_lift": 0.775535682437039,
+   "unseen_lift": 0.1431319911487112,
+   "known_detected": 0.9839160532318134,
+   "unseen_detected": 1.0,
+   "known_chance": 0.9722689485328905,
+   "unseen_chance": 0.7419385105805997,
+   "delay_median_min": 0.0,
+   "labeled_windows_frac": 0.3230218664484792,
+   "episodes_per_hour": 1.3397080752382027,
+   "frozen_normal_frac": 0.0,
+   "identity_holds": 1.0,
+   "bound_holds": 1.0,
+   "bound_holds_prereg": 1.0,
+   "lam_in_range": 1.0
+  },
+  "paper": {
+   "far_normal": 0.24262858211878524,
+   "alarms_per_hour": 5.459143097672667,
+   "worst_well_far": 0.6484766270554909,
+   "known_lift": 0.13198244165786954,
+   "unseen_lift": 0.052275207261882485,
+   "known_detected": 0.769085688140345,
+   "unseen_detected": 0.8666666666666666,
+   "known_chance": 0.9476873475611487,
+   "unseen_chance": 0.8348869643350868,
+   "delay_median_min": 4.8,
+   "labeled_windows_frac": 0.2797869261471948,
+   "episodes_per_hour": 2.002499530424179
+  },
+  "bound": 5,
+  "ident": 5,
+  "unseen_boot_primary": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "unseen_boot_paper": [
+   0.8666666666666667,
+   0.7333333333333333,
+   1.0
+  ],
+  "n_unseen": 15,
+  "n_unseen_wells": 5,
+  "others": {
+   "paper_window": {
+    "alarms_per_hour": 5.459143097672667,
+    "worst_well_far": 0.6484766270554909,
+    "known_lift": 0.13198244165786954,
+    "unseen_lift": 0.052275207261882485,
+    "unseen_detected": 0.8666666666666666
+   },
+   "paper_asset": {
+    "alarms_per_hour": 14.954207604223189,
+    "worst_well_far": 0.907037037037037,
+    "known_lift": 0.10170340311592804,
+    "unseen_lift": 0.02532638040543771,
+    "unseen_detected": 1.0
+   },
+   "paper_aci": {
+    "alarms_per_hour": 2.946220543757601,
+    "worst_well_far": 0.5123147902225865,
+    "known_lift": 0.7436236594405686,
+    "unseen_lift": 0.16898418853766795,
+    "unseen_detected": 0.8666666666666666
+   },
+   "static": {
+    "alarms_per_hour": 0.47081999716951445,
+    "worst_well_far": 0.18437141251146746,
+    "known_lift": 0.013111072436617677,
+    "unseen_lift": 0.06334605669867796,
+    "unseen_detected": 0.5333333333333333
+   },
+   "primary": {
+    "alarms_per_hour": 2.2942612850578623,
+    "worst_well_far": 0.1161284718549079,
+    "known_lift": 0.775535682437039,
+    "unseen_lift": 0.1431319911487112,
+    "unseen_detected": 1.0
+   },
+   "no_deadtime": {
+    "alarms_per_hour": 2.281559376721278,
+    "worst_well_far": 0.11250139285588348,
+    "known_lift": 0.8153349728596255,
+    "unseen_lift": 0.19615473235285164,
+    "unseen_detected": 1.0
+   },
+   "no_antiwindup": {
+    "alarms_per_hour": 3.0642936206544196,
+    "worst_well_far": 0.17892605522056487,
+    "known_lift": 0.7655031339510464,
+    "unseen_lift": 0.8617264360520469,
+    "unseen_detected": 1.0
+   },
+   "episode_end_labels": {
+    "alarms_per_hour": 2.637617854509476,
+    "worst_well_far": 0.14656960165497138,
+    "known_lift": 0.6442751389174639,
+    "unseen_lift": 0.7332036361581233,
+    "unseen_detected": 1.0
+   },
+   "episode_start_labels": {
+    "alarms_per_hour": 20.617866113917522,
+    "worst_well_far": 0.9798952713424309,
+    "known_lift": -0.02147687315253034,
+    "unseen_lift": 0.020104728657569005,
+    "unseen_detected": 1.0
+   },
+   "grid_a0.05_g0.01_h0": {
+    "alarms_per_hour": 1.2127790012530164,
+    "worst_well_far": 0.0629524548350318,
+    "known_lift": 0.5945462259462441,
+    "unseen_lift": 0.2733561426466049,
+    "unseen_detected": 1.0
+   },
+   "grid_a0.05_g0.01_h10": {
+    "alarms_per_hour": 1.2296057447663715,
+    "worst_well_far": 0.06693644580791516,
+    "known_lift": 0.5461204220445472,
+    "unseen_lift": 0.2753818096451225,
+    "unseen_detected": 1.0
+   },
+   "grid_a0.05_g0.01_h60": {
+    "alarms_per_hour": 1.2652269145519675,
+    "worst_well_far": 0.0715022156399497,
+    "known_lift": 0.4257443616137341,
+    "unseen_lift": 0.35848849897618934,
+    "unseen_detected": 1.0
+   },
+   "grid_a0.05_g0.05_h0": {
+    "alarms_per_hour": 1.1445049999442067,
+    "worst_well_far": 0.056725601513922676,
+    "known_lift": 0.8332248767114816,
+    "unseen_lift": 0.19476639292592482,
+    "unseen_detected": 1.0
+   },
+   "grid_a0.05_g0.05_h10": {
+    "alarms_per_hour": 1.1679225848197394,
+    "worst_well_far": 0.06338679078952009,
+    "known_lift": 0.7622638604264329,
+    "unseen_lift": 0.1280608895632176,
+    "unseen_detected": 1.0
+   },
+   "grid_a0.05_g0.05_h60": {
+    "alarms_per_hour": 1.2351362355140165,
+    "worst_well_far": 0.07034911903334627,
+    "known_lift": 0.5560366060802406,
+    "unseen_lift": 0.1740119466314238,
+    "unseen_detected": 1.0
+   },
+   "grid_a0.1_g0.01_h0": {
+    "alarms_per_hour": 2.298077652505343,
+    "worst_well_far": 0.11729238219495279,
+    "known_lift": 0.7205976247170497,
+    "unseen_lift": 0.27097877168804857,
+    "unseen_detected": 1.0
+   },
+   "grid_a0.1_g0.01_h10": {
+    "alarms_per_hour": 2.317220301069514,
+    "worst_well_far": 0.12336631522032981,
+    "known_lift": 0.6873951708715061,
+    "unseen_lift": 0.25925820461432114,
+    "unseen_detected": 1.0
+   },
+   "grid_a0.1_g0.01_h60": {
+    "alarms_per_hour": 2.377115762214301,
+    "worst_well_far": 0.13212762556272556,
+    "known_lift": 0.5712366423732109,
+    "unseen_lift": 0.37664842211431027,
+    "unseen_detected": 1.0
+   },
+   "grid_a0.1_g0.05_h0": {
+    "alarms_per_hour": 2.2668160968138666,
+    "worst_well_far": 0.10593293134454669,
+    "known_lift": 0.8223498116584776,
+    "unseen_lift": 0.2593429787456037,
+    "unseen_detected": 1.0
+   },
+   "grid_a0.1_g0.05_h10": {
+    "alarms_per_hour": 2.2942612850578623,
+    "worst_well_far": 0.1161284718549079,
+    "known_lift": 0.775535682437039,
+    "unseen_lift": 0.1431319911487112,
+    "unseen_detected": 1.0
+   },
+   "grid_a0.1_g0.05_h60": {
+    "alarms_per_hour": 2.3637524881770786,
+    "worst_well_far": 0.12859334485231028,
+    "known_lift": 0.6343888475457377,
+    "unseen_lift": 0.18037196280371962,
+    "unseen_detected": 1.0
+   }
+  },
+  "bound_others": {
+   "primary": 5,
+   "no_deadtime": 5,
+   "no_antiwindup": 4,
+   "grid_a0.05_g0.01_h0": 5,
+   "grid_a0.05_g0.01_h10": 5,
+   "grid_a0.05_g0.01_h60": 5,
+   "grid_a0.05_g0.05_h0": 5,
+   "grid_a0.05_g0.05_h10": 5,
+   "grid_a0.05_g0.05_h60": 5,
+   "grid_a0.1_g0.01_h0": 5,
+   "grid_a0.1_g0.01_h10": 5,
+   "grid_a0.1_g0.01_h60": 5,
+   "grid_a0.1_g0.05_h0": 5,
+   "grid_a0.1_g0.05_h10": 5,
+   "grid_a0.1_g0.05_h60": 5
+  }
+ },
+ "rot6/transformer": {
+  "run": "rot6",
+  "arm": "transformer",
+  "n": 5,
+  "primary": {
+   "far_normal": 0.10164313655600647,
+   "alarms_per_hour": 2.2869705725101457,
+   "worst_well_far": 0.11655711884528135,
+   "known_lift": 0.796192482193075,
+   "unseen_lift": 0.11613143033522733,
+   "known_detected": 0.9888922236831732,
+   "unseen_detected": 1.0,
+   "known_chance": 0.9714286010171935,
+   "unseen_chance": 0.7413699689091476,
+   "delay_median_min": 0.0,
+   "labeled_windows_frac": 0.328063974681999,
+   "episodes_per_hour": 1.6168609766321353,
+   "frozen_normal_frac": 0.0,
+   "identity_holds": 1.0,
+   "bound_holds": 1.0,
+   "bound_holds_prereg": 1.0,
+   "lam_in_range": 1.0
+  },
+  "paper": {
+   "far_normal": 0.4783850484823665,
+   "alarms_per_hour": 10.763663590853247,
+   "worst_well_far": 0.6516489703586259,
+   "known_lift": 0.17415721770489806,
+   "unseen_lift": 0.18317103072301463,
+   "known_detected": 0.9605716515879198,
+   "unseen_detected": 1.0,
+   "known_chance": 0.9846878933444139,
+   "unseen_chance": 0.9262878231857034,
+   "delay_median_min": 0.5333333333333333,
+   "labeled_windows_frac": 0.5335990423491571,
+   "episodes_per_hour": 3.011920985784028
+  },
+  "bound": 5,
+  "ident": 5,
+  "unseen_boot_primary": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "unseen_boot_paper": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "n_unseen": 15,
+  "n_unseen_wells": 5,
+  "others": {
+   "paper_window": {
+    "alarms_per_hour": 10.763663590853247,
+    "worst_well_far": 0.6516489703586259,
+    "known_lift": 0.17415721770489806,
+    "unseen_lift": 0.18317103072301463,
+    "unseen_detected": 1.0
+   },
+   "paper_asset": {
+    "alarms_per_hour": 22.5,
+    "worst_well_far": 1.0,
+    "known_lift": 0.0,
+    "unseen_lift": 0.0,
+    "unseen_detected": 1.0
+   },
+   "paper_aci": {
+    "alarms_per_hour": 8.903001332144619,
+    "worst_well_far": 0.7032029376487301,
+    "known_lift": 0.4925364403672498,
+    "unseen_lift": 0.26979432491533456,
+    "unseen_detected": 1.0
+   },
+   "static": {
+    "alarms_per_hour": 0.9897446384844875,
+    "worst_well_far": 0.25675423883197357,
+    "known_lift": 0.06960488780516673,
+    "unseen_lift": 0.15766966781582709,
+    "unseen_detected": 0.7333333333333333
+   },
+   "primary": {
+    "alarms_per_hour": 2.2869705725101457,
+    "worst_well_far": 0.11655711884528135,
+    "known_lift": 0.796192482193075,
+    "unseen_lift": 0.11613143033522733,
+    "unseen_detected": 1.0
+   },
+   "no_deadtime": {
+    "alarms_per_hour": 2.272116954235534,
+    "worst_well_far": 0.112712573795229,
+    "known_lift": 0.8400347551080328,
+    "unseen_lift": 0.2815622785547532,
+    "unseen_detected": 1.0
+   },
+   "no_antiwindup": {
+    "alarms_per_hour": 3.069824989491803,
+    "worst_well_far": 0.17979373978866203,
+    "known_lift": 0.7837224436291953,
+    "unseen_lift": 0.8615201523325929,
+    "unseen_detected": 1.0
+   },
+   "episode_end_labels": {
+    "alarms_per_hour": 2.630297881873891,
+    "worst_well_far": 0.1384906143846163,
+    "known_lift": 0.6626250231486137,
+    "unseen_lift": 0.8618596835968576,
+    "unseen_detected": 1.0
+   },
+   "episode_start_labels": {
+    "alarms_per_hour": 20.532846321347236,
+    "worst_well_far": 0.9747381783560775,
+    "known_lift": -0.008113395771262797,
+    "unseen_lift": 0.02526182164392259,
+    "unseen_detected": 1.0
+   },
+   "grid_a0.05_g0.01_h0": {
+    "alarms_per_hour": 1.165158299414825,
+    "worst_well_far": 0.0673510485547767,
+    "known_lift": 0.731480772213746,
+    "unseen_lift": 0.47028862331158183,
+    "unseen_detected": 1.0
+   },
+   "grid_a0.05_g0.01_h10": {
+    "alarms_per_hour": 1.1763882734455624,
+    "worst_well_far": 0.06869183519820744,
+    "known_lift": 0.6937098421859959,
+    "unseen_lift": 0.3656712589610604,
+    "unseen_detected": 1.0
+   },
+   "grid_a0.05_g0.01_h60": {
+    "alarms_per_hour": 1.2175576207520513,
+    "worst_well_far": 0.07098938608554603,
+    "known_lift": 0.5550385108870722,
+    "unseen_lift": 0.4073170943775188,
+    "unseen_detected": 1.0
+   },
+   "grid_a0.05_g0.05_h0": {
+    "alarms_per_hour": 1.1389402817741732,
+    "worst_well_far": 0.056789143951949415,
+    "known_lift": 0.8553884583700672,
+    "unseen_lift": 0.22794459684466334,
+    "unseen_detected": 1.0
+   },
+   "grid_a0.05_g0.05_h10": {
+    "alarms_per_hour": 1.1629537578891167,
+    "worst_well_far": 0.06318050707006594,
+    "known_lift": 0.7853524314378031,
+    "unseen_lift": 0.06538041847989114,
+    "unseen_detected": 1.0
+   },
+   "grid_a0.05_g0.05_h60": {
+    "alarms_per_hour": 1.222268418433146,
+    "worst_well_far": 0.07075663222727646,
+    "known_lift": 0.5908151294686121,
+    "unseen_lift": 0.16365602570177765,
+    "unseen_detected": 1.0
+   },
+   "grid_a0.1_g0.01_h0": {
+    "alarms_per_hour": 2.3023535154892527,
+    "worst_well_far": 0.12593749686816214,
+    "known_lift": 0.7552777779159794,
+    "unseen_lift": 0.5068173617420866,
+    "unseen_detected": 1.0
+   },
+   "grid_a0.1_g0.01_h10": {
+    "alarms_per_hour": 2.3125251192515934,
+    "worst_well_far": 0.1282994525702104,
+    "known_lift": 0.7307594104103792,
+    "unseen_lift": 0.4323845876281937,
+    "unseen_detected": 1.0
+   },
+   "grid_a0.1_g0.01_h60": {
+    "alarms_per_hour": 2.347393706023313,
+    "worst_well_far": 0.13211196915735157,
+    "known_lift": 0.6409954072530415,
+    "unseen_lift": 0.44121718262956316,
+    "unseen_detected": 1.0
+   },
+   "grid_a0.1_g0.05_h0": {
+    "alarms_per_hour": 2.2563094736550546,
+    "worst_well_far": 0.10685896305699542,
+    "known_lift": 0.8467677788665554,
+    "unseen_lift": 0.34213774274746445,
+    "unseen_detected": 1.0
+   },
+   "grid_a0.1_g0.05_h10": {
+    "alarms_per_hour": 2.2869705725101457,
+    "worst_well_far": 0.11655711884528135,
+    "known_lift": 0.796192482193075,
+    "unseen_lift": 0.11613143033522733,
+    "unseen_detected": 1.0
+   },
+   "grid_a0.1_g0.05_h60": {
+    "alarms_per_hour": 2.3572204680606816,
+    "worst_well_far": 0.12948230426554766,
+    "known_lift": 0.6523903582119104,
+    "unseen_lift": 0.1643461740782443,
+    "unseen_detected": 1.0
+   }
+  },
+  "bound_others": {
+   "primary": 5,
+   "no_deadtime": 5,
+   "no_antiwindup": 4,
+   "grid_a0.05_g0.01_h0": 5,
+   "grid_a0.05_g0.01_h10": 5,
+   "grid_a0.05_g0.01_h60": 5,
+   "grid_a0.05_g0.05_h0": 5,
+   "grid_a0.05_g0.05_h10": 5,
+   "grid_a0.05_g0.05_h60": 5,
+   "grid_a0.1_g0.01_h0": 5,
+   "grid_a0.1_g0.01_h10": 5,
+   "grid_a0.1_g0.01_h60": 5,
+   "grid_a0.1_g0.05_h0": 5,
+   "grid_a0.1_g0.05_h10": 5,
+   "grid_a0.1_g0.05_h60": 5
+  }
+ },
+ "rot8/rf": {
+  "run": "rot8",
+  "arm": "rf",
+  "n": 5,
+  "primary": {
+   "far_normal": 0.102787498008139,
+   "alarms_per_hour": 2.3127187051831273,
+   "worst_well_far": 0.13228624099212336,
+   "known_lift": 0.7252664007441999,
+   "unseen_lift": 0.16298703783378546,
+   "known_detected": 0.964916976281453,
+   "unseen_detected": 0.9,
+   "known_chance": 0.9565555172346161,
+   "unseen_chance": 0.6662800016506737,
+   "delay_median_min": 0.0,
+   "labeled_windows_frac": 0.32486243200875,
+   "episodes_per_hour": 1.7609888357488743,
+   "frozen_normal_frac": 0.0,
+   "identity_holds": 1.0,
+   "bound_holds": 1.0,
+   "bound_holds_prereg": 1.0,
+   "lam_in_range": 1.0
+  },
+  "paper": {
+   "far_normal": 0.37808001586327095,
+   "alarms_per_hour": 8.506800356923595,
+   "worst_well_far": 0.7756671694318753,
+   "known_lift": 0.21879846839512712,
+   "unseen_lift": 0.06776375255008424,
+   "known_detected": 0.9671646035463365,
+   "unseen_detected": 0.8099999999999999,
+   "known_chance": 0.9754563159873063,
+   "unseen_chance": 0.6999993003300827,
+   "delay_median_min": 0.5333333333333333,
+   "labeled_windows_frac": 0.5229273381804189,
+   "episodes_per_hour": 1.297025222224359
+  },
+  "bound": 5,
+  "ident": 5,
+  "unseen_boot_primary": [
+   0.9444444444444444,
+   0.7777777777777778,
+   1.0
+  ],
+  "unseen_boot_paper": [
+   0.8333333333333334,
+   0.6666666666666666,
+   1.0
+  ],
+  "n_unseen": 18,
+  "n_unseen_wells": 9,
+  "others": {
+   "paper_window": {
+    "alarms_per_hour": 8.506800356923595,
+    "worst_well_far": 0.7756671694318753,
+    "known_lift": 0.21879846839512712,
+    "unseen_lift": 0.06776375255008424,
+    "unseen_detected": 0.8099999999999999
+   },
+   "paper_asset": {
+    "alarms_per_hour": 16.792889415185307,
+    "worst_well_far": 0.9026666666666667,
+    "known_lift": 0.004804584485059498,
+    "unseen_lift": 0.12138989081094345,
+    "unseen_detected": 0.9
+   },
+   "paper_aci": {
+    "alarms_per_hour": 5.976775943018384,
+    "worst_well_far": 0.8418374392492041,
+    "known_lift": 0.45204412637613023,
+    "unseen_lift": 0.04150034928668096,
+    "unseen_detected": 0.8099999999999999
+   },
+   "static": {
+    "alarms_per_hour": 3.609183322279102,
+    "worst_well_far": 0.6437707390648567,
+    "known_lift": 0.289409520695773,
+    "unseen_lift": -0.05359642166217582,
+    "unseen_detected": 0.67
+   },
+   "primary": {
+    "alarms_per_hour": 2.3127187051831273,
+    "worst_well_far": 0.13228624099212336,
+    "known_lift": 0.7252664007441999,
+    "unseen_lift": 0.16298703783378546,
+    "unseen_detected": 0.9
+   },
+   "no_deadtime": {
+    "alarms_per_hour": 2.3351700124596313,
+    "worst_well_far": 0.1403442265795207,
+    "known_lift": 0.794622614450643,
+    "unseen_lift": 0.12500602136532074,
+    "unseen_detected": 0.45
+   },
+   "no_antiwindup": {
+    "alarms_per_hour": 2.8196668195395067,
+    "worst_well_far": 0.261091335679571,
+    "known_lift": 0.6992044205729698,
+    "unseen_lift": 0.18688953511254253,
+    "unseen_detected": 0.9
+   },
+   "episode_end_labels": {
+    "alarms_per_hour": 2.508843514493882,
+    "worst_well_far": 0.2005889056477292,
+    "known_lift": 0.5201341707173298,
+    "unseen_lift": 0.13547223174054296,
+    "unseen_detected": 0.9
+   },
+   "episode_start_labels": {
+    "alarms_per_hour": 8.74994577749148,
+    "worst_well_far": 0.7240116959064327,
+    "known_lift": 0.2501528418491967,
+    "unseen_lift": 0.1638237449862821,
+    "unseen_detected": 0.86
+   },
+   "grid_a0.05_g0.01_h0": {
+    "alarms_per_hour": 1.1200621570988214,
+    "worst_well_far": 0.07256980056980056,
+    "known_lift": 0.7522756891971206,
+    "unseen_lift": 0.1539907443908031,
+    "unseen_detected": 0.54
+   },
+   "grid_a0.05_g0.01_h10": {
+    "alarms_per_hour": 1.1630214774143242,
+    "worst_well_far": 0.08360683760683761,
+    "known_lift": 0.6339324228911188,
+    "unseen_lift": 0.041407597041698295,
+    "unseen_detected": 0.63
+   },
+   "grid_a0.05_g0.01_h60": {
+    "alarms_per_hour": 1.2037145580790494,
+    "worst_well_far": 0.10001910507792859,
+    "known_lift": 0.3404605842776184,
+    "unseen_lift": -0.0007248001349046178,
+    "unseen_detected": 0.55
+   },
+   "grid_a0.05_g0.05_h0": {
+    "alarms_per_hour": 1.1304289593506098,
+    "worst_well_far": 0.06074375733199262,
+    "known_lift": 0.8346735741008049,
+    "unseen_lift": 0.3503041204981648,
+    "unseen_detected": 0.73
+   },
+   "grid_a0.05_g0.05_h10": {
+    "alarms_per_hour": 1.1885139003687715,
+    "worst_well_far": 0.07926227585051115,
+    "known_lift": 0.6728804366301742,
+    "unseen_lift": 0.06712853645953593,
+    "unseen_detected": 0.8099999999999999
+   },
+   "grid_a0.05_g0.05_h60": {
+    "alarms_per_hour": 1.2356444043610313,
+    "worst_well_far": 0.09838986354775829,
+    "known_lift": 0.31550499693231904,
+    "unseen_lift": 0.005701715206047712,
+    "unseen_detected": 0.62
+   },
+   "grid_a0.1_g0.01_h0": {
+    "alarms_per_hour": 2.258670712130546,
+    "worst_well_far": 0.13876923076923078,
+    "known_lift": 0.7697875422584247,
+    "unseen_lift": 0.1934986284367991,
+    "unseen_detected": 0.67
+   },
+   "grid_a0.1_g0.01_h10": {
+    "alarms_per_hour": 2.2846006792682676,
+    "worst_well_far": 0.14943589743589744,
+    "known_lift": 0.7094344562829823,
+    "unseen_lift": 0.039107713549999285,
+    "unseen_detected": 0.63
+   },
+   "grid_a0.1_g0.01_h60": {
+    "alarms_per_hour": 2.334634777693457,
+    "worst_well_far": 0.1724085805262276,
+    "known_lift": 0.4610848109632223,
+    "unseen_lift": -0.02459504212867481,
+    "unseen_detected": 0.62
+   },
+   "grid_a0.1_g0.05_h0": {
+    "alarms_per_hour": 2.253520715309663,
+    "worst_well_far": 0.11251826469530637,
+    "known_lift": 0.8239383681991825,
+    "unseen_lift": 0.445639728167403,
+    "unseen_detected": 0.86
+   },
+   "grid_a0.1_g0.05_h10": {
+    "alarms_per_hour": 2.3127187051831273,
+    "worst_well_far": 0.13228624099212336,
+    "known_lift": 0.7252664007441999,
+    "unseen_lift": 0.16298703783378546,
+    "unseen_detected": 0.9
+   },
+   "grid_a0.1_g0.05_h60": {
+    "alarms_per_hour": 2.369175633846962,
+    "worst_well_far": 0.16580116959064325,
+    "known_lift": 0.4302907903605558,
+    "unseen_lift": 0.01579992876655158,
+    "unseen_detected": 0.9
+   }
+  },
+  "bound_others": {
+   "primary": 5,
+   "no_deadtime": 5,
+   "no_antiwindup": 1,
+   "grid_a0.05_g0.01_h0": 5,
+   "grid_a0.05_g0.01_h10": 5,
+   "grid_a0.05_g0.01_h60": 5,
+   "grid_a0.05_g0.05_h0": 5,
+   "grid_a0.05_g0.05_h10": 5,
+   "grid_a0.05_g0.05_h60": 5,
+   "grid_a0.1_g0.01_h0": 5,
+   "grid_a0.1_g0.01_h10": 5,
+   "grid_a0.1_g0.01_h60": 5,
+   "grid_a0.1_g0.05_h0": 5,
+   "grid_a0.1_g0.05_h10": 5,
+   "grid_a0.1_g0.05_h60": 5
+  }
+ },
+ "rot8/transformer": {
+  "run": "rot8",
+  "arm": "transformer",
+  "n": 5,
+  "primary": {
+   "far_normal": 0.10145155589323793,
+   "alarms_per_hour": 2.2826600075978534,
+   "worst_well_far": 0.1331590413943355,
+   "known_lift": 0.7511379134734006,
+   "unseen_lift": 0.2657900654378111,
+   "known_detected": 0.964114032152982,
+   "unseen_detected": 0.96,
+   "known_chance": 0.8868462753565438,
+   "unseen_chance": 0.7007816819350026,
+   "delay_median_min": 0.0,
+   "labeled_windows_frac": 0.3297842043734884,
+   "episodes_per_hour": 1.7817437315359643,
+   "frozen_normal_frac": 0.0,
+   "identity_holds": 1.0,
+   "bound_holds": 1.0,
+   "bound_holds_prereg": 1.0,
+   "lam_in_range": 1.0
+  },
+  "paper": {
+   "far_normal": 0.38723247853942866,
+   "alarms_per_hour": 8.712730767137145,
+   "worst_well_far": 0.76668154759855,
+   "known_lift": 0.40873111867788703,
+   "unseen_lift": 0.22689558141514565,
+   "known_detected": 0.9877551020408163,
+   "unseen_detected": 0.96,
+   "known_chance": 0.8115754532088179,
+   "unseen_chance": 0.7556756745546672,
+   "delay_median_min": 0.0,
+   "labeled_windows_frac": 0.5525240026162382,
+   "episodes_per_hour": 2.3280076582670217
+  },
+  "bound": 5,
+  "ident": 5,
+  "unseen_boot_primary": [
+   0.9444444444444444,
+   0.8571428571428571,
+   1.0
+  ],
+  "unseen_boot_paper": [
+   0.9444444444444444,
+   0.8571428571428571,
+   1.0
+  ],
+  "n_unseen": 18,
+  "n_unseen_wells": 9,
+  "others": {
+   "paper_window": {
+    "alarms_per_hour": 8.712730767137145,
+    "worst_well_far": 0.76668154759855,
+    "known_lift": 0.40873111867788703,
+    "unseen_lift": 0.22689558141514565,
+    "unseen_detected": 0.96
+   },
+   "paper_asset": {
+    "alarms_per_hour": 22.5,
+    "worst_well_far": 1.0,
+    "known_lift": -0.00027378507871320264,
+    "unseen_lift": 0.0,
+    "unseen_detected": 1.0
+   },
+   "paper_aci": {
+    "alarms_per_hour": 9.484903287905292,
+    "worst_well_far": 0.8776094539384088,
+    "known_lift": 0.4054681616106125,
+    "unseen_lift": 0.1442275259141826,
+    "unseen_detected": 0.96
+   },
+   "static": {
+    "alarms_per_hour": 3.8457376857710344,
+    "worst_well_far": 0.6074067370537959,
+    "known_lift": 0.4431392654916042,
+    "unseen_lift": 0.12222780009757472,
+    "unseen_detected": 0.8699999999999999
+   },
+   "primary": {
+    "alarms_per_hour": 2.2826600075978534,
+    "worst_well_far": 0.1331590413943355,
+    "known_lift": 0.7511379134734006,
+    "unseen_lift": 0.2657900654378111,
+    "unseen_detected": 0.96
+   },
+   "no_deadtime": {
+    "alarms_per_hour": 2.28160089556507,
+    "worst_well_far": 0.14096899614546674,
+    "known_lift": 0.8344231171727827,
+    "unseen_lift": 0.30055533612098695,
+    "unseen_detected": 0.55
+   },
+   "no_antiwindup": {
+    "alarms_per_hour": 2.79905996501493,
+    "worst_well_far": 0.26183207642031175,
+    "known_lift": 0.7145978206690151,
+    "unseen_lift": 0.31641519176199917,
+    "unseen_detected": 1.0
+   },
+   "episode_end_labels": {
+    "alarms_per_hour": 2.496054995693946,
+    "worst_well_far": 0.19063080274844982,
+    "known_lift": 0.5446608667344826,
+    "unseen_lift": 0.1927395480791691,
+    "unseen_detected": 0.96
+   },
+   "episode_start_labels": {
+    "alarms_per_hour": 3.476969774601399,
+    "worst_well_far": 0.5927886710239652,
+    "known_lift": 0.44493372056881436,
+    "unseen_lift": 0.26068616224880153,
+    "unseen_detected": 0.96
+   },
+   "grid_a0.05_g0.01_h0": {
+    "alarms_per_hour": 1.0582260185713508,
+    "worst_well_far": 0.07686609686609687,
+    "known_lift": 0.7642759008647839,
+    "unseen_lift": 0.3204929258834824,
+    "unseen_detected": 0.6900000000000001
+   },
+   "grid_a0.05_g0.01_h10": {
+    "alarms_per_hour": 1.088298876426555,
+    "worst_well_far": 0.08464387464387464,
+    "known_lift": 0.6496641433998435,
+    "unseen_lift": 0.08323719478787484,
+    "unseen_detected": 0.73
+   },
+   "grid_a0.05_g0.01_h60": {
+    "alarms_per_hour": 1.1349703651286498,
+    "worst_well_far": 0.10038947544829897,
+    "known_lift": 0.34572031867028363,
+    "unseen_lift": 0.0030899013104516543,
+    "unseen_detected": 0.73
+   },
+   "grid_a0.05_g0.05_h0": {
+    "alarms_per_hour": 1.1141166442044415,
+    "worst_well_far": 0.06109803921568628,
+    "known_lift": 0.8672400861711044,
+    "unseen_lift": 0.5293489425261786,
+    "unseen_detected": 0.8300000000000001
+   },
+   "grid_a0.05_g0.05_h10": {
+    "alarms_per_hour": 1.170537118355917,
+    "worst_well_far": 0.07889190548014077,
+    "known_lift": 0.6940187515125659,
+    "unseen_lift": 0.1386048999833777,
+    "unseen_detected": 0.79
+   },
+   "grid_a0.05_g0.05_h60": {
+    "alarms_per_hour": 1.2269724602226844,
+    "worst_well_far": 0.09771929824561403,
+    "known_lift": 0.3200388876494638,
+    "unseen_lift": 0.010615165349767811,
+    "unseen_detected": 0.78
+   },
+   "grid_a0.1_g0.01_h0": {
+    "alarms_per_hour": 2.2017752774184425,
+    "worst_well_far": 0.1451069718402671,
+    "known_lift": 0.7927589283451715,
+    "unseen_lift": 0.38844517866663136,
+    "unseen_detected": 0.8699999999999999
+   },
+   "grid_a0.1_g0.01_h10": {
+    "alarms_per_hour": 2.229965839629372,
+    "worst_well_far": 0.15253092006033184,
+    "known_lift": 0.7205207246126774,
+    "unseen_lift": 0.21676140573386685,
+    "unseen_detected": 0.8699999999999999
+   },
+   "grid_a0.1_g0.01_h60": {
+    "alarms_per_hour": 2.2783942279620866,
+    "worst_well_far": 0.17019607843137258,
+    "known_lift": 0.4654306538345784,
+    "unseen_lift": 0.010684688693636384,
+    "unseen_detected": 0.8699999999999999
+   },
+   "grid_a0.1_g0.05_h0": {
+    "alarms_per_hour": 2.225714497461671,
+    "worst_well_far": 0.1137396590337767,
+    "known_lift": 0.854482798650045,
+    "unseen_lift": 0.5805050838730266,
+    "unseen_detected": 0.96
+   },
+   "grid_a0.1_g0.05_h10": {
+    "alarms_per_hour": 2.2826600075978534,
+    "worst_well_far": 0.1331590413943355,
+    "known_lift": 0.7511379134734006,
+    "unseen_lift": 0.2657900654378111,
+    "unseen_detected": 0.96
+   },
+   "grid_a0.1_g0.05_h60": {
+    "alarms_per_hour": 2.3526285418344504,
+    "worst_well_far": 0.16735282651072123,
+    "known_lift": 0.43864645059167706,
+    "unseen_lift": 0.03516112454573407,
+    "unseen_detected": 1.0
+   }
+  },
+  "bound_others": {
+   "primary": 5,
+   "no_deadtime": 5,
+   "no_antiwindup": 1,
+   "grid_a0.05_g0.01_h0": 5,
+   "grid_a0.05_g0.01_h10": 5,
+   "grid_a0.05_g0.01_h60": 5,
+   "grid_a0.05_g0.05_h0": 5,
+   "grid_a0.05_g0.05_h10": 5,
+   "grid_a0.05_g0.05_h60": 5,
+   "grid_a0.1_g0.01_h0": 5,
+   "grid_a0.1_g0.01_h10": 5,
+   "grid_a0.1_g0.01_h60": 5,
+   "grid_a0.1_g0.05_h0": 5,
+   "grid_a0.1_g0.05_h10": 5,
+   "grid_a0.1_g0.05_h60": 5
+  }
+ }
+}

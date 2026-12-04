@@ -1,11 +1,12 @@
-# Asset-Level Conformal Monitoring of Offshore Oil Wells: Open-Set Guarantees When the Exchangeable Unit Is the Well
+# Closed-Loop Conformal Control of False Alarms Across Assets with Delayed Operator Feedback
 
 Reproducibility package and experimental pipeline for the article:
 
-> **Asset-Level Conformal Monitoring of Offshore Oil Wells: Open-Set Guarantees When the Exchangeable Unit Is the Well**  
+> **Closed-Loop Conformal Control of False Alarms Across Assets with Delayed Operator Feedback**  
 > André Luiz Marques Serrano and Guilherme Dantas Bispo  
-> Submitted to *Reliability Engineering & System Safety* (RESS), Elsevier.  
-> Repository: <https://github.com/guilhermebispo/conformal-oil-wells>
+> Manuscript under review.  
+> Repository: <https://github.com/guilhermebispo/conformal-oil-wells>  
+> Archive: <https://doi.org/10.5281/zenodo.24486883>
 
 This package implements, verifies, and reproduces every empirical result, table, figure, and statistical test reported in the manuscript, using real multivariate sensor data from the public **3W Dataset 2.0.0** (Petrobras).
 
@@ -37,9 +38,10 @@ code/
 │   ├── splits.py              # 5-fold well-disjoint partitioning under operational constraints
 │   ├── models.py              # Model architectures: RF (30 features), Transformer, LightGBM, 1D-CNN
 │   ├── conformal.py           # Conformal prediction sets, atypicality detector, 3-state decision rule
-│   ├── asset.py               # Asset-level calibration (Proposition 3: well-quantile, pooling, subsampling)
+│   ├── asset.py               # Asset-level calibration (Proposition 2: well-quantile, pooling, subsampling)
 │   ├── novelty.py             # Controlled novelty evaluation (Mahalanobis, kNN, iForest, energy, MSP)
 │   ├── temporal.py            # Online Adaptive Conformal Inference (ACI) and event-level metrics
+│   ├── supervision.py         # AT-ACS: alarm-triggered adaptive conformal supervision (Proposition 3)
 │   ├── stats.py               # Nadeau-Bengio corrected resampled t-test, Holm adjustment, coverage SD
 │   ├── experiment.py          # Training, nested hyperparameter selection, inference caching
 │   ├── analysis.py            # Statistical aggregation of results for manuscript tables
@@ -66,7 +68,8 @@ code/
     ├── cpu_reference/         # Reference CPU run (303/303 MATCH in COMPARISON.md)
     ├── cpu_reference_holdout_r4/ # Reference outputs for held-out early stopping (R4)
     ├── run01_wells/           # Well-disjoint split, local exploratory run
-    └── colab/                 # Runs reported in the article (ref_colab, run01-run05)
+    ├── colab/                 # Runs reported in the article (ref_colab, run01-run05)
+    └── atacs_20261203/        # AT-ACS evaluation: supervision outputs, logs, post hoc analyses
 ```
 
 ---
@@ -115,7 +118,7 @@ All unit tests execute in seconds on synthetic distributions.
 
 ### 4.2 Smoke Test (End-to-End Pipeline)
 
-To verify the entire 9-stage pipeline quickly on synthetic data (~1 minute):
+To verify the entire 10-stage pipeline quickly on synthetic data (~1 minute):
 
 ```bash
 python run_all.py --smoke-test
@@ -147,7 +150,7 @@ With `--selection inner` the hyperparameters are selected on seed 0 and reused (
 `run_all.py` supports selective execution of pipeline stages via `--stages`:
 
 ```bash
-# Stages: audit, experiment, analysis, robustness, asset, novelty, temporal, figures, compare
+# Stages: audit, experiment, analysis, robustness, asset, novelty, temporal, supervision, figures, compare
 python run_all.py --dataset-dir data/3W/dataset --stages audit,experiment --threads 1
 python run_all.py --stages analysis,robustness,asset,novelty,temporal,figures,compare
 ```
@@ -160,6 +163,12 @@ Stage descriptions:
 - `asset`: Evaluates Proposition 3 well-quantile calibration vs. pooling and subsampling.
 - `novelty`: Evaluates controlled novelty scores (Mahalanobis, kNN, iForest, energy, MSP).
 - `temporal`: Evaluates online Adaptive Conformal Inference (ACI) and event-level alarms.
+- `supervision`: Replays every test well in time order and evaluates AT-ACS (registered variant, ablations,
+  grid, episode verdicts) against the three-state rule, the static conformal threshold, asset-level
+  calibration and ACI; writes `supervision.json` and `sup.*` keys. The registration of this evaluation is
+  in `REGISTRATION.md`. Post-hoc analyses (label-free loop, flipped verdicts, random delays, full labels)
+  and paired tests: `scripts/posthoc_atacs.py`, `scripts/posthoc_summary.py`; figures of the AT-ACS
+  section: `scripts/figures_supervision.py`.
 - `figures`: Renders publication figures into `figures/`.
 - `compare`: Compares computed numbers against reference values in `COMPARISON.md`.
 
@@ -184,9 +193,14 @@ For cloud reproduction without local resource constraints:
 ## 5. Summary of Key Theoretical and Empirical Results
 
 - **Proposition 1 (Marginal coverage):** split conformal prediction guarantees $P(Y \in C(X)) \ge 1 - \alpha$ under window exchangeability. The implementation takes the order statistic just above $\lceil (n+1)(1-\alpha)\rceil$ (`np.quantile(..., method="higher")`), which is conservative by at most $1/n$ (below 0.04% for the calibration sizes of the article).
-- **Proposition 2 (Error and abstention):** a wrong emitted label has probability at most $\alpha$, and abstention on the known regime is at most $P(|C(X)| \ne 1) + \beta$.
+- **Error and abstention (Supplementary Material S6):** a wrong emitted label has probability at most $\alpha$, and abstention on the known regime is at most $P(|C(X)| \ne 1) + \beta$.
 - **Remark (Empty set):** in binary classification the conformal set cannot be empty when $\tau \ge 1/2$; with $K$ classes it can be empty only if $\tau < 1 - 1/K$.
-- **Proposition 3 (Asset-Level Coverage):** Taking the $\lceil(K+1)(1-\delta)\rceil$-th quantile across $K$ calibration wells guarantees that with probability $\ge 1 - \delta$ over a new well, its coverage is $\ge 1 - \alpha$.
+- **Proposition 2 (Asset-Level Coverage):** Taking the $\lceil(K+1)(1-\delta)\rceil$-th quantile across $K$ calibration wells guarantees that with probability $\ge 1 - \delta$ over a new well, its coverage is $\ge 1 - \alpha$.
+- **Proposition 3 (AT-ACS per-well bound):** with anti-windup and per-window verdicts delayed by $h$, the
+  level stays in $[-\gamma(1-a)(h+1), 1+\gamma a(h+1)]$ (in $[-\gamma(1-a), 1+\gamma(h+a)]$ with dead-time
+  compensation), so $|\bar F_U - a| \le B/(\gamma|U|)$ on every sequence (`lambda_range`, `bound_constant`).
+- **AT-ACS on 3W:** 2.26-2.32 false alarms per hour and a worst well of at most 0.14 in all twelve
+  run-model combinations; the bound holds in 60/60 partitions.
 - **Controlled novelty evaluation:** confidence (MSP) is at chance; representation scores reach AUROC 0.62-0.73 within wells for the default withheld set and 0.90-0.95 for severe slugging and flow instability, but chance for a choke restriction, and for hydrate formation the separation over all windows vanishes within wells. The within-well AUROC pools the windows of all test wells that carry unseen events.
 
 ---
@@ -196,12 +210,11 @@ For cloud reproduction without local resource constraints:
 If you use this code or experimental framework in your research, please cite:
 
 ```bibtex
-@article{serrano2026conformal,
-  title   = {Asset-Level Conformal Monitoring of Offshore Oil Wells: Open-Set Guarantees When the Exchangeable Unit Is the Well},
+@misc{serrano2026conformal,
+  title   = {Closed-Loop Conformal Control of False Alarms Across Assets with Delayed Operator Feedback},
   author  = {Serrano, Andr{\'e} Luiz Marques and Bispo, Guilherme Dantas},
-  journal = {Reliability Engineering \& System Safety},
   year    = {2026},
-  note    = {Submitted}
+  note    = {Manuscript under review}
 }
 ```
 

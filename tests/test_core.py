@@ -479,3 +479,251 @@ def test_holm_step_down():
     # sorted 0.01, 0.03, 0.04, 0.20 -> 0.04, 0.09, 0.09 (monotone), 0.20
     assert np.allclose(holm(p), [0.04, 0.09, 0.09, 0.20])
     assert np.all(holm(p) >= p) and np.all(holm(p) <= 1)
+
+
+def test_foundation_arm_with_stub_embedding(monkeypatch):
+    """The foundation-model arm fits, predicts and represents through the cache,
+    with a deterministic stub in place of the pretrained model."""
+    from iiot3w import foundation as FN
+
+    def stub(X, batch=None):
+        Z = FN._offset(X)
+        return np.concatenate([Z.mean(1), Z.std(1), Z[:, -1, :]], axis=1).astype(np.float32)
+
+    monkeypatch.setattr(FN, "_embed_raw", stub)
+    monkeypatch.setattr(FN, "_CACHE", {})
+    monkeypatch.setattr(FN, "_CACHE_LOADED", True)
+    rng = np.random.default_rng(0)
+    X = rng.normal(size=(400, 64, 3)).astype(np.float32)
+    y = (rng.random(400) < 0.3).astype(int)
+    X[y == 1, :, 0] += np.linspace(0, 3, 64)          # a learnable drift on faults
+    arm = FN.FMArm({"C": 1.0}, seed=0).fit(X[:300], y[:300])
+    p = arm.predict_proba(X[300:])
+    assert p.shape == (100, 2) and np.allclose(p.sum(1), 1)
+    assert arm.represent(X[300:]).shape[0] == 100
+    assert len(FN._CACHE) == 400                      # every window embedded once
+    assert ((p[:, 1] > 0.5) == y[300:]).mean() > 0.8
+
+
+@pytest.mark.parametrize("arm_name", ["FMHybridRFArm", "FMHybridLRArm"])
+def test_foundation_hybrid_arms_use_amplitude(monkeypatch, arm_name):
+    """The hybrid arms recover a fault that only changes the amplitude, which a
+    per-series-scaled embedding cannot see (the stub mimics that scaling)."""
+    from iiot3w import foundation as FN
+    from iiot3w import models as M
+
+    def scaled_stub(X, batch=None):                      # shape only, like Chronos
+        Z = FN._offset(X)
+        Z = Z / (np.abs(Z).mean(1, keepdims=True) + 1e-6)
+        return np.concatenate([Z.mean(1), Z.std(1), Z[:, -1, :]], axis=1).astype(np.float32)
+
+    monkeypatch.setattr(FN, "_embed_raw", scaled_stub)
+    monkeypatch.setattr(FN, "_CACHE", {})
+    monkeypatch.setattr(FN, "_CACHE_LOADED", True)
+    rng = np.random.default_rng(1)
+    X = rng.normal(size=(400, 64, 3)).astype(np.float32)
+    y = (rng.random(400) < 0.3).astype(int)
+    X[y == 1] *= 4.0                                     # amplitude-only fault
+    params = {"n_estimators": 50, "max_depth": None, "min_samples_leaf": 1} if arm_name == "FMHybridRFArm" else {"C": 1.0}
+    arm = getattr(FN, arm_name)(params, seed=0).fit(X[:300], y[:300], norm=M.fit_normalizer(X[:300]))
+    p = arm.predict_proba(X[300:])
+    assert ((p[:, 1] > 0.5) == y[300:]).mean() > 0.9
+    assert arm.represent(X[300:]).shape[0] == 100
+
+
+def test_well_baseline_scale_equalizes_wells_and_handles_frozen_sensors():
+    """Per-well scaling from the first m windows in time: wells that differ only
+    by sensor scale become comparable; a channel frozen at the start takes the
+    median scale across wells instead of a division by zero; the windows keep
+    their order."""
+    from iiot3w import data as D
+    rng = np.random.default_rng(0)
+    n_per, wells, scales = 120, [1, 2, 3, 4], [1.0, 50.0, 1e4, 3.0]
+    X = np.concatenate([rng.normal(size=(n_per, 64, 3)) * s for s in scales]).astype(np.float32)
+    X[3 * n_per:3 * n_per + 20, :, 2] = 7.0             # well 4: third channel frozen at the start
+    well = np.repeat(wells, n_per)
+    t = np.tile(np.arange(n_per, dtype=float), 4)
+    Xs, rec = D.well_baseline_scale(X, well, t, m=20)
+    sd = [Xs[well == g][:, :, :2].std() for g in wells]
+    assert max(sd) / min(sd) < 1.2                      # scale differences removed
+    assert np.isfinite(Xs).all() and rec["n_fallback"][4] == 1 and rec["n_fallback"][1] == 0
+    assert np.allclose(Xs[0] * np.array(rec["scale"][1]), X[0], rtol=1e-5)
+
+
+# --------------------------------------------------------------------------
+# AT-ACS (supervision.py): selective feedback, anti-windup, dead-time
+# compensation and the per-well bound
+# --------------------------------------------------------------------------
+def _adversarial_stream(rng, n=3000):
+    """p-values and kinds that switch regime abruptly: long fault episodes,
+    bursts of atypical normal windows and quiet stretches."""
+    from iiot3w import supervision as SV  # noqa: F401
+    kind = np.zeros(n, int)
+    pv = rng.uniform(size=n)
+    for a in rng.integers(0, n - 200, 8):
+        kind[a:a + rng.integers(20, 200)] = rng.integers(1, 3)
+    pv[kind != 0] = rng.uniform(0, 0.05, (kind != 0).sum())
+    for a in rng.integers(0, n - 50, 10):
+        pv[a:a + 30] = rng.uniform(0, 0.02, 30)          # burst of alarms on normal windows
+    return np.clip(pv, 1 / 501, 1.0), kind
+
+
+@pytest.mark.parametrize("deadtime", [False, True])
+@pytest.mark.parametrize("h", [0, 10, 60])
+def test_atacs_bound_and_lambda_range_window_labels(deadtime, h):
+    """With anti-windup and per-window labels, lambda stays in the range the
+    proof uses and the long-run false-alarm rate over the updated windows is
+    within B / (gamma |U|) of the target."""
+    from iiot3w import supervision as SV
+    rng = np.random.default_rng(h + 7 * deadtime)
+    pv, kind = _adversarial_stream(rng)
+    a, g = 0.10, 0.05
+    r = SV.simulate(pv, kind, a, g, h, labels="window", antiwindup=True, deadtime=deadtime)
+    lam = np.r_[r["lam"], r["lam_end"]]
+    lo, hi = SV.lambda_range(a, g, h, deadtime)
+    assert lam.min() >= lo - 1e-12 and lam.max() <= hi + 1e-12
+    u = r["upd"]
+    gap = abs(r["F"][u].mean() - a)
+    assert gap <= SV.bound_constant(a, a, g, h, deadtime) / (g * u.sum()) + 1e-12
+    # telescoping identity, exact
+    assert np.isclose(gap, abs(r["lam"][0] - r["lam_end"]) / (g * u.sum()))
+
+
+def test_atacs_without_antiwindup_lambda_winds_up_during_a_long_fault():
+    from iiot3w import supervision as SV
+    n = 400
+    pv, kind = np.full(n, 0.002), np.ones(n, int)             # a long fault, always alarmed
+    with_aw = SV.simulate(pv, kind, 0.10, 0.05, 10, labels="window", antiwindup=True, deadtime=False)
+    no_aw = SV.simulate(pv, kind, 0.10, 0.05, 10, labels="window", antiwindup=False, deadtime=False)
+    assert np.allclose(with_aw["lam"], 0.10)                 # frozen
+    assert no_aw["lam_end"] > 0.10 + 0.05 * 0.10 * (n - 20)  # grows by gamma*alpha per window
+
+
+def test_atacs_dead_time_compensation_never_alarms_with_nonpositive_lambda():
+    from iiot3w import supervision as SV
+    pv, kind = _adversarial_stream(np.random.default_rng(3))
+    for labels in ("window", "episode", "episode_start"):
+        r = SV.simulate(pv, kind, 0.10, 0.05, 10, labels=labels, deadtime=True)
+        assert (r["lam"][r["alarm"]] > 0).all()
+
+
+def test_atacs_labels_only_on_alarms():
+    """Selective feedback: F = 1 only for alarmed normal windows; windows
+    without an alarm are resolved with F = 0 and never frozen."""
+    from iiot3w import supervision as SV
+    pv, kind = _adversarial_stream(np.random.default_rng(5))
+    for labels in ("window", "episode", "episode_start"):
+        r = SV.simulate(pv, kind, 0.10, 0.05, 10, labels=labels)
+        quiet = ~r["alarm"]
+        assert (r["F"][quiet] == 0).all() and not r["frozen"][quiet].any()
+        assert (r["F"][r["upd"] & r["alarm"]] == 1).all()     # updated alarms are dismissed ones
+        assert (kind[r["upd"] & r["alarm"]] == 0).all()
+
+
+def test_atacs_episode_verdict_applies_to_the_whole_episode():
+    """One verdict per run of alarms, h positions after it ends: a run that
+    starts on normal windows and turns into a fault is frozen as a whole; a
+    run of normal windows only is dismissed as a whole."""
+    from iiot3w import supervision as SV
+    pv = np.full(60, 0.9)
+    kind = np.zeros(60, int)
+    pv[10:16] = 0.001                                        # mixed episode: 3 normal + 3 fault
+    kind[13:16] = 1
+    pv[30:34] = 0.001                                        # normal-only episode
+    r = SV.simulate(pv, kind, 0.50, 0.01, 5, labels="episode", deadtime=False)
+    assert r["alarm"][10:16].all() and r["frozen"][10:16].all() and not r["upd"][10:16].any()
+    assert r["alarm"][30:34].all() and r["upd"][30:34].all() and (r["F"][30:34] == 1).all()
+    assert r["episodes"][:2] == [6, 4]
+
+
+def test_normality_pvalues_are_monotone_and_valid():
+    """Higher fault probability or atypicality never raises the p-value, and
+    normal windows exchangeable with the calibration ones get valid p-values."""
+    from iiot3w import supervision as SV
+    rng = np.random.default_rng(11)
+    n = 2000
+    p_cal = np.column_stack([1 - (q := rng.beta(2, 5, n)), q])
+    y_cal = np.zeros(n, int)
+    r_cal = rng.gamma(2.0, 1.0, n)
+    p1, r = rng.beta(2, 5, 4000), rng.gamma(2.0, 1.0, 4000)
+    pv = SV.normality_pvalues(p_cal, y_cal, r_cal, p1, r)
+    assert abs((pv <= 0.10).mean() - 0.10) < 0.02                 # validity on exchangeable normals
+    pv_up = SV.normality_pvalues(p_cal, y_cal, r_cal, p1 + 0.05, r + 0.5)
+    assert (pv_up <= pv + 1e-12).all()
+
+
+def test_atacs_episode_start_verdict_and_later_fault():
+    """Verdict h positions after the episode starts, on the windows seen so
+    far; later windows of the episode are resolved at once: a dismissed
+    episode that then shows a fault is frozen from the fault on."""
+    from iiot3w import supervision as SV
+    pv = np.full(60, 0.9)
+    kind = np.zeros(60, int)
+    pv[10:20] = 0.001                                        # one episode, positions 10..19
+    kind[17:20] = 1                                          # fault shows after the verdict (h = 3)
+    r = SV.simulate(pv, kind, 0.50, 0.01, 3, labels="episode_start", deadtime=False)
+    assert r["alarm"][10:20].all()
+    assert r["upd"][10:17].all() and (r["F"][10:17] == 1).all()   # dismissed: normal so far
+    assert r["frozen"][17:20].all() and not r["upd"][17:20].any()
+
+
+def test_atacs_lambda_range_random_sequences():
+    """The range of lambda in the proof holds on random sequences of
+    p-values and kinds, for several step sizes, delays and targets."""
+    from iiot3w import supervision as SV
+    rng = np.random.default_rng(1)
+    for _ in range(300):
+        n = int(rng.integers(50, 400))
+        g = float(rng.choice([0.01, 0.05, 0.2, 0.5]))
+        h = int(rng.choice([0, 1, 3, 10, 60]))
+        a = float(rng.choice([0.05, 0.1, 0.3]))
+        burst = rng.random(n) < rng.random()
+        pv = np.where(burst, rng.random(n) * 0.02 + 1 / 1001, rng.random(n))
+        kind = (rng.random(n) < 0.2).astype(int) * int(rng.integers(0, 3))
+        for dt in (False, True):
+            r = SV.simulate(pv, kind, a, g, h, labels="window", antiwindup=True, deadtime=dt)
+            lam = np.r_[r["lam"], r["lam_end"]]
+            lo, hi = SV.lambda_range(a, g, h, dt)
+            assert lam.min() >= lo - 1e-12 and lam.max() <= hi + 1e-12
+
+
+def test_atacs_upper_end_nearly_attained_with_compensation():
+    """The upper end 1 + gamma (h + a) is within one step of the observed maximum."""
+    from iiot3w import supervision as SV
+    rng = np.random.default_rng(0)
+    a, g, h = 0.3, 0.3, 2
+    best = -np.inf
+    for _ in range(1500):
+        n = int(rng.integers(20, 200))
+        pv = np.where(rng.random(n) < 0.5, 1.0, rng.random(n) * 1.2 + 1e-9).clip(1e-9, 1)
+        kind = rng.choice([0, 0, 1, 2], n)
+        r = SV.simulate(pv, kind, a, g, h, labels="window", antiwindup=True, deadtime=True)
+        best = max(best, r["lam"].max())
+    lo, hi = SV.lambda_range(a, g, h, True)
+    assert hi - g * a <= best <= hi + 1e-12
+
+
+def test_atacs_variable_delays_keep_range_with_max_delay():
+    """Per-window delays up to h_max: the range of the proof holds with h = h_max."""
+    from iiot3w import supervision as SV
+    rng = np.random.default_rng(3)
+    for _ in range(200):
+        n = int(rng.integers(50, 400))
+        pv = np.where(rng.random(n) < 0.5, rng.random(n) * 0.02 + 1 / 1001, rng.random(n))
+        kind = (rng.random(n) < 0.2).astype(int)
+        hmax = int(rng.choice([1, 5, 20]))
+        d = rng.integers(0, hmax + 1, n)
+        for dt in (False, True):
+            r = SV.simulate(pv, kind, 0.1, 0.05, hmax, labels="window", deadtime=dt, delays=d)
+            lam = np.r_[r["lam"], r["lam_end"]]
+            lo, hi = SV.lambda_range(0.1, 0.05, hmax, dt)
+            assert lam.min() >= lo - 1e-12 and lam.max() <= hi + 1e-12
+
+
+def test_atacs_full_labels_update_only_normal_windows():
+    from iiot3w import supervision as SV
+    rng = np.random.default_rng(4)
+    pv, kind = rng.random(500), (rng.random(500) < 0.3).astype(int)
+    r = SV.simulate(pv, kind, 0.1, 0.05, 10, labels="window", full_labels=True)
+    assert not (r["upd"] & (kind != 0)).any()
+    assert r["upd"][kind == 0][:-10].all()

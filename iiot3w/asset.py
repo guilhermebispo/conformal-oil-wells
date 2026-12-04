@@ -207,6 +207,10 @@ def figure(rows, out_png, alpha):
     fig.tight_layout()
     Path(out_png).parent.mkdir(parents=True, exist_ok=True)
     fig.savefig(out_png, dpi=300)
+    # Vector copy for the journal (Elsevier artwork: EPS/PDF, fonts embedded).
+    # TrueType (42) instead of matplotlib's default Type 3 fonts.
+    with matplotlib.rc_context({"pdf.fonttype": 42}):
+        fig.savefig(Path(out_png).with_suffix(".pdf"))
     plt.close(fig)
 
 

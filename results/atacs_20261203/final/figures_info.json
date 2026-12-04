@@ -1,0 +1,44 @@
+{
+ "trajectory": {
+  "seed": 3,
+  "well": 19,
+  "n": 535,
+  "events": 4,
+  "detected": {
+   "primary": 4,
+   "no_deadtime": 1,
+   "no_antiwindup": 4
+  },
+  "lam_min": {
+   "primary": 0.010000000000000599,
+   "no_deadtime": -0.47499999999999876,
+   "no_antiwindup": 0.010000000000000578
+  },
+  "lam_max": {
+   "primary": 0.5300000000000014,
+   "no_deadtime": 0.34000000000000047,
+   "no_antiwindup": 0.6800000000000007
+  }
+ },
+ "bound": {
+  "median_rate": {
+   "paper_window": 0.35348940533151063,
+   "paper_aci": 0.42292397660818715,
+   "static": 0.14199361617236333,
+   "primary": 0.1,
+   "paper_asset": 1.0
+  },
+  "max_rate": {
+   "paper_window": 1.0,
+   "paper_aci": 1.0,
+   "static": 0.9407407407407408,
+   "primary": 0.14444444444444443,
+   "paper_asset": 1.0
+  },
+  "n_wells": 56,
+  "bound_points": 436,
+  "all_below": true,
+  "bound_median": 0.15366662682285437,
+  "frac_bound_below_0.10": 0.45642201834862384
+ }
+}

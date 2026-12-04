@@ -1,0 +1,4 @@
+  rf paper_window  alarms/h=2.59 worst=0.86 lift known=0.09 unseen=0.29
+  rf primary       alarms/h=2.30 worst=0.13 lift known=0.33 unseen=0.67
+  tr paper_window  alarms/h=4.48 worst=0.77 lift known=0.06 unseen=0.61
+  tr primary       alarms/h=2.32 worst=0.13 lift known=0.32 unseen=0.69

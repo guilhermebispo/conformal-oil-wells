@@ -116,8 +116,17 @@ CNN_GRID = [
 ]
 # Arms run by the experiment; the TII protocol uses the first two.
 ARMS_ENABLED = ["rf", "transformer"]
+
+# Foundation-model arm (iiot3w/foundation.py): frozen Chronos embeddings +
+# logistic regression; same selection budget of three configurations.
+FM_MODEL = "amazon/chronos-t5-small"
+FM_BATCH = 512
+FM_PCA_DIM = 64            # dimension of phi(.) for the atypicality test
+FM_GRID = [{"C": 0.01}, {"C": 0.1}, {"C": 1.0}]
+WELL_BASELINE_M = 0        # >0: divide each well's windows by a scale from its first M windows (run_all --well-baseline)
+FM_HYBRID_PCS = 32         # embedding components added to the 30 window statistics (fmh)
 # Short tag of each arm in results.json keys.
-ARM_TAGS = {"rf": "rf", "transformer": "tr", "lgbm": "lgbm", "cnn": "cnn"}
+ARM_TAGS = {"rf": "rf", "transformer": "tr", "lgbm": "lgbm", "cnn": "cnn", "fm": "fm", "fmh": "fmh", "fmhl": "fmhl"}
 
 # Label formulation (task T27).  "binary": normal vs. any known fault (TII
 # protocol); "multiclass": normal plus one class per known fault type.

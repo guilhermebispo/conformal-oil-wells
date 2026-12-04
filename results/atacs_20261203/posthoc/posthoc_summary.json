@@ -1,0 +1,1419 @@
+{
+ "variants": {
+  "primary": {
+   "alarms_per_hour": {
+    "mean": 2.285685957108343,
+    "min": 2.255089434400746,
+    "max": 2.3178231742379034
+   },
+   "worst_well_far": {
+    "mean": 0.12602273857309554,
+    "min": 0.10469630386646227,
+    "max": 0.13844444444444445,
+    "max_over_combos": 0.15185185185185185
+   },
+   "known_lift": {
+    "mean": 0.6907894700051093,
+    "min": 0.3216490748844432,
+    "max": 0.7988842061934112
+   },
+   "unseen_lift": {
+    "mean": 0.36889113839065124,
+    "min": 0.0858370346657201,
+    "max": 0.9417761638804475
+   },
+   "known_detected": {
+    "mean": 0.9331208178264339,
+    "min": 0.6977272727272728,
+    "max": 0.9888922236831732
+   },
+   "unseen_detected": {
+    "mean": 0.9530555555555557,
+    "min": 0.8266666666666668,
+    "max": 1.0
+   },
+   "labeled_windows_frac": {
+    "mean": 0.3415918993652067,
+    "min": 0.2588906627304084,
+    "max": 0.39511914653622704
+   },
+   "bound_holds": 60,
+   "per_combo": {
+    "run02/rf": {
+     "alarms_per_hour": 2.2716384646892656,
+     "worst_well_far": 0.1348888888888889,
+     "known_lift": 0.794699916862426,
+     "unseen_lift": 0.0858370346657201,
+     "known_detected": 0.956934083978419,
+     "unseen_detected": 0.8266666666666668,
+     "labeled_windows_frac": 0.39146284138855425
+    },
+    "run02/transformer": {
+     "alarms_per_hour": 2.258725753958714,
+     "worst_well_far": 0.13814814814814816,
+     "known_lift": 0.7928666751529878,
+     "unseen_lift": 0.15370113890988907,
+     "known_detected": 0.9603823598404879,
+     "unseen_detected": 0.9166666666666667,
+     "labeled_windows_frac": 0.3921978218015742
+    },
+    "run03/cnn": {
+     "alarms_per_hour": 2.255089434400746,
+     "worst_well_far": 0.1328148148148148,
+     "known_lift": 0.7988842061934112,
+     "unseen_lift": 0.16770588681588502,
+     "known_detected": 0.9650973492845415,
+     "unseen_detected": 0.9666666666666668,
+     "labeled_windows_frac": 0.39511914653622704
+    },
+    "run03/lgbm": {
+     "alarms_per_hour": 2.2980031895290325,
+     "worst_well_far": 0.13844444444444445,
+     "known_lift": 0.7816355274476497,
+     "unseen_lift": 0.10815164930559203,
+     "known_detected": 0.9749401829697397,
+     "unseen_detected": 0.8666666666666668,
+     "labeled_windows_frac": 0.3912831570460066
+    },
+    "rot3/rf": {
+     "alarms_per_hour": 2.28728490083341,
+     "worst_well_far": 0.10469630386646227,
+     "known_lift": 0.6882610387723815,
+     "unseen_lift": 0.9241293302979237,
+     "known_detected": 0.9749933788865934,
+     "unseen_detected": 1.0,
+     "labeled_windows_frac": 0.3489039665117968
+    },
+    "rot3/transformer": {
+     "alarms_per_hour": 2.261738443324012,
+     "worst_well_far": 0.10471197411003237,
+     "known_lift": 0.7352300426328575,
+     "unseen_lift": 0.9417761638804475,
+     "known_detected": 0.9814449917898195,
+     "unseen_detected": 1.0,
+     "labeled_windows_frac": 0.35337933897945334
+    },
+    "rot4/rf": {
+     "alarms_per_hour": 2.3013175539780417,
+     "worst_well_far": 0.13010759664774263,
+     "known_lift": 0.32811467926743915,
+     "unseen_lift": 0.6703810919898288,
+     "known_detected": 0.6977272727272728,
+     "unseen_detected": 1.0,
+     "labeled_windows_frac": 0.2588906627304084
+    },
+    "rot4/transformer": {
+     "alarms_per_hour": 2.3178231742379034,
+     "worst_well_far": 0.13032981886996484,
+     "known_lift": 0.3216490748844432,
+     "unseen_lift": 0.6869708400669945,
+     "known_detected": 0.7840909090909091,
+     "unseen_detected": 1.0,
+     "labeled_windows_frac": 0.2621333798757431
+    },
+    "rot6/rf": {
+     "alarms_per_hour": 2.2942612850578623,
+     "worst_well_far": 0.1161284718549079,
+     "known_lift": 0.775535682437039,
+     "unseen_lift": 0.1431319911487112,
+     "known_detected": 0.9839160532318134,
+     "unseen_detected": 1.0,
+     "labeled_windows_frac": 0.3230218664484792
+    },
+    "rot6/transformer": {
+     "alarms_per_hour": 2.2869705725101457,
+     "worst_well_far": 0.11655711884528135,
+     "known_lift": 0.796192482193075,
+     "unseen_lift": 0.11613143033522733,
+     "known_detected": 0.9888922236831732,
+     "unseen_detected": 1.0,
+     "labeled_windows_frac": 0.328063974681999
+    },
+    "rot8/rf": {
+     "alarms_per_hour": 2.3127187051831273,
+     "worst_well_far": 0.13228624099212336,
+     "known_lift": 0.7252664007441999,
+     "unseen_lift": 0.16298703783378546,
+     "known_detected": 0.964916976281453,
+     "unseen_detected": 0.9,
+     "labeled_windows_frac": 0.32486243200875
+    },
+    "rot8/transformer": {
+     "alarms_per_hour": 2.2826600075978534,
+     "worst_well_far": 0.1331590413943355,
+     "known_lift": 0.7511379134734006,
+     "unseen_lift": 0.2657900654378111,
+     "known_detected": 0.964114032152982,
+     "unseen_detected": 0.96,
+     "labeled_windows_frac": 0.3297842043734884
+    }
+   }
+  },
+  "label_free": {
+   "alarms_per_hour": {
+    "mean": 2.1588484039983276,
+    "min": 2.1204931588133307,
+    "max": 2.187838291101339
+   },
+   "worst_well_far": {
+    "mean": 0.10391970615491612,
+    "min": 0.09894859950397875,
+    "max": 0.10898037237843064,
+    "max_over_combos": 0.12408759124087591
+   },
+   "known_lift": {
+    "mean": 0.019234522534876314,
+    "min": -0.001743512314433642,
+    "max": 0.03585285444876647
+   },
+   "unseen_lift": {
+    "mean": 0.023350998233041213,
+    "min": -0.005136700175840466,
+    "max": 0.06050677540941557
+   },
+   "known_detected": {
+    "mean": 0.9362016480977502,
+    "min": 0.7284090909090909,
+    "max": 0.9871530932483907
+   },
+   "unseen_detected": {
+    "mean": 0.9560265700483092,
+    "min": 0.8266666666666668,
+    "max": 1.0
+   },
+   "labeled_windows_frac": {
+    "mean": 0.09828890641733969,
+    "min": 0.09669676205505796,
+    "max": 0.09908730514440753
+   },
+   "bound_holds": 60,
+   "per_combo": {
+    "run02/rf": {
+     "alarms_per_hour": 2.1403018109928826,
+     "worst_well_far": 0.10245608959467185,
+     "known_lift": 0.035100498734175326,
+     "unseen_lift": -0.005136700175840466,
+     "known_detected": 0.9611388693408397,
+     "unseen_detected": 0.8266666666666668,
+     "labeled_windows_frac": 0.09798685466571928
+    },
+    "run02/transformer": {
+     "alarms_per_hour": 2.134389597937715,
+     "worst_well_far": 0.10796095490270248,
+     "known_lift": 0.034627574681860576,
+     "unseen_lift": 0.006529242674440256,
+     "known_detected": 0.9644639924935493,
+     "unseen_detected": 0.95,
+     "labeled_windows_frac": 0.09800034977045935
+    },
+    "run03/cnn": {
+     "alarms_per_hour": 2.1377968338862,
+     "worst_well_far": 0.10898037237843064,
+     "known_lift": 0.030378894851475723,
+     "unseen_lift": 0.011483247003013767,
+     "known_detected": 0.9650973492845415,
+     "unseen_detected": 0.9333333333333332,
+     "labeled_windows_frac": 0.0981775021932835
+    },
+    "run03/lgbm": {
+     "alarms_per_hour": 2.153667833857571,
+     "worst_well_far": 0.10773978648031049,
+     "known_lift": 0.0324855125488233,
+     "unseen_lift": -0.005098944079059911,
+     "known_detected": 0.9714919071076707,
+     "unseen_detected": 0.8666666666666668,
+     "labeled_windows_frac": 0.09874685929083239
+    },
+    "rot3/rf": {
+     "alarms_per_hour": 2.1839433973865625,
+     "worst_well_far": 0.0999751320047692,
+     "known_lift": 0.022921680737897483,
+     "unseen_lift": 0.02845373949551557,
+     "known_detected": 0.9782191853382065,
+     "unseen_detected": 1.0,
+     "labeled_windows_frac": 0.09908730514440753
+    },
+    "rot3/transformer": {
+     "alarms_per_hour": 2.1633389416491293,
+     "worst_well_far": 0.1021089005243323,
+     "known_lift": 0.03585285444876647,
+     "unseen_lift": 0.049779520723558034,
+     "known_detected": 0.9766830870279145,
+     "unseen_detected": 1.0,
+     "labeled_windows_frac": 0.09881557515696253
+    },
+    "rot4/rf": {
+     "alarms_per_hour": 2.1204931588133307,
+     "worst_well_far": 0.10255793764437637,
+     "known_lift": -0.001743512314433642,
+     "unseen_lift": 0.011377303311286311,
+     "known_detected": 0.7284090909090909,
+     "unseen_detected": 0.9956521739130434,
+     "labeled_windows_frac": 0.09669676205505796
+    },
+    "rot4/transformer": {
+     "alarms_per_hour": 2.172666785827543,
+     "worst_well_far": 0.10769467804970903,
+     "known_lift": 0.0010081280952439348,
+     "unseen_lift": 0.008194474732436188,
+     "known_detected": 0.818939393939394,
+     "unseen_detected": 1.0,
+     "labeled_windows_frac": 0.09782267452206102
+    },
+    "rot6/rf": {
+     "alarms_per_hour": 2.1785989140443944,
+     "worst_well_far": 0.09894859950397875,
+     "known_lift": 0.0035157091240057225,
+     "unseen_lift": 0.06050677540941557,
+     "known_detected": 0.9529898559204983,
+     "unseen_detected": 1.0,
+     "labeled_windows_frac": 0.09842589043494086
+    },
+    "rot6/transformer": {
+     "alarms_per_hour": 2.187838291101339,
+     "worst_well_far": 0.09899079657251666,
+     "known_lift": 0.005537573560739707,
+     "unseen_lift": 0.024557109506440654,
+     "known_detected": 0.9871530932483907,
+     "unseen_detected": 1.0,
+     "labeled_windows_frac": 0.09898973182009708
+    },
+    "rot8/rf": {
+     "alarms_per_hour": 2.176030921066855,
+     "worst_well_far": 0.10265201839550334,
+     "known_lift": 0.010254729643268498,
+     "unseen_lift": 0.03342957839443994,
+     "known_detected": 0.9689986089345142,
+     "unseen_detected": 0.9,
+     "labeled_windows_frac": 0.09825723797747873
+    },
+    "rot8/transformer": {
+     "alarms_per_hour": 2.1571143614164123,
+     "worst_well_far": 0.1069712078076922,
+     "known_lift": 0.02087462630669267,
+     "unseen_lift": 0.05613663180084862,
+     "known_detected": 0.9608353436283918,
+     "unseen_detected": 1.0,
+     "labeled_windows_frac": 0.09846013397677619
+    }
+   }
+  },
+  "noisy_e0.05": {
+   "alarms_per_hour": {
+    "mean": 2.345503506906508,
+    "min": 2.314857659734551,
+    "max": 2.3833561427368584
+   },
+   "worst_well_far": {
+    "mean": 0.12540132939819662,
+    "min": 0.10771010049395333,
+    "max": 0.13733279264666126,
+    "max_over_combos": 0.17518248175182483
+   },
+   "known_lift": {
+    "mean": 0.48784435004323795,
+    "min": 0.2409277762735075,
+    "max": 0.557141693303336
+   },
+   "unseen_lift": {
+    "mean": 0.28063152423712884,
+    "min": 0.07182036013172463,
+    "max": 0.6378404212996446
+   },
+   "known_detected": {
+    "mean": 0.9347409166663896,
+    "min": 0.681060606060606,
+    "max": 0.9888922236831732
+   },
+   "unseen_detected": {
+    "mean": 0.9525,
+    "min": 0.8266666666666668,
+    "max": 1.0
+   },
+   "labeled_windows_frac": {
+    "mean": 0.2701541455811241,
+    "min": 0.218489989351073,
+    "max": 0.30497680639679314
+   },
+   "bound_holds": 60,
+   "per_combo": {
+    "run02/rf": {
+     "alarms_per_hour": 2.324689737709483,
+     "worst_well_far": 0.13251851851851854,
+     "known_lift": 0.5556565810591809,
+     "unseen_lift": 0.07182036013172463,
+     "known_detected": 0.9637156931738213,
+     "unseen_detected": 0.8266666666666668,
+     "labeled_windows_frac": 0.3013941536880238
+    },
+    "run02/transformer": {
+     "alarms_per_hour": 2.314857659734551,
+     "worst_well_far": 0.13081481481481483,
+     "known_lift": 0.557141693303336,
+     "unseen_lift": 0.13917801882689218,
+     "known_detected": 0.9603823598404879,
+     "unseen_detected": 0.95,
+     "labeled_windows_frac": 0.3049321464000127
+    },
+    "run03/cnn": {
+     "alarms_per_hour": 2.3313212657484224,
+     "worst_well_far": 0.13237037037037036,
+     "known_lift": 0.5518170020369255,
+     "unseen_lift": 0.1486589833721969,
+     "known_detected": 0.9685456251466105,
+     "unseen_detected": 0.9666666666666668,
+     "labeled_windows_frac": 0.30497680639679314
+    },
+    "run03/lgbm": {
+     "alarms_per_hour": 2.3510337536358867,
+     "worst_well_far": 0.13585185185185183,
+     "known_lift": 0.5515525507414837,
+     "unseen_lift": 0.09594754099088097,
+     "known_detected": 0.9750551254984753,
+     "unseen_detected": 0.8266666666666668,
+     "labeled_windows_frac": 0.30487302804537153
+    },
+    "rot3/rf": {
+     "alarms_per_hour": 2.367943288669398,
+     "worst_well_far": 0.10835380470523345,
+     "known_lift": 0.5135193493462153,
+     "unseen_lift": 0.632276980725466,
+     "known_detected": 0.9782191853382065,
+     "unseen_detected": 1.0,
+     "labeled_windows_frac": 0.2782300342788716
+    },
+    "rot3/transformer": {
+     "alarms_per_hour": 2.330993430054533,
+     "worst_well_far": 0.10771010049395333,
+     "known_lift": 0.5451005524223391,
+     "unseen_lift": 0.6378404212996446,
+     "known_detected": 0.9814449917898195,
+     "unseen_detected": 1.0,
+     "labeled_windows_frac": 0.278171340748107
+    },
+    "rot4/rf": {
+     "alarms_per_hour": 2.3426562617298776,
+     "worst_well_far": 0.13733279264666126,
+     "known_lift": 0.2530252379351575,
+     "unseen_lift": 0.4857035206454662,
+     "known_detected": 0.681060606060606,
+     "unseen_detected": 1.0,
+     "labeled_windows_frac": 0.21981796376509583
+    },
+    "rot4/transformer": {
+     "alarms_per_hour": 2.3833561427368584,
+     "worst_well_far": 0.1361167883211679,
+     "known_lift": 0.2409277762735075,
+     "unseen_lift": 0.4841944657137217,
+     "known_detected": 0.8049242424242424,
+     "unseen_detected": 1.0,
+     "labeled_windows_frac": 0.218489989351073
+    },
+    "rot6/rf": {
+     "alarms_per_hour": 2.3559714315760476,
+     "worst_well_far": 0.11473103188875959,
+     "known_lift": 0.5230876270792394,
+     "unseen_lift": 0.1483679892880277,
+     "known_detected": 0.9823412500822071,
+     "unseen_detected": 1.0,
+     "labeled_windows_frac": 0.2541786438787954
+    },
+    "rot6/transformer": {
+     "alarms_per_hour": 2.3402206977103392,
+     "worst_well_far": 0.1148475851287657,
+     "known_lift": 0.5507035120552178,
+     "unseen_lift": 0.13817074814257704,
+     "known_detected": 0.9888922236831732,
+     "unseen_detected": 1.0,
+     "labeled_windows_frac": 0.26079998572233887
+    },
+    "rot8/rf": {
+     "alarms_per_hour": 2.3604995226722703,
+     "worst_well_far": 0.12721702698173287,
+     "known_lift": 0.499443783786888,
+     "unseen_lift": 0.144645774368635,
+     "known_detected": 0.9681956648060431,
+     "unseen_detected": 0.9,
+     "labeled_windows_frac": 0.25726508387310226
+    },
+    "rot8/transformer": {
+     "alarms_per_hour": 2.342498890900429,
+     "worst_well_far": 0.1269512670565302,
+     "known_lift": 0.5121565344793647,
+     "unseen_lift": 0.24077348734031237,
+     "known_detected": 0.964114032152982,
+     "unseen_detected": 0.96,
+     "labeled_windows_frac": 0.2587205708259044
+    }
+   }
+  },
+  "noisy_e0.10": {
+   "alarms_per_hour": {
+    "mean": 2.419491331969679,
+    "min": 2.377339986792909,
+    "max": 2.4516550273199718
+   },
+   "worst_well_far": {
+    "mean": 0.12546415622414314,
+    "min": 0.11104558199150845,
+    "max": 0.13785185185185184,
+    "max_over_combos": 0.15333333333333332
+   },
+   "known_lift": {
+    "mean": 0.37178781014521917,
+    "min": 0.18021055282803186,
+    "max": 0.43499332939180524
+   },
+   "unseen_lift": {
+    "mean": 0.22142295294260436,
+    "min": 0.05442608408630058,
+    "max": 0.4521072234275981
+   },
+   "known_detected": {
+    "mean": 0.9377853410272164,
+    "min": 0.6977272727272728,
+    "max": 0.9888922236831732
+   },
+   "unseen_detected": {
+    "mean": 0.9627777777777777,
+    "min": 0.8266666666666668,
+    "max": 1.0
+   },
+   "labeled_windows_frac": {
+    "mean": 0.23234007988036753,
+    "min": 0.1944987576898105,
+    "max": 0.2596990910815025
+   },
+   "bound_holds": 60,
+   "per_combo": {
+    "run02/rf": {
+     "alarms_per_hour": 2.409180137868754,
+     "worst_well_far": 0.13185185185185183,
+     "known_lift": 0.43499332939180524,
+     "unseen_lift": 0.05442608408630058,
+     "known_detected": 0.9637156931738213,
+     "unseen_detected": 0.8266666666666668,
+     "labeled_windows_frac": 0.25757612874411906
+    },
+    "run02/transformer": {
+     "alarms_per_hour": 2.377339986792909,
+     "worst_well_far": 0.13027975548363896,
+     "known_lift": 0.4341747706957856,
+     "unseen_lift": 0.133681263343676,
+     "known_detected": 0.9638306357025568,
+     "unseen_detected": 1.0,
+     "labeled_windows_frac": 0.2593338202968387
+    },
+    "run03/cnn": {
+     "alarms_per_hour": 2.3952455292015205,
+     "worst_well_far": 0.13355747955747954,
+     "known_lift": 0.4247620108531588,
+     "unseen_lift": 0.1350004607249075,
+     "known_detected": 0.9650973492845415,
+     "unseen_detected": 1.0,
+     "labeled_windows_frac": 0.25954109209866993
+    },
+    "run03/lgbm": {
+     "alarms_per_hour": 2.4238292462256377,
+     "worst_well_far": 0.13785185185185184,
+     "known_lift": 0.431290326270007,
+     "unseen_lift": 0.07725447335564663,
+     "known_detected": 0.9791367581515364,
+     "unseen_detected": 0.8266666666666668,
+     "labeled_windows_frac": 0.2596990910815025
+    },
+    "rot3/rf": {
+     "alarms_per_hour": 2.4296023401753084,
+     "worst_well_far": 0.11104558199150845,
+     "known_lift": 0.37257581536990003,
+     "unseen_lift": 0.4311445029912718,
+     "known_detected": 0.9782191853382065,
+     "unseen_detected": 1.0,
+     "labeled_windows_frac": 0.23233178289215975
+    },
+    "rot3/transformer": {
+     "alarms_per_hour": 2.4223374779566713,
+     "worst_well_far": 0.11195594163402031,
+     "known_lift": 0.4078400253717425,
+     "unseen_lift": 0.4521072234275981,
+     "known_detected": 0.9814449917898195,
+     "unseen_detected": 1.0,
+     "labeled_windows_frac": 0.2343205190366413
+    },
+    "rot4/rf": {
+     "alarms_per_hour": 2.3992607327789646,
+     "worst_well_far": 0.13262611516626116,
+     "known_lift": 0.19363993119627226,
+     "unseen_lift": 0.3743749955524775,
+     "known_detected": 0.6977272727272728,
+     "unseen_detected": 1.0,
+     "labeled_windows_frac": 0.19491375091013027
+    },
+    "rot4/transformer": {
+     "alarms_per_hour": 2.4395816123190417,
+     "worst_well_far": 0.13265693430656936,
+     "known_lift": 0.18021055282803186,
+     "unseen_lift": 0.3777017450234507,
+     "known_detected": 0.818939393939394,
+     "unseen_detected": 1.0,
+     "labeled_windows_frac": 0.1944987576898105
+    },
+    "rot6/rf": {
+     "alarms_per_hour": 2.4463032363342654,
+     "worst_well_far": 0.11881500287974422,
+     "known_lift": 0.38709395951736814,
+     "unseen_lift": 0.12785156266981995,
+     "known_detected": 0.9806021196474244,
+     "unseen_detected": 1.0,
+     "labeled_windows_frac": 0.21971221047364003
+    },
+    "rot6/transformer": {
+     "alarms_per_hour": 2.4516550273199718,
+     "worst_well_far": 0.11852390187712307,
+     "known_lift": 0.40299830052049523,
+     "unseen_lift": 0.11652769505658127,
+     "known_detected": 0.9888922236831732,
+     "unseen_detected": 1.0,
+     "labeled_windows_frac": 0.22398874317196865
+    },
+    "rot8/rf": {
+     "alarms_per_hour": 2.4439508926991316,
+     "worst_well_far": 0.12392982456140351,
+     "known_lift": 0.3884624957972135,
+     "unseen_lift": 0.14468310517620686,
+     "known_detected": 0.9717044367358678,
+     "unseen_detected": 0.9,
+     "labeled_windows_frac": 0.22542078915067573
+    },
+    "rot8/transformer": {
+     "alarms_per_hour": 2.3956097639639715,
+     "worst_well_far": 0.12247563352826511,
+     "known_lift": 0.40341220393084914,
+     "unseen_lift": 0.2323223239033152,
+     "known_detected": 0.964114032152982,
+     "unseen_detected": 1.0,
+     "labeled_windows_frac": 0.226744273018254
+    }
+   }
+  },
+  "noisy_e0.20": {
+   "alarms_per_hour": {
+    "mean": 2.647923854337868,
+    "min": 2.5898557156117263,
+    "max": 2.708917649527945
+   },
+   "worst_well_far": {
+    "mean": 0.13200063126250774,
+    "min": 0.12153278601582554,
+    "max": 0.14130303030303032,
+    "max_over_combos": 0.15666666666666668
+   },
+   "known_lift": {
+    "mean": 0.22621445137148122,
+    "min": 0.11351180406684228,
+    "max": 0.26805145994782553
+   },
+   "unseen_lift": {
+    "mean": 0.1515880631081218,
+    "min": 0.038878665793197334,
+    "max": 0.2624770406577829
+   },
+   "known_detected": {
+    "mean": 0.9409249465078697,
+    "min": 0.7159090909090909,
+    "max": 0.9872662074230106
+   },
+   "unseen_detected": {
+    "mean": 0.9600000000000001,
+    "min": 0.8266666666666668,
+    "max": 1.0
+   },
+   "labeled_windows_frac": {
+    "mean": 0.1898539368059469,
+    "min": 0.17056777148164512,
+    "max": 0.2033061474959077
+   },
+   "bound_holds": 60,
+   "per_combo": {
+    "run02/rf": {
+     "alarms_per_hour": 2.619519902114158,
+     "worst_well_far": 0.1385925925925926,
+     "known_lift": 0.2647279225416074,
+     "unseen_lift": 0.038878665793197334,
+     "known_detected": 0.9671639690358902,
+     "unseen_detected": 0.8266666666666668,
+     "labeled_windows_frac": 0.20150973201150907
+    },
+    "run02/transformer": {
+     "alarms_per_hour": 2.6080299376318257,
+     "worst_well_far": 0.13703703703703704,
+     "known_lift": 0.2594260236233267,
+     "unseen_lift": 0.09177940051688031,
+     "known_detected": 0.9638306357025568,
+     "unseen_detected": 1.0,
+     "labeled_windows_frac": 0.20148980310282227
+    },
+    "run03/cnn": {
+     "alarms_per_hour": 2.6566141223614252,
+     "worst_well_far": 0.1369776954202589,
+     "known_lift": 0.2517848162587066,
+     "unseen_lift": 0.08710568507643102,
+     "known_detected": 0.9684306826178748,
+     "unseen_detected": 0.9666666666666668,
+     "labeled_windows_frac": 0.2017476164619084
+    },
+    "run03/lgbm": {
+     "alarms_per_hour": 2.6387325744372445,
+     "worst_well_far": 0.14082154882154882,
+     "known_lift": 0.25646335773897044,
+     "unseen_lift": 0.05053527658123156,
+     "known_detected": 0.9783884588318085,
+     "unseen_detected": 0.8266666666666668,
+     "labeled_windows_frac": 0.2033061474959077
+    },
+    "rot3/rf": {
+     "alarms_per_hour": 2.6575804471654827,
+     "worst_well_far": 0.12153278601582554,
+     "known_lift": 0.24782400663381243,
+     "unseen_lift": 0.23559704463215853,
+     "known_detected": 0.9782191853382065,
+     "unseen_detected": 1.0,
+     "labeled_windows_frac": 0.190579989827438
+    },
+    "rot3/transformer": {
+     "alarms_per_hour": 2.635316241188984,
+     "worst_well_far": 0.12163157894736842,
+     "known_lift": 0.26805145994782553,
+     "unseen_lift": 0.2624770406577829,
+     "known_detected": 0.9814449917898195,
+     "unseen_detected": 1.0,
+     "labeled_windows_frac": 0.19212814975464027
+    },
+    "rot4/rf": {
+     "alarms_per_hour": 2.5898557156117263,
+     "worst_well_far": 0.12931633330173478,
+     "known_lift": 0.11351180406684228,
+     "unseen_lift": 0.2510273063601246,
+     "known_detected": 0.7159090909090909,
+     "unseen_detected": 1.0,
+     "labeled_windows_frac": 0.17056777148164512
+    },
+    "rot4/transformer": {
+     "alarms_per_hour": 2.6659494340880188,
+     "worst_well_far": 0.14130303030303032,
+     "known_lift": 0.12159991243934513,
+     "unseen_lift": 0.24993364766416484,
+     "known_detected": 0.8356060606060606,
+     "unseen_detected": 1.0,
+     "labeled_windows_frac": 0.17334450368276494
+    },
+    "rot6/rf": {
+     "alarms_per_hour": 2.6909381913589785,
+     "worst_well_far": 0.12602447194894037,
+     "known_lift": 0.2261717845653577,
+     "unseen_lift": 0.12489968394464898,
+     "known_detected": 0.9755128350214448,
+     "unseen_detected": 1.0,
+     "labeled_windows_frac": 0.18481566158751975
+    },
+    "rot6/transformer": {
+     "alarms_per_hour": 2.708917649527945,
+     "worst_well_far": 0.12825424027645543,
+     "known_lift": 0.22849252858208774,
+     "unseen_lift": 0.1432367632801937,
+     "known_detected": 0.9872662074230106,
+     "unseen_detected": 1.0,
+     "labeled_windows_frac": 0.18592035942555787
+    },
+    "rot8/rf": {
+     "alarms_per_hour": 2.6551309574771738,
+     "worst_well_far": 0.12902698173286412,
+     "known_lift": 0.22548002009942242,
+     "unseen_lift": 0.10527226755494076,
+     "known_detected": 0.9717044367358678,
+     "unseen_detected": 0.9,
+     "labeled_windows_frac": 0.18448239357558224
+    },
+    "rot8/transformer": {
+     "alarms_per_hour": 2.6485010790914556,
+     "worst_well_far": 0.13348927875243666,
+     "known_lift": 0.2510397799604706,
+     "unseen_lift": 0.17831397523570738,
+     "known_detected": 0.9676228040828064,
+     "unseen_detected": 1.0,
+     "labeled_windows_frac": 0.188355113264067
+    }
+   }
+  },
+  "delay_rand": {
+   "alarms_per_hour": {
+    "mean": 2.297776104888158,
+    "min": 2.2680482753424203,
+    "max": 2.3369485553087173
+   },
+   "worst_well_far": {
+    "mean": 0.12936976475353498,
+    "min": 0.10448577755067279,
+    "max": 0.14392592592592593,
+    "max_over_combos": 0.15925925925925927
+   },
+   "known_lift": {
+    "mean": 0.6646997406716894,
+    "min": 0.28785206341419844,
+    "max": 0.7828482144292546
+   },
+   "unseen_lift": {
+    "mean": 0.3495144292232349,
+    "min": 0.07092341319617439,
+    "max": 0.9376330443993963
+   },
+   "known_detected": {
+    "mean": 0.9354030342848184,
+    "min": 0.6977272727272728,
+    "max": 0.9872512149192623
+   },
+   "unseen_detected": {
+    "mean": 0.9577777777777778,
+    "min": 0.8266666666666668,
+    "max": 1.0
+   },
+   "labeled_windows_frac": {
+    "mean": 0.33526531090648914,
+    "min": 0.25138106281808736,
+    "max": 0.386457688967913
+   },
+   "bound_holds": 60,
+   "per_combo": {
+    "run02/rf": {
+     "alarms_per_hour": 2.2852997524770085,
+     "worst_well_far": 0.14007407407407407,
+     "known_lift": 0.7683626433427057,
+     "unseen_lift": 0.07092341319617439,
+     "known_detected": 0.9528524513253578,
+     "unseen_detected": 0.8266666666666668,
+     "labeled_windows_frac": 0.38410901504805234
+    },
+    "run02/transformer": {
+     "alarms_per_hour": 2.2689060958368388,
+     "worst_well_far": 0.14274074074074075,
+     "known_lift": 0.7693128821051494,
+     "unseen_lift": 0.1370473492312672,
+     "known_detected": 0.967912268355618,
+     "unseen_detected": 0.9333333333333332,
+     "labeled_windows_frac": 0.38587544403202145
+    },
+    "run03/cnn": {
+     "alarms_per_hour": 2.2680482753424203,
+     "worst_well_far": 0.1382962962962963,
+     "known_lift": 0.767184894337503,
+     "unseen_lift": 0.13891810510500835,
+     "known_detected": 0.9610157166314803,
+     "unseen_detected": 0.9666666666666668,
+     "labeled_windows_frac": 0.386457688967913
+    },
+    "run03/lgbm": {
+     "alarms_per_hour": 2.310056572606288,
+     "worst_well_far": 0.14392592592592593,
+     "known_lift": 0.7563713349944755,
+     "unseen_lift": 0.08365569142636478,
+     "known_detected": 0.9709734928454139,
+     "unseen_detected": 0.8666666666666668,
+     "labeled_windows_frac": 0.3837996428015886
+    },
+    "rot3/rf": {
+     "alarms_per_hour": 2.294369672203089,
+     "worst_well_far": 0.1050393517045334,
+     "known_lift": 0.6656417297685201,
+     "unseen_lift": 0.9243163313980023,
+     "known_detected": 0.9713226336140686,
+     "unseen_detected": 1.0,
+     "labeled_windows_frac": 0.34519624669561444
+    },
+    "rot3/transformer": {
+     "alarms_per_hour": 2.270154247517796,
+     "worst_well_far": 0.10448577755067279,
+     "known_lift": 0.7106719036094787,
+     "unseen_lift": 0.9376330443993963,
+     "known_detected": 0.9862068965517242,
+     "unseen_detected": 1.0,
+     "labeled_windows_frac": 0.34944661745969763
+    },
+    "rot4/rf": {
+     "alarms_per_hour": 2.3161917959955383,
+     "worst_well_far": 0.1322557447958908,
+     "known_lift": 0.29435553387340746,
+     "unseen_lift": 0.6242331140557043,
+     "known_detected": 0.6977272727272728,
+     "unseen_detected": 1.0,
+     "labeled_windows_frac": 0.25138106281808736
+    },
+    "rot4/transformer": {
+     "alarms_per_hour": 2.3369485553087173,
+     "worst_well_far": 0.13395944849959449,
+     "known_lift": 0.28785206341419844,
+     "unseen_lift": 0.6356588603140458,
+     "known_detected": 0.818939393939394,
+     "unseen_detected": 1.0,
+     "labeled_windows_frac": 0.25390089530581805
+    },
+    "rot6/rf": {
+     "alarms_per_hour": 2.3041490319638074,
+     "worst_well_far": 0.1175252065775709,
+     "known_lift": 0.7598174573194812,
+     "unseen_lift": 0.1316970476865357,
+     "known_detected": 0.9821769227970307,
+     "unseen_detected": 1.0,
+     "labeled_windows_frac": 0.3190245748201804
+    },
+    "rot6/transformer": {
+     "alarms_per_hour": 2.294908380160247,
+     "worst_well_far": 0.11824488404621696,
+     "known_lift": 0.7828482144292546,
+     "unseen_lift": 0.12127765484321132,
+     "known_detected": 0.9872512149192623,
+     "unseen_detected": 1.0,
+     "labeled_windows_frac": 0.32478503097056055
+    },
+    "rot8/rf": {
+     "alarms_per_hour": 2.3258834357185814,
+     "worst_well_far": 0.13747142617730854,
+     "known_lift": 0.6951975709655732,
+     "unseen_lift": 0.13999685519074728,
+     "known_detected": 0.9608353436283918,
+     "unseen_detected": 0.9,
+     "labeled_windows_frac": 0.3170854574863415
+    },
+    "rot8/transformer": {
+     "alarms_per_hour": 2.2983974435275707,
+     "worst_well_far": 0.13841830065359478,
+     "known_lift": 0.7187806599005248,
+     "unseen_lift": 0.24881568383236155,
+     "known_detected": 0.9676228040828064,
+     "unseen_detected": 1.0,
+     "labeled_windows_frac": 0.3221220544719945
+    }
+   }
+  },
+  "full_labels": {
+   "alarms_per_hour": {
+    "mean": 2.152472068090941,
+    "min": 2.1041850210509287,
+    "max": 2.198512334837619
+   },
+   "worst_well_far": {
+    "mean": 0.10045721876518186,
+    "min": 0.0995556966042526,
+    "max": 0.10200863575608625,
+    "max_over_combos": 0.10948905109489052
+   },
+   "known_lift": {
+    "mean": 0.3002759808784224,
+    "min": 0.05060761350716061,
+    "max": 0.4767142602884745
+   },
+   "unseen_lift": {
+    "mean": 0.18592063789543933,
+    "min": -0.013875920085730409,
+    "max": 0.7164542026448599
+   },
+   "known_detected": {
+    "mean": 0.919242365947284,
+    "min": 0.6795454545454546,
+    "max": 0.9789358198014891
+   },
+   "unseen_detected": {
+    "mean": 0.9600000000000001,
+    "min": 0.8266666666666668,
+    "max": 1.0
+   },
+   "labeled_windows_frac": {
+    "mean": 0.21121116727929998,
+    "min": 0.1293286629004492,
+    "max": 0.2802540827537852
+   },
+   "bound_holds": 60,
+   "per_combo": {
+    "run02/rf": {
+     "alarms_per_hour": 2.1162045552004556,
+     "worst_well_far": 0.1010086970405617,
+     "known_lift": 0.3916261261761501,
+     "unseen_lift": -0.013875920085730409,
+     "known_detected": 0.9465810462115881,
+     "unseen_detected": 0.8266666666666668,
+     "labeled_windows_frac": 0.24966179299567487
+    },
+    "run02/transformer": {
+     "alarms_per_hour": 2.1041850210509287,
+     "worst_well_far": 0.10004165158869475,
+     "known_lift": 0.4079461175348995,
+     "unseen_lift": 0.05736702548471837,
+     "known_detected": 0.9611306591602158,
+     "unseen_detected": 1.0,
+     "labeled_windows_frac": 0.2552634371886088
+    },
+    "run03/cnn": {
+     "alarms_per_hour": 2.116703296460574,
+     "worst_well_far": 0.10200863575608625,
+     "known_lift": 0.3924401263265887,
+     "unseen_lift": 0.05945404113448294,
+     "known_detected": 0.9541109547267184,
+     "unseen_detected": 0.9266666666666667,
+     "labeled_windows_frac": 0.25279403574830983
+    },
+    "run03/lgbm": {
+     "alarms_per_hour": 2.1424155085270535,
+     "worst_well_far": 0.1016446625421162,
+     "known_lift": 0.39603523926705075,
+     "unseen_lift": -0.008689671661128972,
+     "known_detected": 0.947329345531316,
+     "unseen_detected": 0.8666666666666668,
+     "labeled_windows_frac": 0.25143050153521196
+    },
+    "rot3/rf": {
+     "alarms_per_hour": 2.18941304617425,
+     "worst_well_far": 0.09991654468698954,
+     "known_lift": 0.2844563608408878,
+     "unseen_lift": 0.5691398920822444,
+     "known_detected": 0.9749933788865934,
+     "unseen_detected": 1.0,
+     "labeled_windows_frac": 0.23976509712689928
+    },
+    "rot3/transformer": {
+     "alarms_per_hour": 2.169857562964015,
+     "worst_well_far": 0.0997138477261114,
+     "known_lift": 0.41630906884693336,
+     "unseen_lift": 0.7164542026448599,
+     "known_detected": 0.9782191853382065,
+     "unseen_detected": 1.0,
+     "labeled_windows_frac": 0.2802540827537852
+    },
+    "rot4/rf": {
+     "alarms_per_hour": 2.1304871015574127,
+     "worst_well_far": 0.1008978102189781,
+     "known_lift": 0.08411819541038976,
+     "unseen_lift": 0.28041284097763075,
+     "known_detected": 0.6795454545454546,
+     "unseen_detected": 1.0,
+     "labeled_windows_frac": 0.15506453821240734
+    },
+    "rot4/transformer": {
+     "alarms_per_hour": 2.1575516255344906,
+     "worst_well_far": 0.1002976053271866,
+     "known_lift": 0.05060761350716061,
+     "unseen_lift": 0.1585532858798157,
+     "known_detected": 0.7882575757575757,
+     "unseen_detected": 1.0,
+     "labeled_windows_frac": 0.1293286629004492
+    },
+    "rot6/rf": {
+     "alarms_per_hour": 2.193613110723109,
+     "worst_well_far": 0.0995556966042526,
+     "known_lift": 0.2214407185791754,
+     "unseen_lift": 0.11962238558752818,
+     "known_detected": 0.9028401119528218,
+     "unseen_detected": 1.0,
+     "labeled_windows_frac": 0.16022043529081736
+    },
+    "rot6/transformer": {
+     "alarms_per_hour": 2.198512334837619,
+     "worst_well_far": 0.09976198032370676,
+     "known_lift": 0.4767142602884745,
+     "unseen_lift": 0.06462158132012884,
+     "known_detected": 0.9789358198014891,
+     "unseen_detected": 1.0,
+     "labeled_windows_frac": 0.23051178144012097
+    },
+    "rot8/rf": {
+     "alarms_per_hour": 2.1654598288827955,
+     "worst_well_far": 0.10032907871165711,
+     "known_lift": 0.1976447535559484,
+     "unseen_lift": 0.054582868578671964,
+     "known_detected": 0.9581295158270382,
+     "unseen_detected": 0.9,
+     "labeled_windows_frac": 0.15098629144330195
+    },
+    "rot8/transformer": {
+     "alarms_per_hour": 2.145261825178583,
+     "worst_well_far": 0.10031041465584134,
+     "known_lift": 0.28397319020740985,
+     "unseen_lift": 0.1734051228020503,
+     "known_detected": 0.9608353436283918,
+     "unseen_detected": 1.0,
+     "labeled_windows_frac": 0.17925335071601253
+    }
+   }
+  },
+  "episode_e0.05": {
+   "alarms_per_hour": {
+    "mean": 2.2731367438023535,
+    "min": 2.2505054386402796,
+    "max": 2.3087559081044398
+   },
+   "worst_well_far": {
+    "mean": 0.12446365628458456,
+    "min": 0.10427525123488332,
+    "max": 0.13733333333333334,
+    "max_over_combos": 0.14629629629629629
+   },
+   "known_lift": {
+    "mean": 0.6075599606616384,
+    "min": 0.3151594220470705,
+    "max": 0.71804281471119
+   },
+   "unseen_lift": {
+    "mean": 0.333093289140719,
+    "min": 0.08448835880520793,
+    "max": 0.8176608199010127
+   },
+   "known_detected": {
+    "mean": 0.9328446566944013,
+    "min": 0.6977272727272728,
+    "max": 0.9871530932483907
+   },
+   "unseen_detected": {
+    "mean": 0.9530555555555557,
+    "min": 0.8266666666666668,
+    "max": 1.0
+   },
+   "labeled_windows_frac": {
+    "mean": 0.31055829082955505,
+    "min": 0.23698801632644648,
+    "max": 0.36691192157031943
+   },
+   "bound_holds": 60,
+   "per_combo": {
+    "run02/rf": {
+     "alarms_per_hour": 2.25990637060423,
+     "worst_well_far": 0.13377777777777777,
+     "known_lift": 0.71804281471119,
+     "unseen_lift": 0.08448835880520793,
+     "known_detected": 0.956934083978419,
+     "unseen_detected": 0.8266666666666668,
+     "labeled_windows_frac": 0.3636661815573051
+    },
+    "run02/transformer": {
+     "alarms_per_hour": 2.2511180331156995,
+     "worst_well_far": 0.13666666666666666,
+     "known_lift": 0.71465263446961,
+     "unseen_lift": 0.15233732936852942,
+     "known_detected": 0.9603823598404879,
+     "unseen_detected": 0.9166666666666667,
+     "labeled_windows_frac": 0.36468245986574527
+    },
+    "run03/cnn": {
+     "alarms_per_hour": 2.2505054386402796,
+     "worst_well_far": 0.13244444444444445,
+     "known_lift": 0.7170817972668407,
+     "unseen_lift": 0.16771194028822403,
+     "known_detected": 0.9650973492845415,
+     "unseen_detected": 0.9666666666666668,
+     "labeled_windows_frac": 0.36691192157031943
+    },
+    "run03/lgbm": {
+     "alarms_per_hour": 2.2857207713642618,
+     "worst_well_far": 0.13733333333333334,
+     "known_lift": 0.702443359092538,
+     "unseen_lift": 0.10474817892453192,
+     "known_detected": 0.9749401829697397,
+     "unseen_detected": 0.8666666666666668,
+     "labeled_windows_frac": 0.36266925724910104
+    },
+    "rot3/rf": {
+     "alarms_per_hour": 2.2806488056144043,
+     "worst_well_far": 0.10427525123488332,
+     "known_lift": 0.5794674881304828,
+     "unseen_lift": 0.7966039218061399,
+     "known_detected": 0.9749933788865934,
+     "unseen_detected": 1.0,
+     "labeled_windows_frac": 0.30509855617332626
+    },
+    "rot3/transformer": {
+     "alarms_per_hour": 2.2568218461540965,
+     "worst_well_far": 0.10443127235564639,
+     "known_lift": 0.6288902254266971,
+     "unseen_lift": 0.8176608199010127,
+     "known_detected": 0.9814449917898195,
+     "unseen_detected": 1.0,
+     "labeled_windows_frac": 0.3106404824121604
+    },
+    "rot4/rf": {
+     "alarms_per_hour": 2.2851573080307546,
+     "worst_well_far": 0.12550720678419486,
+     "known_lift": 0.3151594220470705,
+     "unseen_lift": 0.5723818313050184,
+     "known_detected": 0.6977272727272728,
+     "unseen_detected": 1.0,
+     "labeled_windows_frac": 0.23698801632644648
+    },
+    "rot4/transformer": {
+     "alarms_per_hour": 2.3087559081044398,
+     "worst_well_far": 0.12573722627737227,
+     "known_lift": 0.3159080051777922,
+     "unseen_lift": 0.5974496787654198,
+     "known_detected": 0.7840909090909091,
+     "unseen_detected": 1.0,
+     "labeled_windows_frac": 0.24286134107630758
+    },
+    "rot6/rf": {
+     "alarms_per_hour": 2.2677420991551314,
+     "worst_well_far": 0.11491709862830142,
+     "known_lift": 0.6204374191387807,
+     "unseen_lift": 0.1471411554496724,
+     "known_detected": 0.9823412500822071,
+     "unseen_detected": 1.0,
+     "labeled_windows_frac": 0.2788238167848514
+    },
+    "rot6/transformer": {
+     "alarms_per_hour": 2.257389301565912,
+     "worst_well_far": 0.11562090811852792,
+     "known_lift": 0.6481125890211901,
+     "unseen_lift": 0.12851845250257582,
+     "known_detected": 0.9871530932483907,
+     "unseen_detected": 1.0,
+     "labeled_windows_frac": 0.2855701991290463
+    },
+    "rot8/rf": {
+     "alarms_per_hour": 2.3000741366807667,
+     "worst_well_far": 0.13117512988101224,
+     "known_lift": 0.6526101388889118,
+     "unseen_lift": 0.16298703783378546,
+     "known_detected": 0.964916976281453,
+     "unseen_detected": 0.9,
+     "labeled_windows_frac": 0.3019426404501891
+    },
+    "rot8/transformer": {
+     "alarms_per_hour": 2.2738009065982636,
+     "worst_well_far": 0.13167755991285401,
+     "known_lift": 0.6779136345685568,
+     "unseen_lift": 0.2650907647385104,
+     "known_detected": 0.964114032152982,
+     "unseen_detected": 0.96,
+     "labeled_windows_frac": 0.3068446173598624
+    }
+   }
+  },
+  "episode_e0.10": {
+   "alarms_per_hour": {
+    "mean": 2.240420998011557,
+    "min": 2.2077784896086206,
+    "max": 2.284932881866606
+   },
+   "worst_well_far": {
+    "mean": 0.12026753961916549,
+    "min": 0.10311735649804124,
+    "max": 0.13010759664774263,
+    "max_over_combos": 0.14333333333333334
+   },
+   "known_lift": {
+    "mean": 0.4946951775303224,
+    "min": 0.2125815918004217,
+    "max": 0.5818379017713508
+   },
+   "unseen_lift": {
+    "mean": 0.30724658943099087,
+    "min": 0.08101544394771101,
+    "max": 0.8261764294194048
+   },
+   "known_detected": {
+    "mean": 0.9314545287362582,
+    "min": 0.6977272727272728,
+    "max": 0.9888922236831732
+   },
+   "unseen_detected": {
+    "mean": 0.9530555555555557,
+    "min": 0.8266666666666668,
+    "max": 1.0
+   },
+   "labeled_windows_frac": {
+    "mean": 0.2724828160596106,
+    "min": 0.218837873204783,
+    "max": 0.3054368133196104
+   },
+   "bound_holds": 60,
+   "per_combo": {
+    "run02/rf": {
+     "alarms_per_hour": 2.2229477999710503,
+     "worst_well_far": 0.12525925925925924,
+     "known_lift": 0.5664356830000832,
+     "unseen_lift": 0.08101544394771101,
+     "known_detected": 0.9534858081163499,
+     "unseen_detected": 0.8266666666666668,
+     "labeled_windows_frac": 0.2987880484989026
+    },
+    "run02/transformer": {
+     "alarms_per_hour": 2.2077784896086206,
+     "worst_well_far": 0.1262962962962963,
+     "known_lift": 0.5665970015063484,
+     "unseen_lift": 0.1499918176835004,
+     "known_detected": 0.9603823598404879,
+     "unseen_detected": 0.9166666666666667,
+     "labeled_windows_frac": 0.299671016285267
+    },
+    "run03/cnn": {
+     "alarms_per_hour": 2.215065625724666,
+     "worst_well_far": 0.1228888888888889,
+     "known_lift": 0.5610801585397803,
+     "unseen_lift": 0.16591652523301414,
+     "known_detected": 0.9616490734224724,
+     "unseen_detected": 0.9666666666666668,
+     "labeled_windows_frac": 0.2997640678239119
+    },
+    "run03/lgbm": {
+     "alarms_per_hour": 2.2441782049706154,
+     "worst_well_far": 0.12933333333333333,
+     "known_lift": 0.5529300547123308,
+     "unseen_lift": 0.10510854634051162,
+     "known_detected": 0.9714919071076707,
+     "unseen_detected": 0.8666666666666668,
+     "labeled_windows_frac": 0.29756844456195586
+    },
+    "rot3/rf": {
+     "alarms_per_hour": 2.253156960674567,
+     "worst_well_far": 0.10311735649804124,
+     "known_lift": 0.5382355654273555,
+     "unseen_lift": 0.8057299526598033,
+     "known_detected": 0.9749933788865934,
+     "unseen_detected": 1.0,
+     "labeled_windows_frac": 0.3016391545013095
+    },
+    "rot3/transformer": {
+     "alarms_per_hour": 2.230070247514876,
+     "worst_well_far": 0.10323828989950605,
+     "known_lift": 0.5818379017713508,
+     "unseen_lift": 0.8261764294194048,
+     "known_detected": 0.9766830870279145,
+     "unseen_detected": 1.0,
+     "labeled_windows_frac": 0.3054368133196104
+    },
+    "rot4/rf": {
+     "alarms_per_hour": 2.2519315635049457,
+     "worst_well_far": 0.13010759664774263,
+     "known_lift": 0.2125815918004217,
+     "unseen_lift": 0.4766031866451022,
+     "known_detected": 0.6977272727272728,
+     "unseen_detected": 1.0,
+     "labeled_windows_frac": 0.218837873204783
+    },
+    "rot4/transformer": {
+     "alarms_per_hour": 2.284932881866606,
+     "worst_well_far": 0.12995944849959448,
+     "known_lift": 0.21555427853410708,
+     "unseen_lift": 0.49783167266594514,
+     "known_detected": 0.7840909090909091,
+     "unseen_detected": 1.0,
+     "labeled_windows_frac": 0.22386426482834904
+    },
+    "rot6/rf": {
+     "alarms_per_hour": 2.246710995192242,
+     "worst_well_far": 0.11407068890534458,
+     "known_lift": 0.5217162832869364,
+     "unseen_lift": 0.12619129391408684,
+     "known_detected": 0.9790273164978182,
+     "unseen_detected": 1.0,
+     "labeled_windows_frac": 0.24924654421063025
+    },
+    "rot6/transformer": {
+     "alarms_per_hour": 2.240720428822393,
+     "worst_well_far": 0.11416070148218674,
+     "known_lift": 0.5639305612201103,
+     "unseen_lift": 0.11007029731809426,
+     "known_detected": 0.9888922236831732,
+     "unseen_detected": 1.0,
+     "labeled_windows_frac": 0.26029300598791455
+    },
+    "rot8/rf": {
+     "alarms_per_hour": 2.255485912421372,
+     "worst_well_far": 0.12236031506619742,
+     "known_lift": 0.5151287228742875,
+     "unseen_lift": 0.13658475590518773,
+     "known_detected": 0.964916976281453,
+     "unseen_detected": 0.9,
+     "labeled_windows_frac": 0.2549798211643786
+    },
+    "rot8/transformer": {
+     "alarms_per_hour": 2.23207286586673,
+     "worst_well_far": 0.12241830065359476,
+     "known_lift": 0.5403143276907572,
+     "unseen_lift": 0.20573915143952867,
+     "known_detected": 0.964114032152982,
+     "unseen_detected": 0.96,
+     "labeled_windows_frac": 0.25970473832831426
+    }
+   }
+  }
+ },
+ "tests": {
+  "paper_window.known_lift": {
+   "n": 60,
+   "wins": 60,
+   "losses": 0,
+   "median_diff": 0.36605823721078284,
+   "sign_p": 1.734723475976807e-18,
+   "wilcoxon_p": 1.629555794311934e-11
+  },
+  "paper_window.unseen_lift": {
+   "n": 60,
+   "wins": 50,
+   "losses": 10,
+   "median_diff": 0.16196402942450844,
+   "sign_p": 1.6163814566157175e-07,
+   "wilcoxon_p": 9.064601627858128e-08
+  },
+  "paper_window.worst_well_far": {
+   "n": 60,
+   "wins": 0,
+   "losses": 60,
+   "median_diff": -0.6599999999999999,
+   "sign_p": 1.734723475976807e-18,
+   "wilcoxon_p": 1.6287887807647548e-11
+  },
+  "static.known_lift": {
+   "n": 60,
+   "wins": 60,
+   "losses": 0,
+   "median_diff": 0.33073125726945257,
+   "sign_p": 1.734723475976807e-18,
+   "wilcoxon_p": 1.629555794311934e-11
+  },
+  "static.unseen_lift": {
+   "n": 60,
+   "wins": 49,
+   "losses": 11,
+   "median_diff": 0.14256789180173596,
+   "sign_p": 7.561280982396751e-07,
+   "wilcoxon_p": 1.0201364995925654e-08
+  },
+  "static.worst_well_far": {
+   "n": 60,
+   "wins": 11,
+   "losses": 49,
+   "median_diff": -0.5077777777777778,
+   "sign_p": 7.561280982396751e-07,
+   "wilcoxon_p": 1.142384065216413e-09
+  },
+  "paper_aci.known_lift": {
+   "n": 60,
+   "wins": 55,
+   "losses": 5,
+   "median_diff": 0.1744014620664754,
+   "sign_p": 1.0382663478969434e-11,
+   "wilcoxon_p": 1.368863635664611e-10
+  },
+  "paper_aci.unseen_lift": {
+   "n": 60,
+   "wins": 48,
+   "losses": 12,
+   "median_diff": 0.17585955928932417,
+   "sign_p": 3.183628737933597e-06,
+   "wilcoxon_p": 1.4756545299952436e-06
+  },
+  "paper_aci.worst_well_far": {
+   "n": 60,
+   "wins": 1,
+   "losses": 59,
+   "median_diff": -0.7781481014490723,
+   "sign_p": 1.0581813203458523e-16,
+   "wilcoxon_p": 1.7128077506858344e-11
+  }
+ }
+}

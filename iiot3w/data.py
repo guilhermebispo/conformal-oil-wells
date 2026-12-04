@@ -212,3 +212,39 @@ def load_provenance(out_dir: Path):
     if "inst" not in d:
         raise KeyError("windows.npz has no provenance; re-run the audit stage")
     return d["inst"], d["t_end"], json.loads((Path(out_dir) / "instances.json").read_text())
+
+
+def window_time(inst, t_end, instances):
+    """Absolute time (s since the epoch) of the end of every window.  The audit
+    already stores t_end as the epoch time of the window's last sample, so this
+    is t_end itself; inst and instances are kept for the call signature."""
+    return np.asarray(t_end, dtype=float)
+
+
+def well_baseline_scale(X, well, t_abs, m, eps=1e-9):
+    """Per-well, per-channel reference scale from the first m windows of each
+    well in time order (label-free: assumed normal operation at
+    commissioning).  The scale is the standard deviation of the
+    first-sample-referenced values of those windows.  A channel that is
+    frozen over those windows (std <= eps; frequent in 3W, where some sensors
+    are constant for long periods) takes the median scale of that channel
+    across wells.  Returns (X / scale_of_its_well, record)."""
+    Z = X - X[:, :1, :]
+    wells = np.unique(well)
+    raw = {}
+    for g in wells:
+        idx = np.where(well == g)[0]
+        first = idx[np.argsort(t_abs[idx], kind="stable")[:m]]
+        raw[int(g)] = Z[first].reshape(-1, X.shape[2]).std(axis=0)
+    S = np.array(list(raw.values()))
+    med = np.nanmedian(np.where(S > eps, S, np.nan), axis=0)
+    med = np.nan_to_num(med, nan=1.0)
+    scale = {g: np.where(s > eps, s, med) for g, s in raw.items()}
+    out = np.empty_like(X, dtype=np.float32)
+    for g in wells:
+        mk = well == g
+        out[mk] = (X[mk] / scale[int(g)]).astype(np.float32)
+    record = {"m": int(m), "fallback_median": med.tolist(),
+              "n_fallback": {g: int((raw[g] <= eps).sum()) for g in raw},
+              "scale": {g: scale[g].tolist() for g in scale}}
+    return out, record

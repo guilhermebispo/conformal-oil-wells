@@ -1,0 +1,8 @@
+  cnn paper_window  alarms/h=6.96 worst=0.80 lift known=0.51 unseen=0.02
+  cnn primary       alarms/h=2.26 worst=0.13 lift known=0.80 unseen=0.17
+  lgbm paper_window  alarms/h=12.51 worst=0.93 lift known=0.39 unseen=-0.05
+  lgbm primary       alarms/h=2.30 worst=0.14 lift known=0.78 unseen=0.11
+  rf paper_window  alarms/h=8.98 worst=0.84 lift known=0.35 unseen=-0.08
+  rf primary       alarms/h=2.27 worst=0.13 lift known=0.79 unseen=0.09
+  tr paper_window  alarms/h=8.36 worst=0.83 lift known=0.51 unseen=-0.01
+  tr primary       alarms/h=2.26 worst=0.14 lift known=0.79 unseen=0.15

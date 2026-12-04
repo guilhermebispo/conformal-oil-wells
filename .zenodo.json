@@ -1,0 +1,30 @@
+{
+  "title": "Code and Evidence Archive: Closed-Loop Conformal Control of False Alarms Across Assets",
+  "description": "Replication package and experimental outputs for the paper 'Closed-Loop Conformal Control of False Alarms Across Assets with Delayed Operator Feedback'. Version 1.1.0 adds alarm-triggered adaptive conformal supervision (AT-ACS: supervision stage, tests, registration of the evaluation, results and post hoc analyses) to the asset-level conformal monitoring pipeline of version 1.0.0, evaluated on the 3W Dataset 2.0.0 under well-disjoint partitions.",
+  "creators": [
+    {
+      "name": "Serrano, André Luiz Marques",
+      "affiliation": "University of Brasília (UnB)",
+      "orcid": "0000-0001-5182-0496"
+    },
+    {
+      "name": "Bispo, Guilherme Dantas",
+      "affiliation": "University of Brasília (UnB)",
+      "orcid": "0000-0002-4938-2076"
+    }
+  ],
+  "access_right": "open",
+  "license": "MIT",
+  "keywords": [
+    "conformal prediction",
+    "adaptive conformal inference",
+    "fault detection",
+    "alarm management",
+    "anti-windup",
+    "delayed feedback",
+    "3W dataset",
+    "oil wells"
+  ],
+  "upload_type": "software",
+  "version": "1.1.0"
+}

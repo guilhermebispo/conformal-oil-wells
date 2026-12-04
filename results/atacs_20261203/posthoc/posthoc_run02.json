@@ -1,0 +1,3588 @@
+[
+ {
+  "seed": 0,
+  "arm": "rf",
+  "primary": {
+   "far_normal": 0.10683760683760683,
+   "alarms_per_hour": 2.4038461538461537,
+   "worst_well_far": 0.13333333333333333,
+   "known_lift": 0.7171382299704677,
+   "unseen_lift": 0.11449414270500533,
+   "known_detected": 1.0,
+   "unseen_detected": 1.0,
+   "known_chance": 0.9865068847618901,
+   "unseen_chance": 0.9516481323238078,
+   "delay_median_min": 0.0,
+   "labeled_windows_frac": 0.3468426883308715,
+   "episodes_per_hour": 1.9172359675036927,
+   "unseen_events": [
+    [
+     1,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     30,
+     true
+    ]
+   ],
+   "frozen_normal_frac": 0.0,
+   "identity_holds": true,
+   "bound_holds": true,
+   "bound_holds_prereg": true,
+   "lam_in_range": true
+  },
+  "label_free": {
+   "far_normal": 0.0972934472934473,
+   "alarms_per_hour": 2.1891025641025643,
+   "worst_well_far": 0.10833333333333334,
+   "known_lift": 0.00113867119929002,
+   "unseen_lift": -0.003841712908469258,
+   "known_detected": 1.0,
+   "unseen_detected": 1.0,
+   "known_chance": 0.9799304473221014,
+   "unseen_chance": 0.9275619939438148,
+   "delay_median_min": 10.666666666666666,
+   "labeled_windows_frac": 0.09850443131462334,
+   "episodes_per_hour": 2.062638478581979,
+   "unseen_events": [
+    [
+     1,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     30,
+     true
+    ]
+   ],
+   "frozen_normal_frac": 0.0,
+   "identity_holds": true,
+   "bound_holds": true,
+   "bound_holds_prereg": true,
+   "lam_in_range": true
+  },
+  "noisy_e0.05": {
+   "far_normal": 0.10783475783475784,
+   "alarms_per_hour": 2.426282051282051,
+   "worst_well_far": 0.14,
+   "known_lift": 0.5194428149061804,
+   "unseen_lift": 0.10614259290398517,
+   "known_detected": 1.0,
+   "unseen_detected": 1.0,
+   "known_chance": 0.9859324709814252,
+   "unseen_chance": 0.955108020692211,
+   "delay_median_min": 0.0,
+   "labeled_windows_frac": 0.2819423929098966,
+   "episodes_per_hour": 2.8581979320531756,
+   "unseen_events": [
+    [
+     1,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     30,
+     true
+    ]
+   ],
+   "frozen_normal_frac": 0.005698005698005698,
+   "identity_holds": true,
+   "bound_holds": true,
+   "bound_holds_prereg": true,
+   "lam_in_range": true
+  },
+  "noisy_e0.10": {
+   "far_normal": 0.10982905982905983,
+   "alarms_per_hour": 2.4711538461538463,
+   "worst_well_far": 0.12666666666666668,
+   "known_lift": 0.3795262026967326,
+   "unseen_lift": 0.0561364273303066,
+   "known_detected": 1.0,
+   "unseen_detected": 1.0,
+   "known_chance": 0.9860473127140597,
+   "unseen_chance": 0.9496985214235524,
+   "delay_median_min": 2.6666666666666665,
+   "labeled_windows_frac": 0.2363367799113737,
+   "episodes_per_hour": 3.1780834564254064,
+   "unseen_events": [
+    [
+     1,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     30,
+     true
+    ]
+   ],
+   "frozen_normal_frac": 0.009116809116809116,
+   "identity_holds": true,
+   "bound_holds": true,
+   "bound_holds_prereg": true,
+   "lam_in_range": true
+  },
+  "noisy_e0.20": {
+   "far_normal": 0.11866096866096866,
+   "alarms_per_hour": 2.6698717948717947,
+   "worst_well_far": 0.14,
+   "known_lift": 0.22392070248976734,
+   "unseen_lift": 0.07631410795359003,
+   "known_detected": 1.0,
+   "unseen_detected": 1.0,
+   "known_chance": 0.988227887000391,
+   "unseen_chance": 0.9574844348718128,
+   "delay_median_min": 2.6666666666666665,
+   "labeled_windows_frac": 0.19553175775480058,
+   "episodes_per_hour": 3.1406942392909896,
+   "unseen_events": [
+    [
+     1,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     30,
+     true
+    ]
+   ],
+   "frozen_normal_frac": 0.021225071225071224,
+   "identity_holds": true,
+   "bound_holds": true,
+   "bound_holds_prereg": true,
+   "lam_in_range": true
+  },
+  "delay_rand": {
+   "far_normal": 0.10811965811965812,
+   "alarms_per_hour": 2.432692307692308,
+   "worst_well_far": 0.1425925925925926,
+   "known_lift": 0.6769190807510025,
+   "unseen_lift": 0.06721764475085479,
+   "known_detected": 1.0,
+   "unseen_detected": 1.0,
+   "known_chance": 0.9870710797101339,
+   "unseen_chance": 0.9533281818569695,
+   "delay_median_min": 0.0,
+   "labeled_windows_frac": 0.3350258493353028,
+   "episodes_per_hour": 2.014863367799114,
+   "unseen_events": [
+    [
+     1,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     30,
+     true
+    ]
+   ],
+   "frozen_normal_frac": 0.0,
+   "identity_holds": true,
+   "bound_holds": true,
+   "bound_holds_prereg": true,
+   "lam_in_range": true
+  },
+  "full_labels": {
+   "far_normal": 0.09700854700854701,
+   "alarms_per_hour": 2.182692307692308,
+   "worst_well_far": 0.1,
+   "known_lift": 0.044612746498999704,
+   "unseen_lift": -0.015335463258785945,
+   "known_detected": 1.0,
+   "unseen_detected": 1.0,
+   "known_chance": 0.9800659134936685,
+   "unseen_chance": 0.9219739091023308,
+   "delay_median_min": 8.0,
+   "labeled_windows_frac": 0.11189069423929099,
+   "episodes_per_hour": 2.230889955686854,
+   "unseen_events": [
+    [
+     1,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     30,
+     true
+    ]
+   ],
+   "frozen_normal_frac": 0.0,
+   "identity_holds": true,
+   "bound_holds": true,
+   "bound_holds_prereg": true,
+   "lam_in_range": true
+  },
+  "episode_e0.05": {
+   "far_normal": 0.10569800569800569,
+   "alarms_per_hour": 2.378205128205128,
+   "worst_well_far": 0.13333333333333333,
+   "known_lift": 0.64409784026291,
+   "unseen_lift": 0.11460007847093771,
+   "known_detected": 1.0,
+   "unseen_detected": 1.0,
+   "known_chance": 0.9861431514820285,
+   "unseen_chance": 0.9513485138398683,
+   "delay_median_min": 0.0,
+   "labeled_windows_frac": 0.32200886262924666,
+   "episodes_per_hour": 2.077178729689808,
+   "unseen_events": [
+    [
+     1,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     30,
+     true
+    ]
+   ],
+   "frozen_normal_frac": 0.0,
+   "identity_holds": true,
+   "bound_holds": true,
+   "bound_holds_prereg": true,
+   "lam_in_range": true
+  },
+  "episode_e0.10": {
+   "far_normal": 0.10242165242165242,
+   "alarms_per_hour": 2.3044871794871797,
+   "worst_well_far": 0.12333333333333334,
+   "known_lift": 0.44440182575138426,
+   "unseen_lift": 0.09038618911495994,
+   "known_detected": 1.0,
+   "unseen_detected": 1.0,
+   "known_chance": 0.9847941543994417,
+   "unseen_chance": 0.9456115257056591,
+   "delay_median_min": 0.0,
+   "labeled_windows_frac": 0.25249261447562776,
+   "episodes_per_hour": 2.3430576070901035,
+   "unseen_events": [
+    [
+     1,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     30,
+     true
+    ]
+   ],
+   "frozen_normal_frac": 0.0,
+   "identity_holds": true,
+   "bound_holds": true,
+   "bound_holds_prereg": true,
+   "lam_in_range": true
+  }
+ },
+ {
+  "seed": 0,
+  "arm": "transformer",
+  "primary": {
+   "far_normal": 0.10555555555555556,
+   "alarms_per_hour": 2.375,
+   "worst_well_far": 0.13703703703703704,
+   "known_lift": 0.733690271851551,
+   "unseen_lift": 0.12922033518300544,
+   "known_detected": 1.0,
+   "unseen_detected": 1.0,
+   "known_chance": 0.986400849380995,
+   "unseen_chance": 0.9479584486084125,
+   "delay_median_min": 0.0,
+   "labeled_windows_frac": 0.3520125553914328,
+   "episodes_per_hour": 2.0522525849335302,
+   "unseen_events": [
+    [
+     1,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     30,
+     true
+    ]
+   ],
+   "frozen_normal_frac": 0.0,
+   "identity_holds": true,
+   "bound_holds": true,
+   "bound_holds_prereg": true,
+   "lam_in_range": true
+  },
+  "label_free": {
+   "far_normal": 0.09743589743589744,
+   "alarms_per_hour": 2.1923076923076925,
+   "worst_well_far": 0.10833333333333334,
+   "known_lift": 0.0009702020126051024,
+   "unseen_lift": -0.007759094221175944,
+   "known_detected": 1.0,
+   "unseen_detected": 1.0,
+   "known_chance": 0.9800210865107111,
+   "unseen_chance": 0.9249670970096634,
+   "delay_median_min": 13.333333333333334,
+   "labeled_windows_frac": 0.09841211225997046,
+   "episodes_per_hour": 2.1353397341211227,
+   "unseen_events": [
+    [
+     1,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     30,
+     true
+    ]
+   ],
+   "frozen_normal_frac": 0.0,
+   "identity_holds": true,
+   "bound_holds": true,
+   "bound_holds_prereg": true,
+   "lam_in_range": true
+  },
+  "noisy_e0.05": {
+   "far_normal": 0.10740740740740741,
+   "alarms_per_hour": 2.4166666666666665,
+   "worst_well_far": 0.13,
+   "known_lift": 0.5177912987670663,
+   "unseen_lift": 0.09443585000840761,
+   "known_detected": 1.0,
+   "unseen_detected": 1.0,
+   "known_chance": 0.9853652059197281,
+   "unseen_chance": 0.9505590225726154,
+   "delay_median_min": 0.0,
+   "labeled_windows_frac": 0.27972673559822747,
+   "episodes_per_hour": 3.107459379615953,
+   "unseen_events": [
+    [
+     1,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     30,
+     true
+    ]
+   ],
+   "frozen_normal_frac": 0.005982905982905983,
+   "identity_holds": true,
+   "bound_holds": true,
+   "bound_holds_prereg": true,
+   "lam_in_range": true
+  },
+  "noisy_e0.10": {
+   "far_normal": 0.10997150997150996,
+   "alarms_per_hour": 2.474358974358974,
+   "worst_well_far": 0.11851851851851852,
+   "known_lift": 0.37485118276622614,
+   "unseen_lift": 0.10590886161089626,
+   "known_detected": 1.0,
+   "unseen_detected": 1.0,
+   "known_chance": 0.9862652541873194,
+   "unseen_chance": 0.9401424377162796,
+   "delay_median_min": 0.0,
+   "labeled_windows_frac": 0.23605982274741508,
+   "episodes_per_hour": 3.298559822747415,
+   "unseen_events": [
+    [
+     1,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     30,
+     true
+    ]
+   ],
+   "frozen_normal_frac": 0.009544159544159544,
+   "identity_holds": true,
+   "bound_holds": true,
+   "bound_holds_prereg": true,
+   "lam_in_range": true
+  },
+  "noisy_e0.20": {
+   "far_normal": 0.11923076923076924,
+   "alarms_per_hour": 2.682692307692308,
+   "worst_well_far": 0.13666666666666666,
+   "known_lift": 0.21614106397427948,
+   "unseen_lift": 0.06968107168880668,
+   "known_detected": 1.0,
+   "unseen_detected": 1.0,
+   "known_chance": 0.9881115918444466,
+   "unseen_chance": 0.9562296204349138,
+   "delay_median_min": 2.6666666666666665,
+   "labeled_windows_frac": 0.19294682422451995,
+   "episodes_per_hour": 3.3878785081240768,
+   "unseen_events": [
+    [
+     1,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     30,
+     true
+    ]
+   ],
+   "frozen_normal_frac": 0.02150997150997151,
+   "identity_holds": true,
+   "bound_holds": true,
+   "bound_holds_prereg": true,
+   "lam_in_range": true
+  },
+  "delay_rand": {
+   "far_normal": 0.10726495726495726,
+   "alarms_per_hour": 2.4134615384615383,
+   "worst_well_far": 0.14814814814814814,
+   "known_lift": 0.6940547201734609,
+   "unseen_lift": 0.08510845804607364,
+   "known_detected": 1.0,
+   "unseen_detected": 1.0,
+   "known_chance": 0.9870262862158001,
+   "unseen_chance": 0.949860329183949,
+   "delay_median_min": 0.0,
+   "labeled_windows_frac": 0.3411189069423929,
+   "episodes_per_hour": 2.0543297636632203,
+   "unseen_events": [
+    [
+     1,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     30,
+     true
+    ]
+   ],
+   "frozen_normal_frac": 0.0,
+   "identity_holds": true,
+   "bound_holds": true,
+   "bound_holds_prereg": true,
+   "lam_in_range": true
+  },
+  "full_labels": {
+   "far_normal": 0.09686609686609686,
+   "alarms_per_hour": 2.1794871794871793,
+   "worst_well_far": 0.10185185185185185,
+   "known_lift": 0.10595355286695671,
+   "unseen_lift": 0.002449414270500538,
+   "known_detected": 1.0,
+   "unseen_detected": 1.0,
+   "known_chance": 0.9805831185614636,
+   "unseen_chance": 0.9156949126531887,
+   "delay_median_min": 8.0,
+   "labeled_windows_frac": 0.13229320531757754,
+   "episodes_per_hour": 2.6255539143279174,
+   "unseen_events": [
+    [
+     1,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     30,
+     true
+    ]
+   ],
+   "frozen_normal_frac": 0.0,
+   "identity_holds": true,
+   "bound_holds": true,
+   "bound_holds_prereg": true,
+   "lam_in_range": true
+  },
+  "episode_e0.05": {
+   "far_normal": 0.10484330484330484,
+   "alarms_per_hour": 2.358974358974359,
+   "worst_well_far": 0.13148148148148148,
+   "known_lift": 0.655866616304185,
+   "unseen_lift": 0.12925060254470042,
+   "known_detected": 1.0,
+   "unseen_detected": 1.0,
+   "known_chance": 0.9859981428506681,
+   "unseen_chance": 0.9478699625143765,
+   "delay_median_min": 0.0,
+   "labeled_windows_frac": 0.32542466765140327,
+   "episodes_per_hour": 2.2516617429837518,
+   "unseen_events": [
+    [
+     1,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     30,
+     true
+    ]
+   ],
+   "frozen_normal_frac": 0.0,
+   "identity_holds": true,
+   "bound_holds": true,
+   "bound_holds_prereg": true,
+   "lam_in_range": true
+  },
+  "episode_e0.10": {
+   "far_normal": 0.10156695156695157,
+   "alarms_per_hour": 2.2852564102564106,
+   "worst_well_far": 0.11666666666666667,
+   "known_lift": 0.4590075861273647,
+   "unseen_lift": 0.11067372905106217,
+   "known_detected": 1.0,
+   "unseen_detected": 1.0,
+   "known_chance": 0.9841327603668291,
+   "unseen_chance": 0.9398720755322759,
+   "delay_median_min": 0.0,
+   "labeled_windows_frac": 0.2560930576070901,
+   "episodes_per_hour": 2.5694700886262924,
+   "unseen_events": [
+    [
+     1,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     30,
+     true
+    ]
+   ],
+   "frozen_normal_frac": 0.0,
+   "identity_holds": true,
+   "bound_holds": true,
+   "bound_holds_prereg": true,
+   "lam_in_range": true
+  }
+ },
+ {
+  "seed": 1,
+  "arm": "rf",
+  "primary": {
+   "far_normal": 0.09298780487804878,
+   "alarms_per_hour": 2.0922256097560976,
+   "worst_well_far": 0.13333333333333333,
+   "known_lift": 0.946137549406298,
+   "unseen_lift": 0.05815602836879433,
+   "known_detected": 0.9482758620689655,
+   "unseen_detected": 1.0,
+   "known_chance": 0.3899081622380066,
+   "unseen_chance": 0.9398125737324673,
+   "delay_median_min": 0.0,
+   "labeled_windows_frac": 0.5732217573221757,
+   "episodes_per_hour": 1.0184480791175352,
+   "unseen_events": [
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ]
+   ],
+   "frozen_normal_frac": 0.0,
+   "identity_holds": true,
+   "bound_holds": true,
+   "bound_holds_prereg": true,
+   "lam_in_range": true
+  },
+  "label_free": {
+   "far_normal": 0.0871951219512195,
+   "alarms_per_hour": 1.9618902439024388,
+   "worst_well_far": 0.09726027397260274,
+   "known_lift": 0.09086588688298931,
+   "unseen_lift": 0.011205673758865248,
+   "known_detected": 0.9310344827586207,
+   "unseen_detected": 1.0,
+   "known_chance": 0.5824689006837258,
+   "unseen_chance": 0.8933870361715768,
+   "delay_median_min": 12.0,
+   "labeled_windows_frac": 0.09686826423228097,
+   "episodes_per_hour": 1.899961962723469,
+   "unseen_events": [
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ]
+   ],
+   "frozen_normal_frac": 0.0,
+   "identity_holds": true,
+   "bound_holds": true,
+   "bound_holds_prereg": true,
+   "lam_in_range": true
+  },
+  "noisy_e0.05": {
+   "far_normal": 0.09664634146341464,
+   "alarms_per_hour": 2.1745426829268295,
+   "worst_well_far": 0.14,
+   "known_lift": 0.6763629614928499,
+   "unseen_lift": 0.0727659574468085,
+   "known_detected": 0.9655172413793104,
+   "unseen_detected": 1.0,
+   "known_chance": 0.3909685487472614,
+   "unseen_chance": 0.9443876070762152,
+   "delay_median_min": 0.0,
+   "labeled_windows_frac": 0.42589070622543423,
+   "episodes_per_hour": 2.7871814378090525,
+   "unseen_events": [
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ]
+   ],
+   "frozen_normal_frac": 0.005182926829268293,
+   "identity_holds": true,
+   "bound_holds": true,
+   "bound_holds_prereg": true,
+   "lam_in_range": true
+  },
+  "noisy_e0.10": {
+   "far_normal": 0.1003048780487805,
+   "alarms_per_hour": 2.256859756097561,
+   "worst_well_far": 0.14666666666666667,
+   "known_lift": 0.5365630413497845,
+   "unseen_lift": 0.02780141843971631,
+   "known_detected": 0.9655172413793104,
+   "unseen_detected": 1.0,
+   "known_chance": 0.39164140714541285,
+   "unseen_chance": 0.9486215335517677,
+   "delay_median_min": 2.6666666666666665,
+   "labeled_windows_frac": 0.3488018257892735,
+   "episodes_per_hour": 3.3634461772537083,
+   "unseen_events": [
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ]
+   ],
+   "frozen_normal_frac": 0.009451219512195122,
+   "identity_holds": true,
+   "bound_holds": true,
+   "bound_holds_prereg": true,
+   "lam_in_range": true
+  },
+  "noisy_e0.20": {
+   "far_normal": 0.11036585365853659,
+   "alarms_per_hour": 2.4832317073170733,
+   "worst_well_far": 0.15333333333333332,
+   "known_lift": 0.3525750826613434,
+   "unseen_lift": 0.029645390070921984,
+   "known_detected": 0.9827586206896551,
+   "unseen_detected": 1.0,
+   "known_chance": 0.39369413736194886,
+   "unseen_chance": 0.9525453252863372,
+   "delay_median_min": 2.6666666666666665,
+   "labeled_windows_frac": 0.2512996069481425,
+   "episodes_per_hour": 3.3605933815138833,
+   "unseen_events": [
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ]
+   ],
+   "frozen_normal_frac": 0.02378048780487805,
+   "identity_holds": true,
+   "bound_holds": true,
+   "bound_holds_prereg": true,
+   "lam_in_range": true
+  },
+  "delay_rand": {
+   "far_normal": 0.09298780487804878,
+   "alarms_per_hour": 2.0922256097560976,
+   "worst_well_far": 0.13333333333333333,
+   "known_lift": 0.9415629839900124,
+   "unseen_lift": 0.04113475177304965,
+   "known_detected": 0.9482758620689655,
+   "unseen_detected": 1.0,
+   "known_chance": 0.3899081622380066,
+   "unseen_chance": 0.9398125737324673,
+   "delay_median_min": 0.0,
+   "labeled_windows_frac": 0.5701787751996957,
+   "episodes_per_hour": 1.0327120578166602,
+   "unseen_events": [
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ]
+   ],
+   "frozen_normal_frac": 0.0,
+   "identity_holds": true,
+   "bound_holds": true,
+   "bound_holds_prereg": true,
+   "lam_in_range": true
+  },
+  "full_labels": {
+   "far_normal": 0.08567073170731708,
+   "alarms_per_hour": 1.9275914634146343,
+   "worst_well_far": 0.1003627569528416,
+   "known_lift": 0.9155685524647432,
+   "unseen_lift": 0.00602836879432625,
+   "known_detected": 0.9310344827586207,
+   "unseen_detected": 1.0,
+   "known_chance": 0.38624333056964716,
+   "unseen_chance": 0.8885267909471795,
+   "delay_median_min": 0.0,
+   "labeled_windows_frac": 0.5498922277164955,
+   "episodes_per_hour": 1.0926207683529858,
+   "unseen_events": [
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ]
+   ],
+   "frozen_normal_frac": 0.0,
+   "identity_holds": true,
+   "bound_holds": true,
+   "bound_holds_prereg": true,
+   "lam_in_range": true
+  },
+  "episode_e0.05": {
+   "far_normal": 0.09298780487804878,
+   "alarms_per_hour": 2.0922256097560976,
+   "worst_well_far": 0.13333333333333333,
+   "known_lift": 0.8921576774941293,
+   "unseen_lift": 0.05815602836879433,
+   "known_detected": 0.9482758620689655,
+   "unseen_detected": 1.0,
+   "known_chance": 0.3899081622380066,
+   "unseen_chance": 0.9398125737324673,
+   "delay_median_min": 0.0,
+   "labeled_windows_frac": 0.5432990997844555,
+   "episodes_per_hour": 1.292316470140738,
+   "unseen_events": [
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ]
+   ],
+   "frozen_normal_frac": 0.0,
+   "identity_holds": true,
+   "bound_holds": true,
+   "bound_holds_prereg": true,
+   "lam_in_range": true
+  },
+  "episode_e0.10": {
+   "far_normal": 0.09298780487804878,
+   "alarms_per_hour": 2.0922256097560976,
+   "worst_well_far": 0.13333333333333333,
+   "known_lift": 0.6588548412635712,
+   "unseen_lift": 0.05815602836879433,
+   "known_detected": 0.9310344827586207,
+   "unseen_detected": 1.0,
+   "known_chance": 0.3899081622380066,
+   "unseen_chance": 0.9398125737324673,
+   "delay_median_min": 0.0,
+   "labeled_windows_frac": 0.41397235957905415,
+   "episodes_per_hour": 1.902814758463294,
+   "unseen_events": [
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ]
+   ],
+   "frozen_normal_frac": 0.0,
+   "identity_holds": true,
+   "bound_holds": true,
+   "bound_holds_prereg": true,
+   "lam_in_range": true
+  }
+ },
+ {
+  "seed": 1,
+  "arm": "transformer",
+  "primary": {
+   "far_normal": 0.09451219512195122,
+   "alarms_per_hour": 2.1265243902439024,
+   "worst_well_far": 0.13333333333333333,
+   "known_lift": 0.9289104943438168,
+   "unseen_lift": 0.049645390070921974,
+   "known_detected": 0.9655172413793104,
+   "unseen_detected": 0.75,
+   "known_chance": 0.8335719771900583,
+   "unseen_chance": 0.9398125737324673,
+   "delay_median_min": 0.0,
+   "labeled_windows_frac": 0.5761379485228858,
+   "episodes_per_hour": 0.9613921643210346,
+   "unseen_events": [
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     false
+    ],
+    [
+     19,
+     true
+    ]
+   ],
+   "frozen_normal_frac": 0.0,
+   "identity_holds": true,
+   "bound_holds": true,
+   "bound_holds_prereg": true,
+   "lam_in_range": true
+  },
+  "label_free": {
+   "far_normal": 0.09024390243902439,
+   "alarms_per_hour": 2.0304878048780486,
+   "worst_well_far": 0.1038961038961039,
+   "known_lift": 0.06876028554214518,
+   "unseen_lift": -0.02765957446808512,
+   "known_detected": 0.9655172413793104,
+   "unseen_detected": 0.75,
+   "known_chance": 0.8682820208256967,
+   "unseen_chance": 0.9101099129104812,
+   "delay_median_min": 17.333333333333336,
+   "labeled_windows_frac": 0.09724863699759097,
+   "episodes_per_hour": 1.8514644351464433,
+   "unseen_events": [
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     false
+    ],
+    [
+     19,
+     true
+    ]
+   ],
+   "frozen_normal_frac": 0.0,
+   "identity_holds": true,
+   "bound_holds": true,
+   "bound_holds_prereg": true,
+   "lam_in_range": true
+  },
+  "noisy_e0.05": {
+   "far_normal": 0.09786585365853659,
+   "alarms_per_hour": 2.2019817073170733,
+   "worst_well_far": 0.13666666666666666,
+   "known_lift": 0.6746894288457396,
+   "unseen_lift": 0.04631205673758865,
+   "known_detected": 0.9655172413793104,
+   "unseen_detected": 0.75,
+   "known_chance": 0.8345937216913512,
+   "unseen_chance": 0.9421448982266672,
+   "delay_median_min": 0.0,
+   "labeled_windows_frac": 0.4366679345758844,
+   "episodes_per_hour": 2.7558006846709775,
+   "unseen_events": [
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     false
+    ],
+    [
+     19,
+     true
+    ]
+   ],
+   "frozen_normal_frac": 0.004573170731707317,
+   "identity_holds": true,
+   "bound_holds": true,
+   "bound_holds_prereg": true,
+   "lam_in_range": true
+  },
+  "noisy_e0.10": {
+   "far_normal": 0.1003048780487805,
+   "alarms_per_hour": 2.256859756097561,
+   "worst_well_far": 0.13666666666666666,
+   "known_lift": 0.5147093892893754,
+   "unseen_lift": 0.07184397163120568,
+   "known_detected": 0.9827586206896551,
+   "unseen_detected": 1.0,
+   "known_chance": 0.8354164121005628,
+   "unseen_chance": 0.9421448982266672,
+   "delay_median_min": 0.0,
+   "labeled_windows_frac": 0.3498161531634335,
+   "episodes_per_hour": 3.51179155572461,
+   "unseen_events": [
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ]
+   ],
+   "frozen_normal_frac": 0.008841463414634146,
+   "identity_holds": true,
+   "bound_holds": true,
+   "bound_holds_prereg": true,
+   "lam_in_range": true
+  },
+  "noisy_e0.20": {
+   "far_normal": 0.10945121951219512,
+   "alarms_per_hour": 2.4626524390243905,
+   "worst_well_far": 0.12333333333333334,
+   "known_lift": 0.3317602969700128,
+   "unseen_lift": 0.06390070921985815,
+   "known_detected": 0.9827586206896551,
+   "unseen_detected": 1.0,
+   "known_chance": 0.8378825422254994,
+   "unseen_chance": 0.932225875623275,
+   "delay_median_min": 2.6666666666666665,
+   "labeled_windows_frac": 0.2516799797134525,
+   "episodes_per_hour": 3.437618866489159,
+   "unseen_events": [
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ]
+   ],
+   "frozen_normal_frac": 0.02195121951219512,
+   "identity_holds": true,
+   "bound_holds": true,
+   "bound_holds_prereg": true,
+   "lam_in_range": true
+  },
+  "delay_rand": {
+   "far_normal": 0.09329268292682927,
+   "alarms_per_hour": 2.0990853658536586,
+   "worst_well_far": 0.13,
+   "known_lift": 0.9322733047073801,
+   "unseen_lift": 0.07851063829787233,
+   "known_detected": 0.9827586206896551,
+   "unseen_detected": 1.0,
+   "known_chance": 0.7819499134524377,
+   "unseen_chance": 0.9373857176917173,
+   "delay_median_min": 0.0,
+   "labeled_windows_frac": 0.5752504120704958,
+   "episodes_per_hour": 0.9699505515405096,
+   "unseen_events": [
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ]
+   ],
+   "frozen_normal_frac": 0.0,
+   "identity_holds": true,
+   "bound_holds": true,
+   "bound_holds_prereg": true,
+   "lam_in_range": true
+  },
+  "full_labels": {
+   "far_normal": 0.0871951219512195,
+   "alarms_per_hour": 1.9618902439024388,
+   "worst_well_far": 0.09854897218863362,
+   "known_lift": 0.8702079200921067,
+   "unseen_lift": -0.03226950354609929,
+   "known_detected": 0.9655172413793104,
+   "unseen_detected": 1.0,
+   "known_chance": 0.8304266929148905,
+   "unseen_chance": 0.8885267909471795,
+   "delay_median_min": 0.0,
+   "labeled_windows_frac": 0.5363255990871053,
+   "episodes_per_hour": 1.1867630277672119,
+   "unseen_events": [
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ]
+   ],
+   "frozen_normal_frac": 0.0,
+   "identity_holds": true,
+   "bound_holds": true,
+   "bound_holds_prereg": true,
+   "lam_in_range": true
+  },
+  "episode_e0.05": {
+   "far_normal": 0.09451219512195122,
+   "alarms_per_hour": 2.1265243902439024,
+   "worst_well_far": 0.13333333333333333,
+   "known_lift": 0.8767604485981626,
+   "unseen_lift": 0.049645390070921974,
+   "known_detected": 0.9655172413793104,
+   "unseen_detected": 0.75,
+   "known_chance": 0.8335719771900583,
+   "unseen_chance": 0.9398125737324673,
+   "delay_median_min": 0.0,
+   "labeled_windows_frac": 0.5472296183593255,
+   "episodes_per_hour": 1.2352605553442373,
+   "unseen_events": [
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     false
+    ],
+    [
+     19,
+     true
+    ]
+   ],
+   "frozen_normal_frac": 0.0,
+   "identity_holds": true,
+   "bound_holds": true,
+   "bound_holds_prereg": true,
+   "lam_in_range": true
+  },
+  "episode_e0.10": {
+   "far_normal": 0.09451219512195122,
+   "alarms_per_hour": 2.1265243902439024,
+   "worst_well_far": 0.13333333333333333,
+   "known_lift": 0.6349946663474765,
+   "unseen_lift": 0.049645390070921974,
+   "known_detected": 0.9655172413793104,
+   "unseen_detected": 0.75,
+   "known_chance": 0.8335719771900583,
+   "unseen_chance": 0.9398125737324673,
+   "delay_median_min": 0.0,
+   "labeled_windows_frac": 0.41321161404843415,
+   "episodes_per_hour": 1.9826930391783946,
+   "unseen_events": [
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     false
+    ],
+    [
+     19,
+     true
+    ]
+   ],
+   "frozen_normal_frac": 0.0,
+   "identity_holds": true,
+   "bound_holds": true,
+   "bound_holds_prereg": true,
+   "lam_in_range": true
+  }
+ },
+ {
+  "seed": 2,
+  "arm": "rf",
+  "primary": {
+   "far_normal": 0.10431698666992785,
+   "alarms_per_hour": 2.3471322000733768,
+   "worst_well_far": 0.14074074074074075,
+   "known_lift": 0.6382755174913843,
+   "unseen_lift": 0.12512617159336697,
+   "known_detected": 0.9642857142857143,
+   "unseen_detected": 0.8333333333333334,
+   "known_chance": 0.9823324594462797,
+   "unseen_chance": 0.8668801290670523,
+   "delay_median_min": 0.0,
+   "labeled_windows_frac": 0.25775965903826553,
+   "episodes_per_hour": 2.0096358751042342,
+   "unseen_events": [
+    [
+     6,
+     false
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     30,
+     true
+    ]
+   ],
+   "frozen_normal_frac": 0.0,
+   "identity_holds": true,
+   "bound_holds": true,
+   "bound_holds_prereg": true,
+   "lam_in_range": true
+  },
+  "label_free": {
+   "far_normal": 0.0988137458725694,
+   "alarms_per_hour": 2.2233092821328113,
+   "worst_well_far": 0.09956709956709957,
+   "known_lift": 0.002149071517742214,
+   "unseen_lift": -0.005070896419130017,
+   "known_detected": 0.9821428571428571,
+   "unseen_detected": 0.8333333333333334,
+   "known_chance": 0.970727398487391,
+   "unseen_chance": 0.8456918625347655,
+   "delay_median_min": 10.666666666666666,
+   "labeled_windows_frac": 0.09876771981840081,
+   "episodes_per_hour": 1.9741962383026037,
+   "unseen_events": [
+    [
+     6,
+     false
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     30,
+     true
+    ]
+   ],
+   "frozen_normal_frac": 0.0,
+   "identity_holds": true,
+   "bound_holds": true,
+   "bound_holds_prereg": true,
+   "lam_in_range": true
+  },
+  "noisy_e0.05": {
+   "far_normal": 0.10566222330928213,
+   "alarms_per_hour": 2.377400024458848,
+   "worst_well_far": 0.12666666666666668,
+   "known_lift": 0.4460963912410897,
+   "unseen_lift": 0.11819875030040854,
+   "known_detected": 0.9642857142857143,
+   "unseen_detected": 0.8333333333333334,
+   "known_chance": 0.9798511310149889,
+   "unseen_chance": 0.8691083552748026,
+   "delay_median_min": 0.0,
+   "labeled_windows_frac": 0.2116186417122209,
+   "episodes_per_hour": 2.7601223014917076,
+   "unseen_events": [
+    [
+     6,
+     false
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     30,
+     true
+    ]
+   ],
+   "frozen_normal_frac": 0.004524886877828055,
+   "identity_holds": true,
+   "bound_holds": true,
+   "bound_holds_prereg": true,
+   "lam_in_range": true
+  },
+  "noisy_e0.10": {
+   "far_normal": 0.10957563898740369,
+   "alarms_per_hour": 2.465451877216583,
+   "worst_well_far": 0.13,
+   "known_lift": 0.3787971648041496,
+   "unseen_lift": 0.07774273011295361,
+   "known_detected": 0.9642857142857143,
+   "unseen_detected": 0.8333333333333334,
+   "known_chance": 0.9801287523878042,
+   "unseen_chance": 0.8736363797636453,
+   "delay_median_min": 2.6666666666666665,
+   "labeled_windows_frac": 0.19799870286296672,
+   "episodes_per_hour": 2.7705457240804225,
+   "unseen_events": [
+    [
+     6,
+     false
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     30,
+     true
+    ]
+   ],
+   "frozen_normal_frac": 0.009538950715421303,
+   "identity_holds": true,
+   "bound_holds": true,
+   "bound_holds_prereg": true,
+   "lam_in_range": true
+  },
+  "noisy_e0.20": {
+   "far_normal": 0.12094900330194448,
+   "alarms_per_hour": 2.7213525742937508,
+   "worst_well_far": 0.13666666666666666,
+   "known_lift": 0.2267927188082894,
+   "unseen_lift": 0.05497176159577025,
+   "known_detected": 0.9642857142857143,
+   "unseen_detected": 0.8333333333333334,
+   "known_chance": 0.9791835466071682,
+   "unseen_chance": 0.8842690475555242,
+   "delay_median_min": 2.6666666666666665,
+   "labeled_windows_frac": 0.17112943574539052,
+   "episodes_per_hour": 2.876864634485315,
+   "unseen_events": [
+    [
+     6,
+     false
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     30,
+     true
+    ]
+   ],
+   "frozen_normal_frac": 0.02372508254861196,
+   "identity_holds": true,
+   "bound_holds": true,
+   "bound_holds_prereg": true,
+   "lam_in_range": true
+  },
+  "delay_rand": {
+   "far_normal": 0.10505075210957564,
+   "alarms_per_hour": 2.363641922465452,
+   "worst_well_far": 0.15,
+   "known_lift": 0.5954655637695103,
+   "unseen_lift": 0.11485219899062724,
+   "known_detected": 0.9642857142857143,
+   "unseen_detected": 0.8333333333333334,
+   "known_chance": 0.9824488474059644,
+   "unseen_chance": 0.8668801290670523,
+   "delay_median_min": 0.0,
+   "labeled_windows_frac": 0.25127397387195405,
+   "episodes_per_hour": 2.0763457796720095,
+   "unseen_events": [
+    [
+     6,
+     false
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     30,
+     true
+    ]
+   ],
+   "frozen_normal_frac": 0.0,
+   "identity_holds": true,
+   "bound_holds": true,
+   "bound_holds_prereg": true,
+   "lam_in_range": true
+  },
+  "full_labels": {
+   "far_normal": 0.09746850923321511,
+   "alarms_per_hour": 2.19304145774734,
+   "worst_well_far": 0.10185185185185185,
+   "known_lift": 0.06134270028968425,
+   "unseen_lift": -0.004382960826724346,
+   "known_detected": 0.9464285714285714,
+   "unseen_detected": 0.8333333333333334,
+   "known_chance": 0.9689329748821439,
+   "unseen_chance": 0.8359920837995033,
+   "delay_median_min": 5.333333333333333,
+   "labeled_windows_frac": 0.11062725840822756,
+   "episodes_per_hour": 2.191003428147874,
+   "unseen_events": [
+    [
+     6,
+     false
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     30,
+     true
+    ]
+   ],
+   "frozen_normal_frac": 0.0,
+   "identity_holds": true,
+   "bound_holds": true,
+   "bound_holds_prereg": true,
+   "lam_in_range": true
+  },
+  "episode_e0.05": {
+   "far_normal": 0.10284945579063226,
+   "alarms_per_hour": 2.314112755289226,
+   "worst_well_far": 0.13518518518518519,
+   "known_lift": 0.5780349427894759,
+   "unseen_lift": 0.11827685652487381,
+   "known_detected": 0.9642857142857143,
+   "unseen_detected": 0.8333333333333334,
+   "known_chance": 0.9817749257177708,
+   "unseen_chance": 0.8668801290670523,
+   "delay_median_min": 0.0,
+   "labeled_windows_frac": 0.23839525618456406,
+   "episodes_per_hour": 2.145140368757528,
+   "unseen_events": [
+    [
+     6,
+     false
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     30,
+     true
+    ]
+   ],
+   "frozen_normal_frac": 0.0,
+   "identity_holds": true,
+   "bound_holds": true,
+   "bound_holds_prereg": true,
+   "lam_in_range": true
+  },
+  "episode_e0.10": {
+   "far_normal": 0.10236027883086707,
+   "alarms_per_hour": 2.303106273694509,
+   "worst_well_far": 0.12666666666666668,
+   "known_lift": 0.5065009292899258,
+   "unseen_lift": 0.12512617159336697,
+   "known_detected": 0.9642857142857143,
+   "unseen_detected": 0.8333333333333334,
+   "known_chance": 0.9795079039684845,
+   "unseen_chance": 0.8668801290670523,
+   "delay_median_min": 0.0,
+   "labeled_windows_frac": 0.2224590012044844,
+   "episodes_per_hour": 2.291068284999537,
+   "unseen_events": [
+    [
+     6,
+     false
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     30,
+     true
+    ]
+   ],
+   "frozen_normal_frac": 0.0,
+   "identity_holds": true,
+   "bound_holds": true,
+   "bound_holds_prereg": true,
+   "lam_in_range": true
+  }
+ },
+ {
+  "seed": 2,
+  "arm": "transformer",
+  "primary": {
+   "far_normal": 0.10236027883086707,
+   "alarms_per_hour": 2.303106273694509,
+   "worst_well_far": 0.14444444444444443,
+   "known_lift": 0.6514245892112842,
+   "unseen_lift": 0.08554734438836818,
+   "known_detected": 0.9642857142857143,
+   "unseen_detected": 0.8333333333333334,
+   "known_chance": 0.9831855370518908,
+   "unseen_chance": 0.869225634744189,
+   "delay_median_min": 0.0,
+   "labeled_windows_frac": 0.2570184378764014,
+   "episodes_per_hour": 1.8970629111461133,
+   "unseen_events": [
+    [
+     6,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     false
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     30,
+     true
+    ]
+   ],
+   "frozen_normal_frac": 0.0,
+   "identity_holds": true,
+   "bound_holds": true,
+   "bound_holds_prereg": true,
+   "lam_in_range": true
+  },
+  "label_free": {
+   "far_normal": 0.09649015531368473,
+   "alarms_per_hour": 2.1710284945579064,
+   "worst_well_far": 0.11255411255411256,
+   "known_lift": 0.009182901900950172,
+   "unseen_lift": -0.017249459264599865,
+   "known_detected": 0.9642857142857143,
+   "unseen_detected": 1.0,
+   "known_chance": 0.9598776365797139,
+   "unseen_chance": 0.8498989353328721,
+   "delay_median_min": 10.666666666666666,
+   "labeled_windows_frac": 0.09672936162327435,
+   "episodes_per_hour": 1.836607060131567,
+   "unseen_events": [
+    [
+     6,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     30,
+     true
+    ]
+   ],
+   "frozen_normal_frac": 0.0,
+   "identity_holds": true,
+   "bound_holds": true,
+   "bound_holds_prereg": true,
+   "lam_in_range": true
+  },
+  "noisy_e0.05": {
+   "far_normal": 0.10395010395010396,
+   "alarms_per_hour": 2.338877338877339,
+   "worst_well_far": 0.13333333333333333,
+   "known_lift": 0.42290189748461376,
+   "unseen_lift": 0.09232456140350875,
+   "known_detected": 0.9642857142857143,
+   "unseen_detected": 1.0,
+   "known_chance": 0.9820109992493161,
+   "unseen_chance": 0.8713026091617343,
+   "delay_median_min": 0.0,
+   "labeled_windows_frac": 0.20531826183637542,
+   "episodes_per_hour": 2.5558232187528955,
+   "unseen_events": [
+    [
+     6,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     30,
+     true
+    ]
+   ],
+   "frozen_normal_frac": 0.004280298397945457,
+   "identity_holds": true,
+   "bound_holds": true,
+   "bound_holds_prereg": true,
+   "lam_in_range": true
+  },
+  "noisy_e0.10": {
+   "far_normal": 0.10823040234804941,
+   "alarms_per_hour": 2.435184052831112,
+   "worst_well_far": 0.14,
+   "known_lift": 0.3599225997006487,
+   "unseen_lift": 0.054157654409997584,
+   "known_detected": 0.9642857142857143,
+   "unseen_detected": 1.0,
+   "known_chance": 0.9820718452442632,
+   "unseen_chance": 0.8777907450209236,
+   "delay_median_min": 0.0,
+   "labeled_windows_frac": 0.1929954600203836,
+   "episodes_per_hour": 2.6475493375335866,
+   "unseen_events": [
+    [
+     6,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     30,
+     true
+    ]
+   ],
+   "frozen_normal_frac": 0.009538950715421303,
+   "identity_holds": true,
+   "bound_holds": true,
+   "bound_holds_prereg": true,
+   "lam_in_range": true
+  },
+  "noisy_e0.20": {
+   "far_normal": 0.11654641066405773,
+   "alarms_per_hour": 2.622294239941299,
+   "worst_well_far": 0.14666666666666667,
+   "known_lift": 0.21138250056214275,
+   "unseen_lift": 0.0367579908675799,
+   "known_detected": 0.9642857142857143,
+   "unseen_detected": 1.0,
+   "known_chance": 0.9810685500897351,
+   "unseen_chance": 0.8857980926572488,
+   "delay_median_min": 2.6666666666666665,
+   "labeled_windows_frac": 0.16464375057907904,
+   "episodes_per_hour": 2.6746502362642453,
+   "unseen_events": [
+    [
+     6,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     30,
+     true
+    ]
+   ],
+   "frozen_normal_frac": 0.02091231502996209,
+   "identity_holds": true,
+   "bound_holds": true,
+   "bound_holds_prereg": true,
+   "lam_in_range": true
+  },
+  "delay_rand": {
+   "far_normal": 0.10333863275039745,
+   "alarms_per_hour": 2.3251192368839426,
+   "worst_well_far": 0.15555555555555556,
+   "known_lift": 0.6022904001849685,
+   "unseen_lift": 0.0684240567171353,
+   "known_detected": 0.9642857142857143,
+   "unseen_detected": 0.6666666666666666,
+   "known_chance": 0.9836445500158032,
+   "unseen_chance": 0.869225634744189,
+   "delay_median_min": 0.0,
+   "labeled_windows_frac": 0.24951357361252663,
+   "episodes_per_hour": 1.9658575002316316,
+   "unseen_events": [
+    [
+     6,
+     false
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     false
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     30,
+     true
+    ]
+   ],
+   "frozen_normal_frac": 0.0,
+   "identity_holds": true,
+   "bound_holds": true,
+   "bound_holds_prereg": true,
+   "lam_in_range": true
+  },
+  "full_labels": {
+   "far_normal": 0.09502262443438914,
+   "alarms_per_hour": 2.1380090497737556,
+   "worst_well_far": 0.09814814814814815,
+   "known_lift": 0.07255430638481111,
+   "unseen_lift": -0.014623888488344146,
+   "known_detected": 0.9642857142857143,
+   "unseen_detected": 1.0,
+   "known_chance": 0.9632119354036648,
+   "unseen_chance": 0.8350351128873306,
+   "delay_median_min": 5.333333333333333,
+   "labeled_windows_frac": 0.10942277402019827,
+   "episodes_per_hour": 2.026313351246178,
+   "unseen_events": [
+    [
+     6,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     30,
+     true
+    ]
+   ],
+   "frozen_normal_frac": 0.0,
+   "identity_holds": true,
+   "bound_holds": true,
+   "bound_holds_prereg": true,
+   "lam_in_range": true
+  },
+  "episode_e0.05": {
+   "far_normal": 0.10138192491133667,
+   "alarms_per_hour": 2.2810933105050752,
+   "worst_well_far": 0.1425925925925926,
+   "known_lift": 0.5753863461689783,
+   "unseen_lift": 0.07869802931987503,
+   "known_detected": 0.9642857142857143,
+   "unseen_detected": 0.8333333333333334,
+   "known_chance": 0.9825871583533783,
+   "unseen_chance": 0.869225634744189,
+   "delay_median_min": 0.0,
+   "labeled_windows_frac": 0.23617159269897156,
+   "episodes_per_hour": 2.045075511905865,
+   "unseen_events": [
+    [
+     6,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     false
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     30,
+     true
+    ]
+   ],
+   "frozen_normal_frac": 0.0,
+   "identity_holds": true,
+   "bound_holds": true,
+   "bound_holds_prereg": true,
+   "lam_in_range": true
+  },
+  "episode_e0.10": {
+   "far_normal": 0.10015898251192369,
+   "alarms_per_hour": 2.253577106518283,
+   "worst_well_far": 0.13333333333333333,
+   "known_lift": 0.5098036944102269,
+   "unseen_lift": 0.08554734438836818,
+   "known_detected": 0.9642857142857143,
+   "unseen_detected": 0.8333333333333334,
+   "known_chance": 0.9797543543761995,
+   "unseen_chance": 0.869225634744189,
+   "delay_median_min": 0.0,
+   "labeled_windows_frac": 0.21893820068562958,
+   "episodes_per_hour": 2.1513944223107573,
+   "unseen_events": [
+    [
+     6,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     false
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     30,
+     true
+    ]
+   ],
+   "frozen_normal_frac": 0.0,
+   "identity_holds": true,
+   "bound_holds": true,
+   "bound_holds_prereg": true,
+   "lam_in_range": true
+  }
+ },
+ {
+  "seed": 3,
+  "arm": "rf",
+  "primary": {
+   "far_normal": 0.0983739837398374,
+   "alarms_per_hour": 2.2134146341463414,
+   "worst_well_far": 0.13,
+   "known_lift": 0.9398849418000171,
+   "unseen_lift": 0.0823797044478416,
+   "known_detected": 0.9333333333333333,
+   "unseen_detected": 0.8,
+   "known_chance": 0.6827637954544875,
+   "unseen_chance": 0.8432053214923517,
+   "delay_median_min": 0.0,
+   "labeled_windows_frac": 0.3850922286059873,
+   "episodes_per_hour": 1.353946174780768,
+   "unseen_events": [
+    [
+     6,
+     false
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ]
+   ],
+   "frozen_normal_frac": 0.0,
+   "identity_holds": true,
+   "bound_holds": true,
+   "bound_holds_prereg": true,
+   "lam_in_range": true
+  },
+  "label_free": {
+   "far_normal": 0.09721254355400696,
+   "alarms_per_hour": 2.187282229965157,
+   "worst_well_far": 0.10355987055016182,
+   "known_lift": 0.07886698337521524,
+   "unseen_lift": -0.010500837155128492,
+   "known_detected": 0.9333333333333333,
+   "unseen_detected": 0.8,
+   "known_chance": 0.7580717447383469,
+   "unseen_chance": 0.8151878252150278,
+   "delay_median_min": 12.0,
+   "labeled_windows_frac": 0.09888116117326883,
+   "episodes_per_hour": 1.8914423949198669,
+   "unseen_events": [
+    [
+     6,
+     false
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ]
+   ],
+   "frozen_normal_frac": 0.0,
+   "identity_holds": true,
+   "bound_holds": true,
+   "bound_holds_prereg": true,
+   "lam_in_range": true
+  },
+  "noisy_e0.05": {
+   "far_normal": 0.10313588850174216,
+   "alarms_per_hour": 2.3205574912891986,
+   "worst_well_far": 0.13,
+   "known_lift": 0.6621655599829513,
+   "unseen_lift": 0.061509063114217076,
+   "known_detected": 0.95,
+   "unseen_detected": 0.8,
+   "known_chance": 0.6848258926401646,
+   "unseen_chance": 0.846690597814877,
+   "delay_median_min": 0.0,
+   "labeled_windows_frac": 0.2959631085576051,
+   "episodes_per_hour": 2.515686422739643,
+   "unseen_events": [
+    [
+     6,
+     false
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ]
+   ],
+   "frozen_normal_frac": 0.00545876887340302,
+   "identity_holds": true,
+   "bound_holds": true,
+   "bound_holds_prereg": true,
+   "lam_in_range": true
+  },
+  "noisy_e0.10": {
+   "far_normal": 0.10789779326364692,
+   "alarms_per_hour": 2.4277003484320554,
+   "worst_well_far": 0.13,
+   "known_lift": 0.5047215972162332,
+   "unseen_lift": 0.06967314551940015,
+   "known_detected": 0.95,
+   "unseen_detected": 0.8,
+   "known_chance": 0.6855069999086186,
+   "unseen_chance": 0.8503750847453884,
+   "delay_median_min": 2.6666666666666665,
+   "labeled_windows_frac": 0.24712730571514968,
+   "episodes_per_hour": 2.772527970970668,
+   "unseen_events": [
+    [
+     6,
+     false
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ]
+   ],
+   "frozen_normal_frac": 0.011033681765389082,
+   "identity_holds": true,
+   "bound_holds": true,
+   "bound_holds_prereg": true,
+   "lam_in_range": true
+  },
+  "noisy_e0.20": {
+   "far_normal": 0.11718931475029036,
+   "alarms_per_hour": 2.6367595818815333,
+   "worst_well_far": 0.13333333333333333,
+   "known_lift": 0.30757688404785943,
+   "unseen_lift": 0.03297663245250054,
+   "known_detected": 0.95,
+   "unseen_detected": 0.8,
+   "known_chance": 0.7629137865443815,
+   "unseen_chance": 0.8588951493769075,
+   "delay_median_min": 5.333333333333333,
+   "labeled_windows_frac": 0.18921983671000908,
+   "episodes_per_hour": 2.8354626549742967,
+   "unseen_events": [
+    [
+     6,
+     false
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ]
+   ],
+   "frozen_normal_frac": 0.022067363530778164,
+   "identity_holds": true,
+   "bound_holds": true,
+   "bound_holds_prereg": true,
+   "lam_in_range": true
+  },
+  "delay_rand": {
+   "far_normal": 0.09802555168408827,
+   "alarms_per_hour": 2.2055749128919864,
+   "worst_well_far": 0.13,
+   "known_lift": 0.9432414243681947,
+   "unseen_lift": 0.08238334425274804,
+   "known_detected": 0.9333333333333333,
+   "unseen_detected": 0.8,
+   "known_chance": 0.5660914082079349,
+   "unseen_chance": 0.8431013475635268,
+   "delay_median_min": 0.0,
+   "labeled_windows_frac": 0.3841850619897188,
+   "episodes_per_hour": 1.3692546114302993,
+   "unseen_events": [
+    [
+     6,
+     false
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ]
+   ],
+   "frozen_normal_frac": 0.0,
+   "identity_holds": true,
+   "bound_holds": true,
+   "bound_holds_prereg": true,
+   "lam_in_range": true
+  },
+  "full_labels": {
+   "far_normal": 0.09535423925667828,
+   "alarms_per_hour": 2.1454703832752613,
+   "worst_well_far": 0.09926900584795322,
+   "known_lift": 0.9050984675317311,
+   "unseen_lift": -0.017340030574361207,
+   "known_detected": 0.9166666666666666,
+   "unseen_detected": 0.8,
+   "known_chance": 0.6783364283274221,
+   "unseen_chance": 0.8040142061678965,
+   "delay_median_min": 0.0,
+   "labeled_windows_frac": 0.36876322951315393,
+   "episodes_per_hour": 1.4832174175990323,
+   "unseen_events": [
+    [
+     6,
+     false
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ]
+   ],
+   "frozen_normal_frac": 0.0,
+   "identity_holds": true,
+   "bound_holds": true,
+   "bound_holds_prereg": true,
+   "lam_in_range": true
+  },
+  "episode_e0.05": {
+   "far_normal": 0.0983739837398374,
+   "alarms_per_hour": 2.2134146341463414,
+   "worst_well_far": 0.13,
+   "known_lift": 0.7438602673654728,
+   "unseen_lift": 0.0823797044478416,
+   "known_detected": 0.9333333333333333,
+   "unseen_detected": 0.8,
+   "known_chance": 0.6827637954544875,
+   "unseen_chance": 0.8432053214923517,
+   "delay_median_min": 0.0,
+   "labeled_windows_frac": 0.320229815542788,
+   "episodes_per_hour": 1.8999470819473843,
+   "unseen_events": [
+    [
+     6,
+     false
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ]
+   ],
+   "frozen_normal_frac": 0.0,
+   "identity_holds": true,
+   "bound_holds": true,
+   "bound_holds_prereg": true,
+   "lam_in_range": true
+  },
+  "episode_e0.10": {
+   "far_normal": 0.0983739837398374,
+   "alarms_per_hour": 2.2134146341463414,
+   "worst_well_far": 0.13,
+   "known_lift": 0.7703624378018449,
+   "unseen_lift": 0.0823797044478416,
+   "known_detected": 0.9333333333333333,
+   "unseen_detected": 0.8,
+   "known_chance": 0.6827637954544875,
+   "unseen_chance": 0.8432053214923517,
+   "delay_median_min": 0.0,
+   "labeled_windows_frac": 0.32899909283338374,
+   "episodes_per_hour": 1.7128439673420017,
+   "unseen_events": [
+    [
+     6,
+     false
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ]
+   ],
+   "frozen_normal_frac": 0.0,
+   "identity_holds": true,
+   "bound_holds": true,
+   "bound_holds_prereg": true,
+   "lam_in_range": true
+  }
+ },
+ {
+  "seed": 3,
+  "arm": "transformer",
+  "primary": {
+   "far_normal": 0.0975609756097561,
+   "alarms_per_hour": 2.1951219512195124,
+   "worst_well_far": 0.13333333333333333,
+   "known_lift": 0.9615094944938894,
+   "unseen_lift": 0.06671398413045063,
+   "known_detected": 0.9333333333333333,
+   "unseen_detected": 1.0,
+   "known_chance": 0.3798110556378528,
+   "unseen_chance": 0.8442079974183019,
+   "delay_median_min": 0.0,
+   "labeled_windows_frac": 0.3879649228908376,
+   "episodes_per_hour": 1.2161702449349863,
+   "unseen_events": [
+    [
+     6,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ]
+   ],
+   "frozen_normal_frac": 0.0,
+   "identity_holds": true,
+   "bound_holds": true,
+   "bound_holds_prereg": true,
+   "lam_in_range": true
+  },
+  "label_free": {
+   "far_normal": 0.09639953542392567,
+   "alarms_per_hour": 2.1689895470383274,
+   "worst_well_far": 0.10822510822510822,
+   "known_lift": 0.09043335522964328,
+   "unseen_lift": -0.01371478488753002,
+   "known_detected": 0.9333333333333333,
+   "unseen_detected": 1.0,
+   "known_chance": 0.5673236152982679,
+   "unseen_chance": 0.8173826710441107,
+   "delay_median_min": 18.666666666666668,
+   "labeled_windows_frac": 0.09865436951920169,
+   "episodes_per_hour": 1.8608255216208043,
+   "unseen_events": [
+    [
+     6,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ]
+   ],
+   "frozen_normal_frac": 0.0,
+   "identity_holds": true,
+   "bound_holds": true,
+   "bound_holds_prereg": true,
+   "lam_in_range": true
+  },
+  "noisy_e0.05": {
+   "far_normal": 0.10255516840882695,
+   "alarms_per_hour": 2.307491289198606,
+   "worst_well_far": 0.13,
+   "known_lift": 0.6802337587042653,
+   "unseen_lift": 0.07398267452864525,
+   "known_detected": 0.9333333333333333,
+   "unseen_detected": 1.0,
+   "known_chance": 0.38142661794658017,
+   "unseen_chance": 0.8459809082906136,
+   "delay_median_min": 0.0,
+   "labeled_windows_frac": 0.2983066223162988,
+   "episodes_per_hour": 2.483368612035077,
+   "unseen_events": [
+    [
+     6,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ]
+   ],
+   "frozen_normal_frac": 0.005807200929152149,
+   "identity_holds": true,
+   "bound_holds": true,
+   "bound_holds_prereg": true,
+   "lam_in_range": true
+  },
+  "noisy_e0.10": {
+   "far_normal": 0.10476190476190476,
+   "alarms_per_hour": 2.357142857142857,
+   "worst_well_far": 0.13,
+   "known_lift": 0.522932453868795,
+   "unseen_lift": 0.0656220426585135,
+   "known_detected": 0.9333333333333333,
+   "unseen_detected": 1.0,
+   "known_chance": 0.3820174715774584,
+   "unseen_chance": 0.8476974309484507,
+   "delay_median_min": 1.3333333333333333,
+   "labeled_windows_frac": 0.24750529180526157,
+   "episodes_per_hour": 2.8303598427577863,
+   "unseen_events": [
+    [
+     6,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ]
+   ],
+   "frozen_normal_frac": 0.008478513356562137,
+   "identity_holds": true,
+   "bound_holds": true,
+   "bound_holds_prereg": true,
+   "lam_in_range": true
+  },
+  "noisy_e0.20": {
+   "far_normal": 0.11869918699186992,
+   "alarms_per_hour": 2.6707317073170733,
+   "worst_well_far": 0.14333333333333334,
+   "known_lift": 0.3409170889945252,
+   "unseen_lift": 0.03564460944893354,
+   "known_detected": 0.9333333333333333,
+   "unseen_detected": 1.0,
+   "known_chance": 0.3855647409043046,
+   "unseen_chance": 0.8650199139512222,
+   "delay_median_min": 2.6666666666666665,
+   "labeled_windows_frac": 0.19617478076806774,
+   "episodes_per_hour": 2.981743271847596,
+   "unseen_events": [
+    [
+     6,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ]
+   ],
+   "frozen_normal_frac": 0.025203252032520326,
+   "identity_holds": true,
+   "bound_holds": true,
+   "bound_holds_prereg": true,
+   "lam_in_range": true
+  },
+  "delay_rand": {
+   "far_normal": 0.09732868757259001,
+   "alarms_per_hour": 2.1898954703832754,
+   "worst_well_far": 0.13,
+   "known_lift": 0.9637180086969203,
+   "unseen_lift": 0.06581495231855572,
+   "known_detected": 0.9333333333333333,
+   "unseen_detected": 1.0,
+   "known_chance": 0.07149158015923661,
+   "unseen_chance": 0.8422665125857017,
+   "delay_median_min": 0.0,
+   "labeled_windows_frac": 0.3866797701844572,
+   "episodes_per_hour": 1.239983368612035,
+   "unseen_events": [
+    [
+     6,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ]
+   ],
+   "frozen_normal_frac": 0.0,
+   "identity_holds": true,
+   "bound_holds": true,
+   "bound_holds_prereg": true,
+   "lam_in_range": true
+  },
+  "full_labels": {
+   "far_normal": 0.09477351916376307,
+   "alarms_per_hour": 2.1324041811846692,
+   "worst_well_far": 0.09809941520467837,
+   "known_lift": 0.9567998623861582,
+   "unseen_lift": -0.009012156948387568,
+   "known_detected": 0.9166666666666666,
+   "unseen_detected": 1.0,
+   "known_chance": 0.3765181696782533,
+   "unseen_chance": 0.8031793711900717,
+   "delay_median_min": 0.0,
+   "labeled_windows_frac": 0.3821439371031146,
+   "episodes_per_hour": 1.2382824312065315,
+   "unseen_events": [
+    [
+     6,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ]
+   ],
+   "frozen_normal_frac": 0.0,
+   "identity_holds": true,
+   "bound_holds": true,
+   "bound_holds_prereg": true,
+   "lam_in_range": true
+  },
+  "episode_e0.05": {
+   "far_normal": 0.0975609756097561,
+   "alarms_per_hour": 2.1951219512195124,
+   "worst_well_far": 0.13333333333333333,
+   "known_lift": 0.7764512354123265,
+   "unseen_lift": 0.06671398413045063,
+   "known_detected": 0.9333333333333333,
+   "unseen_detected": 1.0,
+   "known_chance": 0.3798110556378528,
+   "unseen_chance": 0.8442079974183019,
+   "delay_median_min": 0.0,
+   "labeled_windows_frac": 0.3267311762927124,
+   "episodes_per_hour": 1.7757786513456304,
+   "unseen_events": [
+    [
+     6,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ]
+   ],
+   "frozen_normal_frac": 0.0,
+   "identity_holds": true,
+   "bound_holds": true,
+   "bound_holds_prereg": true,
+   "lam_in_range": true
+  },
+  "episode_e0.10": {
+   "far_normal": 0.0975609756097561,
+   "alarms_per_hour": 2.1951219512195124,
+   "worst_well_far": 0.13333333333333333,
+   "known_lift": 0.7974701981722078,
+   "unseen_lift": 0.06671398413045063,
+   "known_detected": 0.9333333333333333,
+   "unseen_detected": 1.0,
+   "known_chance": 0.3798110556378528,
+   "unseen_chance": 0.8442079974183019,
+   "delay_median_min": 0.0,
+   "labeled_windows_frac": 0.3336861203507711,
+   "episodes_per_hour": 1.57506803749622,
+   "unseen_events": [
+    [
+     6,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ],
+    [
+     19,
+     true
+    ]
+   ],
+   "frozen_normal_frac": 0.0,
+   "identity_holds": true,
+   "bound_holds": true,
+   "bound_holds_prereg": true,
+   "lam_in_range": true
+  }
+ },
+ {
+  "seed": 4,
+  "arm": "rf",
+  "primary": {
+   "far_normal": 0.10229216558330483,
+   "alarms_per_hour": 2.3015737256243587,
+   "worst_well_far": 0.13703703703703704,
+   "known_lift": 0.7320633456439626,
+   "unseen_lift": 0.04902912621359224,
+   "known_detected": 0.9387755102040817,
+   "unseen_detected": 0.5,
+   "known_chance": 0.9400179692653686,
+   "unseen_chance": 0.49910602456672715,
+   "delay_median_min": 0.0,
+   "labeled_windows_frac": 0.3943978736454713,
+   "episodes_per_hour": 1.720507053772235,
+   "unseen_events": [
+    [
+     30,
+     true
+    ],
+    [
+     32,
+     false
+    ]
+   ],
+   "frozen_normal_frac": 0.0,
+   "identity_holds": true,
+   "bound_holds": true,
+   "bound_holds_prereg": true,
+   "lam_in_range": true
+  },
+  "label_free": {
+   "far_normal": 0.09510776599384195,
+   "alarms_per_hour": 2.139924734861444,
+   "worst_well_far": 0.10355987055016182,
+   "known_lift": 0.0024818806956398553,
+   "unseen_lift": -0.017475728155339806,
+   "known_detected": 0.9591836734693877,
+   "unseen_detected": 0.5,
+   "known_chance": 0.9319041597357396,
+   "unseen_chance": 0.4996616028005875,
+   "delay_median_min": 10.666666666666666,
+   "labeled_windows_frac": 0.09691269679002248,
+   "episodes_per_hour": 1.9965242281741977,
+   "unseen_events": [
+    [
+     30,
+     true
+    ],
+    [
+     32,
+     false
+    ]
+   ],
+   "frozen_normal_frac": 0.0,
+   "identity_holds": true,
+   "bound_holds": true,
+   "bound_holds_prereg": true,
+   "lam_in_range": true
+  },
+  "noisy_e0.05": {
+   "far_normal": 0.10331850838179953,
+   "alarms_per_hour": 2.3246664385904894,
+   "worst_well_far": 0.1259259259259259,
+   "known_lift": 0.47421517767283333,
+   "unseen_lift": 0.0004854368932038818,
+   "known_detected": 0.9387755102040817,
+   "unseen_detected": 0.5,
+   "known_chance": 0.9395971948756744,
+   "unseen_chance": 0.49910602456672715,
+   "delay_median_min": 0.0,
+   "labeled_windows_frac": 0.2915559190349622,
+   "episodes_per_hour": 3.2570026579431612,
+   "unseen_events": [
+    [
+     30,
+     true
+    ],
+    [
+     32,
+     false
+    ]
+   ],
+   "frozen_normal_frac": 0.004789599726308587,
+   "identity_holds": true,
+   "bound_holds": true,
+   "bound_holds_prereg": true,
+   "lam_in_range": true
+  },
+  "noisy_e0.10": {
+   "far_normal": 0.10776599384194321,
+   "alarms_per_hour": 2.4247348614437225,
+   "worst_well_far": 0.1259259259259259,
+   "known_lift": 0.3753586408921261,
+   "unseen_lift": 0.04077669902912622,
+   "known_detected": 0.9387755102040817,
+   "unseen_detected": 0.5,
+   "known_chance": 0.943208567075151,
+   "unseen_chance": 0.4996616028005875,
+   "delay_median_min": 0.0,
+   "labeled_windows_frac": 0.25761602944183193,
+   "episodes_per_hour": 3.6020241259456145,
+   "unseen_events": [
+    [
+     30,
+     true
+    ],
+    [
+     32,
+     false
+    ]
+   ],
+   "frozen_normal_frac": 0.010605542251111872,
+   "identity_holds": true,
+   "bound_holds": true,
+   "bound_holds_prereg": true,
+   "lam_in_range": true
+  },
+  "noisy_e0.20": {
+   "far_normal": 0.11495039343140609,
+   "alarms_per_hour": 2.586383852206637,
+   "worst_well_far": 0.12962962962962962,
+   "known_lift": 0.21277422470077736,
+   "unseen_lift": 0.0004854368932038818,
+   "known_detected": 0.9387755102040817,
+   "unseen_detected": 0.5,
+   "known_chance": 0.9480098334301962,
+   "unseen_chance": 0.49910602456672715,
+   "delay_median_min": 2.6666666666666665,
+   "labeled_windows_frac": 0.2003680228992026,
+   "episodes_per_hour": 3.477816397464731,
+   "unseen_events": [
+    [
+     30,
+     true
+    ],
+    [
+     32,
+     false
+    ]
+   ],
+   "frozen_normal_frac": 0.020184741703729046,
+   "identity_holds": true,
+   "bound_holds": true,
+   "bound_holds_prereg": true,
+   "lam_in_range": true
+  },
+  "delay_rand": {
+   "far_normal": 0.10366062264796443,
+   "alarms_per_hour": 2.3323640095791998,
+   "worst_well_far": 0.14444444444444443,
+   "known_lift": 0.6846241638348077,
+   "unseen_lift": 0.04902912621359224,
+   "known_detected": 0.9183673469387755,
+   "unseen_detected": 0.5,
+   "known_chance": 0.9405531416365804,
+   "unseen_chance": 0.49910602456672715,
+   "delay_median_min": 0.0,
+   "labeled_windows_frac": 0.3798814148435903,
+   "episodes_per_hour": 1.8263136372929871,
+   "unseen_events": [
+    [
+     30,
+     true
+    ],
+    [
+     32,
+     false
+    ]
+   ],
+   "frozen_normal_frac": 0.0,
+   "identity_holds": true,
+   "bound_holds": true,
+   "bound_holds_prereg": true,
+   "lam_in_range": true
+  },
+  "full_labels": {
+   "far_normal": 0.09476565172767705,
+   "alarms_per_hour": 2.1322271638727335,
+   "worst_well_far": 0.10355987055016182,
+   "known_lift": 0.03150816409559209,
+   "unseen_lift": -0.0383495145631068,
+   "known_detected": 0.9387755102040817,
+   "unseen_detected": 0.5,
+   "known_chance": 0.9305044508272522,
+   "unseen_chance": 0.49910602456672715,
+   "delay_median_min": 8.0,
+   "labeled_windows_frac": 0.1071355551012063,
+   "episodes_per_hour": 2.1115313841750156,
+   "unseen_events": [
+    [
+     30,
+     true
+    ],
+    [
+     32,
+     false
+    ]
+   ],
+   "frozen_normal_frac": 0.0,
+   "identity_holds": true,
+   "bound_holds": true,
+   "bound_holds_prereg": true,
+   "lam_in_range": true
+  },
+  "episode_e0.05": {
+   "far_normal": 0.10229216558330483,
+   "alarms_per_hour": 2.3015737256243587,
+   "worst_well_far": 0.13703703703703704,
+   "known_lift": 0.7320633456439626,
+   "unseen_lift": 0.04902912621359224,
+   "known_detected": 0.9387755102040817,
+   "unseen_detected": 0.5,
+   "known_chance": 0.9400179692653686,
+   "unseen_chance": 0.49910602456672715,
+   "delay_median_min": 0.0,
+   "labeled_windows_frac": 0.3943978736454713,
+   "episodes_per_hour": 1.720507053772235,
+   "unseen_events": [
+    [
+     30,
+     true
+    ],
+    [
+     32,
+     false
+    ]
+   ],
+   "frozen_normal_frac": 0.0,
+   "identity_holds": true,
+   "bound_holds": true,
+   "bound_holds_prereg": true,
+   "lam_in_range": true
+  },
+  "episode_e0.10": {
+   "far_normal": 0.09784468012316114,
+   "alarms_per_hour": 2.2015053027711255,
+   "worst_well_far": 0.11296296296296296,
+   "known_lift": 0.45205838089368966,
+   "unseen_lift": 0.04902912621359224,
+   "known_detected": 0.9387755102040817,
+   "unseen_detected": 0.5,
+   "known_chance": 0.9361823450057587,
+   "unseen_chance": 0.49910602456672715,
+   "delay_median_min": 0.0,
+   "labeled_windows_frac": 0.2760171744019628,
+   "episodes_per_hour": 2.4841545696176652,
+   "unseen_events": [
+    [
+     30,
+     true
+    ],
+    [
+     32,
+     false
+    ]
+   ],
+   "frozen_normal_frac": 0.0,
+   "identity_holds": true,
+   "bound_holds": true,
+   "bound_holds_prereg": true,
+   "lam_in_range": true
+  }
+ },
+ {
+  "seed": 4,
+  "arm": "transformer",
+  "primary": {
+   "far_normal": 0.10195005131713993,
+   "alarms_per_hour": 2.2938761546356483,
+   "worst_well_far": 0.1425925925925926,
+   "known_lift": 0.6887985258643976,
+   "unseen_lift": 0.437378640776699,
+   "known_detected": 0.9387755102040817,
+   "unseen_detected": 1.0,
+   "known_chance": 0.9352551242032026,
+   "unseen_chance": 0.49910602456672715,
+   "delay_median_min": 0.0,
+   "labeled_windows_frac": 0.38785524432631363,
+   "episodes_per_hour": 2.0471273768145575,
+   "unseen_events": [
+    [
+     30,
+     true
+    ],
+    [
+     32,
+     true
+    ]
+   ],
+   "frozen_normal_frac": 0.0,
+   "identity_holds": true,
+   "bound_holds": true,
+   "bound_holds_prereg": true,
+   "lam_in_range": true
+  },
+  "label_free": {
+   "far_normal": 0.09373930892918235,
+   "alarms_per_hour": 2.109134450906603,
+   "worst_well_far": 0.10679611650485436,
+   "known_lift": 0.0037911287239591803,
+   "unseen_lift": 0.09902912621359222,
+   "known_detected": 0.9591836734693877,
+   "unseen_detected": 1.0,
+   "known_chance": 0.9265344929742221,
+   "unseen_chance": 0.4996616028005875,
+   "delay_median_min": 10.666666666666666,
+   "labeled_windows_frac": 0.09895726845225924,
+   "episodes_per_hour": 1.973522796974034,
+   "unseen_events": [
+    [
+     30,
+     true
+    ],
+    [
+     32,
+     true
+    ]
+   ],
+   "frozen_normal_frac": 0.0,
+   "identity_holds": true,
+   "bound_holds": true,
+   "bound_holds_prereg": true,
+   "lam_in_range": true
+  },
+  "noisy_e0.05": {
+   "far_normal": 0.10263427984946973,
+   "alarms_per_hour": 2.3092712966130686,
+   "worst_well_far": 0.12407407407407407,
+   "known_lift": 0.49009208271499516,
+   "unseen_lift": 0.38883495145631064,
+   "known_detected": 0.9387755102040817,
+   "unseen_detected": 1.0,
+   "known_chance": 0.935964525891655,
+   "unseen_chance": 0.49910602456672715,
+   "delay_median_min": 0.0,
+   "labeled_windows_frac": 0.3046411776732775,
+   "episodes_per_hour": 3.243201799223063,
+   "unseen_events": [
+    [
+     30,
+     true
+    ],
+    [
+     32,
+     true
+    ]
+   ],
+   "frozen_normal_frac": 0.006158056790968184,
+   "identity_holds": true,
+   "bound_holds": true,
+   "bound_holds_prereg": true,
+   "lam_in_range": true
+  },
+  "noisy_e0.10": {
+   "far_normal": 0.10502907971262401,
+   "alarms_per_hour": 2.3631542935340404,
+   "worst_well_far": 0.1262135922330097,
+   "known_lift": 0.3984582278538825,
+   "unseen_lift": 0.370873786407767,
+   "known_detected": 0.9387755102040817,
+   "unseen_detected": 1.0,
+   "known_chance": 0.9382078866575508,
+   "unseen_chance": 0.4996616028005875,
+   "delay_median_min": 2.6666666666666665,
+   "labeled_windows_frac": 0.2702923737476999,
+   "episodes_per_hour": 3.4686158249846657,
+   "unseen_events": [
+    [
+     30,
+     true
+    ],
+    [
+     32,
+     true
+    ]
+   ],
+   "frozen_normal_frac": 0.010263427984946972,
+   "identity_holds": true,
+   "bound_holds": true,
+   "bound_holds_prereg": true,
+   "lam_in_range": true
+  },
+  "noisy_e0.20": {
+   "far_normal": 0.11563462196373589,
+   "alarms_per_hour": 2.6017789941840577,
+   "worst_well_far": 0.13518518518518519,
+   "known_lift": 0.19692916761567297,
+   "unseen_lift": 0.2529126213592233,
+   "known_detected": 0.9387755102040817,
+   "unseen_detected": 1.0,
+   "known_chance": 0.9419577153887572,
+   "unseen_chance": 0.49910602456672715,
+   "delay_median_min": 2.6666666666666665,
+   "labeled_windows_frac": 0.20200368022899204,
+   "episodes_per_hour": 3.381210386424044,
+   "unseen_events": [
+    [
+     30,
+     true
+    ],
+    [
+     32,
+     true
+    ]
+   ],
+   "frozen_normal_frac": 0.022921655833048237,
+   "identity_holds": true,
+   "bound_holds": true,
+   "bound_holds_prereg": true,
+   "lam_in_range": true
+  },
+  "delay_rand": {
+   "far_normal": 0.10297639411563463,
+   "alarms_per_hour": 2.316968867601779,
+   "worst_well_far": 0.15,
+   "known_lift": 0.6542279767630175,
+   "unseen_lift": 0.38737864077669903,
+   "known_detected": 0.9591836734693877,
+   "unseen_detected": 1.0,
+   "known_chance": 0.9356653958543102,
+   "unseen_chance": 0.49768080115670593,
+   "delay_median_min": 0.0,
+   "labeled_windows_frac": 0.3768145573502351,
+   "episodes_per_hour": 2.024125945614394,
+   "unseen_events": [
+    [
+     30,
+     true
+    ],
+    [
+     32,
+     true
+    ]
+   ],
+   "frozen_normal_frac": 0.0,
+   "identity_holds": true,
+   "bound_holds": true,
+   "bound_holds_prereg": true,
+   "lam_in_range": true
+  },
+  "full_labels": {
+   "far_normal": 0.09373930892918235,
+   "alarms_per_hour": 2.109134450906603,
+   "worst_well_far": 0.10355987055016182,
+   "known_lift": 0.03421494594446511,
+   "unseen_lift": 0.3402912621359223,
+   "known_detected": 0.9591836734693877,
+   "unseen_detected": 1.0,
+   "known_chance": 0.925752936845436,
+   "unseen_chance": 0.49910602456672715,
+   "delay_median_min": 8.0,
+   "labeled_windows_frac": 0.11613167041504804,
+   "episodes_per_hour": 2.2403393988959315,
+   "unseen_events": [
+    [
+     30,
+     true
+    ],
+    [
+     32,
+     true
+    ]
+   ],
+   "frozen_normal_frac": 0.0,
+   "identity_holds": true,
+   "bound_holds": true,
+   "bound_holds_prereg": true,
+   "lam_in_range": true
+  },
+  "episode_e0.05": {
+   "far_normal": 0.10195005131713993,
+   "alarms_per_hour": 2.2938761546356483,
+   "worst_well_far": 0.1425925925925926,
+   "known_lift": 0.6887985258643976,
+   "unseen_lift": 0.437378640776699,
+   "known_detected": 0.9387755102040817,
+   "unseen_detected": 1.0,
+   "known_chance": 0.9352551242032026,
+   "unseen_chance": 0.49910602456672715,
+   "delay_median_min": 0.0,
+   "labeled_windows_frac": 0.38785524432631363,
+   "episodes_per_hour": 2.0471273768145575,
+   "unseen_events": [
+    [
+     30,
+     true
+    ],
+    [
+     32,
+     true
+    ]
+   ],
+   "frozen_normal_frac": 0.0,
+   "identity_holds": true,
+   "bound_holds": true,
+   "bound_holds_prereg": true,
+   "lam_in_range": true
+  },
+  "episode_e0.10": {
+   "far_normal": 0.09681833732466644,
+   "alarms_per_hour": 2.178412589804995,
+   "worst_well_far": 0.11481481481481481,
+   "known_lift": 0.4317088624744661,
+   "unseen_lift": 0.437378640776699,
+   "known_detected": 0.9387755102040817,
+   "unseen_detected": 1.0,
+   "known_chance": 0.9314716403488467,
+   "unseen_chance": 0.49910602456672715,
+   "delay_median_min": 0.0,
+   "labeled_windows_frac": 0.27642608873441016,
+   "episodes_per_hour": 2.6773665916990392,
+   "unseen_events": [
+    [
+     30,
+     true
+    ],
+    [
+     32,
+     true
+    ]
+   ],
+   "frozen_normal_frac": 0.0,
+   "identity_holds": true,
+   "bound_holds": true,
+   "bound_holds_prereg": true,
+   "lam_in_range": true
+  }
+ }
+]

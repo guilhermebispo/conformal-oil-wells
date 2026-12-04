@@ -21,6 +21,7 @@ from sklearn.metrics import balanced_accuracy_score, roc_auc_score
 from . import config as C
 from . import conformal as CF
 from . import data as D
+from . import foundation as FN
 from . import novelty as NV
 from . import models as M
 from . import splits as SP
@@ -30,7 +31,10 @@ from . import splits as SP
 ARM_REGISTRY = {"rf": (M.RFArm, "RF_GRID", False),
                 "transformer": (M.TransformerArm, "TR_GRID", True),
                 "lgbm": (M.LGBMArm, "LGBM_GRID", False),
-                "cnn": (M.CNNArm, "CNN_GRID", True)}
+                "cnn": (M.CNNArm, "CNN_GRID", True),
+                "fm": (FN.FMArm, "FM_GRID", False),
+                "fmh": (FN.FMHybridRFArm, "RF_GRID", False),
+                "fmhl": (FN.FMHybridLRArm, "FM_GRID", False)}
 
 
 def _fault_score(p):
@@ -128,7 +132,7 @@ def _decomposition(p_te, yte, tau, r_te, rho):
     }
 
 
-def run_seed(X, y, code, well, seed, selection_cache, log, out_dir, ym=None):
+def run_seed(X, y, code, well, seed, selection_cache, log, out_dir, ym=None, provenance=None):
     t0 = time.time()
     i_tr, i_ca, i_te, i_un, info = SP.partition(y, code, well, seed)
     log(f"  split: train={i_tr.size} cal={i_ca.size} test={i_te.size} "
@@ -185,6 +189,11 @@ def run_seed(X, y, code, well, seed, selection_cache, log, out_dir, ym=None):
         del Z_ref, Z
         # Raw per-window outputs, for the post-hoc robustness analyses
         # (alpha/beta sensitivity and per-well coverage) without refitting.
+        prov_kw = {}
+        if provenance is not None:   # instance and end time, so time order needs no regeneration
+            inst, t_end = provenance
+            prov_kw = {f"{k}_{part}": v[i] for part, i in (("cal", i_ca), ("test", i_te), ("unseen", i_un))
+                       for k, v in (("inst", inst), ("t_end", t_end))}
         arr_dir = Path(out_dir) / "arrays"
         arr_dir.mkdir(parents=True, exist_ok=True)
         np.savez_compressed(
@@ -194,7 +203,7 @@ def run_seed(X, y, code, well, seed, selection_cache, log, out_dir, ym=None):
             p_test=p_te.astype(np.float32), y_test=yte.astype(np.int8),
             r_test=r_te.astype(np.float32), well_test=well[i_te], code_test=code[i_te],
             p_unseen=p_un.astype(np.float32), r_unseen=r_un.astype(np.float32),
-            well_unseen=well[i_un], code_unseen=code[i_un], **nov)
+            well_unseen=well[i_un], code_unseen=code[i_un], **nov, **prov_kw)
 
         dec_te = CF.three_state_decision(p_te, tau, r_te, det.rho)
         dec_un = CF.three_state_decision(p_un, tau, r_un, det.rho)
@@ -229,7 +238,7 @@ def run_seed(X, y, code, well, seed, selection_cache, log, out_dir, ym=None):
     return out
 
 
-def run(windows, out_dir: Path, log=print, seeds=None, selection_from=None):
+def run(windows, out_dir: Path, log=print, seeds=None, selection_from=None, provenance=None):
     X, y, code, well = windows
     # Task T26: when the withheld codes differ from those used at audit time,
     # relabel every window from its own 3W code (the windows themselves do not
@@ -263,6 +272,7 @@ def run(windows, out_dir: Path, log=print, seeds=None, selection_from=None):
         if str(seed) in res["seeds"]:
             continue
         log(f"=== seed {seed} ===")
-        res["seeds"][str(seed)] = run_seed(X, y, code, well, seed, selection_cache, log, out_dir, ym=ym)
+        res["seeds"][str(seed)] = run_seed(X, y, code, well, seed, selection_cache, log, out_dir, ym=ym,
+                                           provenance=provenance)
         path.write_text(json.dumps(res))
     return res

@@ -35,7 +35,8 @@ sys.path.insert(0, str(HERE))
 from iiot3w import config as C  # noqa: E402
 from iiot3w import models as M  # noqa: E402
 
-STAGES = ["audit", "experiment", "analysis", "robustness", "asset", "novelty", "temporal", "figures", "compare"]
+STAGES = ["audit", "experiment", "analysis", "robustness", "asset", "novelty", "temporal", "supervision",
+          "figures", "compare"]
 
 
 def environment():
@@ -87,7 +88,7 @@ def main(argv=None):
     ap.add_argument("--selection", choices=["inner", "nested"], default="inner",
                     help="inner: TII protocol (default); nested: grouped K-fold per seed (T21)")
     ap.add_argument("--arms", default=None,
-                    help="comma-separated arms: rf,transformer (default),lgbm,cnn (T29)")
+                    help="comma-separated arms: rf,transformer (default),lgbm,cnn (T29),fm, fmh, fmhl (foundation model)")
     ap.add_argument("--label-mode", choices=["binary", "multiclass"], default="binary",
                     help="binary: TII protocol (default); multiclass: one class per known fault (T27)")
     ap.add_argument("--withheld", default=None,
@@ -95,6 +96,9 @@ def main(argv=None):
     ap.add_argument("--provenance-dir", type=Path, default=None,
                     help="folder with windows.npz (with provenance) and instances.json for the "
                          "temporal stage; default: --out")
+    ap.add_argument("--well-baseline", type=int, default=0,
+                    help="M > 0: per-well scale from the first M windows of each well in time "
+                         "(label-free), applied before the experiment; needs provenance")
     ap.add_argument("--selection-from", type=Path, default=None,
                     help="experiment.json whose seed-0 hyperparameter selection is reused")
     a = ap.parse_args(argv)
@@ -130,7 +134,8 @@ def main(argv=None):
     experiment = importlib.import_module("iiot3w.experiment")
 
     for stage in STAGES:
-        if stage in ("analysis", "robustness", "asset", "novelty", "temporal", "figures", "compare") and stage in todo:
+        if stage in ("analysis", "robustness", "asset", "novelty", "temporal", "supervision", "figures",
+                     "compare") and stage in todo:
             globals()[stage] = importlib.import_module(
                 "iiot3w." + ("compare" if stage == "compare" else stage))
         analysis = globals().get("analysis")
@@ -138,6 +143,7 @@ def main(argv=None):
         asset = globals().get("asset")
         novelty = globals().get("novelty")
         temporal = globals().get("temporal")
+        supervision = globals().get("supervision")
         figures = globals().get("figures")
         compare = globals().get("compare")
         if stage not in todo:
@@ -152,9 +158,22 @@ def main(argv=None):
             else:
                 data.audit_and_window(a.dataset_dir, out, log)
         elif stage == "experiment":
-            experiment.run(data.load_windows(out if (out / "windows.npz").exists()
-                                              else C.OUT_DIR), out, log, seeds,
-                           selection_from=a.selection_from)
+            wdir = out if (out / "windows.npz").exists() else C.OUT_DIR
+            X, y, code, well = data.load_windows(wdir)
+            if a.well_baseline > 0:
+                C.WELL_BASELINE_M = a.well_baseline
+                inst, t_end, instances = data.load_provenance(a.provenance_dir or wdir)
+                X, rec = data.well_baseline_scale(X, well, data.window_time(inst, t_end, instances),
+                                                  a.well_baseline)
+                (out / "well_baseline.json").write_text(json.dumps(rec, indent=1))
+                log(f"well baseline: first {a.well_baseline} windows per well; "
+                    f"{sum(rec['n_fallback'].values())} frozen channels took the median scale")
+            try:   # instance and end time of every window, stored in the arrays when available
+                prov = data.load_provenance(a.provenance_dir or wdir)[:2]
+            except (KeyError, FileNotFoundError):
+                prov = None
+            experiment.run((X, y, code, well), out, log, seeds, selection_from=a.selection_from,
+                           provenance=prov)
         elif stage == "analysis":
             analysis.run(out, log)
         elif stage == "robustness":
@@ -165,6 +184,8 @@ def main(argv=None):
             novelty.run(out, log)
         elif stage == "temporal":
             temporal.run(out, log, provenance_dir=a.provenance_dir)
+        elif stage == "supervision":
+            supervision.run(out, log, provenance_dir=a.provenance_dir)
         elif stage == "figures":
             figures.run(out, log)
         elif stage == "compare":

@@ -1,26 +1,30 @@
 cff-version: 1.2.0
 message: "If you use this software or results in your research, please cite it as below."
-title: "Asset-Level Conformal Monitoring of Offshore Oil Wells: Open-Set Guarantees When the Exchangeable Unit Is the Well"
+title: "Closed-Loop Conformal Control of False Alarms Across Assets with Delayed Operator Feedback"
 authors:
   - family-names: "Serrano"
     given-names: "André Luiz Marques"
+    orcid: "https://orcid.org/0000-0001-5182-0496"
     affiliation: "Department of Electrical Engineering, University of Brasília (UnB)"
   - family-names: "Bispo"
     given-names: "Guilherme Dantas"
+    orcid: "https://orcid.org/0000-0002-4938-2076"
     affiliation: "Department of Electrical Engineering, University of Brasília (UnB)"
     email: "guilherme.bispo@redes.unb.br"
-version: 1.0.0
-date-released: "2026-11-23"
+version: 1.1.0
+doi: "10.5281/zenodo.24486883"
+date-released: "2026-12-03"
 license: "MIT"
 keywords:
   - "conformal prediction"
   - "exchangeability"
   - "industrial monitoring"
   - "fault detection"
-  - "open-set recognition"
+  - "alarm management"
+  - "adaptive conformal inference"
+  - "delayed feedback"
   - "3W dataset"
   - "oil and gas"
-  - "reliability engineering"
 repository-code: "https://github.com/guilhermebispo/conformal-oil-wells"
 references:
   - type: dataset
